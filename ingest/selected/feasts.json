@@ -1,0 +1,572 @@
+{
+ "v": 1,
+ "about": "The feasts and seasons of the Buddhist year, with the communities that keep them.",
+ "by": "Claude, for the museum",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "feast/asalha-puja",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "feast",
+   "label": "Asalha Puja",
+   "desc": "A feast of the Thai Buddhist year, on the day before the rains retreat. In 2026 it fell on 29 July, a day of full moon.",
+   "src": [
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "Asalha Puja; full moon of July",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/vassa"
+    ]
+   ]
+  },
+  {
+   "id": "feast/chokhor-duchen",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "commemoration",
+   "label": "Chökhor Düchen",
+   "desc": "A feast in the sixth month of the Tibetan year for the first teaching of the Buddha.",
+   "src": [
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "18 July 2026",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "passage/sn-56-11"
+    ]
+   ]
+  },
+  {
+   "id": "feast/chotrul-duchen",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "commemoration",
+   "label": "Chötrul Düchen",
+   "desc": "A feast in the first month of the Tibetan year.",
+   "src": [
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "3 March 2026",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
+    }
+   ],
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/tibetan-buddhism",
+     "t": "It recalls the great wonders that the Buddha worked.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "feast/hana-matsuri",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "feast",
+   "label": "Hana-matsuri, the Flower Festival",
+   "desc": "The birthday of the Buddha in Japan, on 8 April. An image of the Buddha as a child stands in a small house of flowers, and sweet tea is poured over it.",
+   "src": [
+    {
+     "id": "source/soto-zen-event-calendar",
+     "loc": "Flower Festival",
+     "url": "https://www.sotozen.com/eng/practice/event/index.html"
+    }
+   ]
+  },
+  {
+   "id": "feast/higan",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "season",
+   "label": "Higan",
+   "desc": "A week in Japan at each equinox, in March and September. People clean the altar at home and visit the temple and the graves of their family.",
+   "src": [
+    {
+     "id": "source/soto-zen-event-calendar",
+     "loc": "Equinox Ceremony",
+     "url": "https://www.sotozen.com/eng/practice/event/index.html"
+    }
+   ]
+  },
+  {
+   "id": "feast/kagyu-monlam",
+   "file": "articles/doaj/bodh-gaya.jsonl",
+   "kind": "commemoration",
+   "label": "Kagyu Monlam",
+   "desc": "Days of common prayer at Bodh Gaya, held every year by the Karma Kagyu.",
+   "src": [
+    {
+     "id": "source/krajewska-2026-meditation-aspiration-kagyu",
+     "loc": "pages 1 and 2 of the pdf",
+     "url": "https://doi.org/10.3390/rel17080911"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "Two such gatherings are held, because the tradition is divided over who is the 17th Karmapa.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/bodh-gaya"
+    ]
+   ]
+  },
+  {
+   "id": "feast/kathina",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "feast",
+   "label": "Kathina",
+   "desc": "After the rains lay people give robes to the monks.",
+   "src": [
+    {
+     "id": "source/eliot-hinduism-and-buddhism-1",
+     "loc": "chapter XI",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/iso-2018-contemporary-thai-version",
+     "loc": "abstract (DOAJ 1ebac28115814d8fa6cf6c44052ff75c)",
+     "url": "https://so09.tci-thaijo.org/index.php/jibs/article/view/2502"
+    },
+    {
+     "id": "source/yan-2026-constructing-collective-identity",
+     "loc": "page 7 of the pdf",
+     "url": "https://doi.org/10.3389/fsoc.2026.1775508"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "A Thai inscription of 1292 describes the feast as lasting a month.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "In Thailand people today also give banknotes on a “money tree”.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "The Bulang of Laoman’e in Yunnan kept it in October 2025.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/vassa",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "feast/lhabab-duchen",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "commemoration",
+   "label": "Lhabab Düchen",
+   "desc": "A feast in the ninth month of the Tibetan year.",
+   "src": [
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "1 November 2026",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
+    }
+   ],
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/tibetan-buddhism",
+     "t": "On this day the Buddha came down from the world of the gods.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "feast/losar",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "feast",
+   "label": "Losar",
+   "desc": "The Tibetan New Year.",
+   "src": [
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "18 February 2026 and 7 February 2027",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
+    }
+   ]
+  },
+  {
+   "id": "feast/magha-puja",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "feast",
+   "label": "Magha Puja",
+   "desc": "A feast of the Thai Buddhist year. In 2026 it fell on 3 March, a day of full moon.",
+   "src": [
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "Magha Puja; full moon of March",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "feast/obon",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "commemoration",
+   "label": "Obon",
+   "desc": "Days in summer when families in Japan welcome their dead, make offerings at home and at the temple, and send them off with fire or small boats.",
+   "src": [
+    {
+     "id": "source/soto-zen-event-calendar",
+     "loc": "O-bon",
+     "url": "https://www.sotozen.com/eng/practice/event/index.html"
+    }
+   ],
+   "names": [
+    {
+     "t": "Urabon-e",
+     "lang": "ja-Latn"
+    }
+   ],
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/soto-zen",
+     "t": "The feast goes back to a rite that the Buddha held for the dead mother of his disciple Maudgalyāyana.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/ullambana"
+    ]
+   ]
+  },
+  {
+   "id": "feast/saga-dawa",
+   "unfiled": "The sources of this feast may be cited only; no words of them are copied",
+   "kind": "commemoration",
+   "label": "Saga Dawa",
+   "desc": "A feast in the fourth month of the Tibetan year for the awakening and the death of the Buddha.",
+   "src": [
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "31 May 2026",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
+    },
+    {
+     "id": "source/sorensen-2020-practicing-perfections",
+     "loc": "abstract (DOAJ 3d339062a85e42658318be397d3fcecf)",
+     "url": "https://doi.org/10.2218/himalaya.2019.7851"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "A study describes a pilgrimage of lay people at the Swayambhunath stupa near Kathmandu at Saga Dawa in 2014.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "feast/vesak",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "feast/songkran",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "feast",
+   "label": "Songkran",
+   "desc": "A New Year feast in Thailand. Images of the Buddha are bathed, and older relatives and monks are honoured with water or gifts.",
+   "src": [
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/abdullah-2026-songkran-islamic-boundaries",
+     "loc": "abstract (DOAJ 865049f6ca954d42a64000de88b2cb0d)",
+     "url": "https://doi.org/10.17576/islamiyyat-2026-4802-11"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "said": [
+    {
+     "k": "record",
+     "t": "The Siamese community of Malaysia keeps the feast as a rite of the community. In both countries it is also used for tourism.",
+     "s": 1
+    }
+   ]
+  },
+  {
+   "id": "feast/ullambana",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "commemoration",
+   "label": "Ullambana",
+   "desc": "A Chinese feast for the dead on the 15th day of the seventh month, with rites by Buddhist and Taoist priests and food for hungry ghosts.",
+   "src": [
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XLIII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "names": [
+    {
+     "t": "Yü-lan-pên",
+     "lang": "zh-Latn"
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "A book of 1921 says that the feast was set up through the teacher Amogha.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "feast/uposatha",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "day-of-rest",
+   "label": "Uposatha",
+   "desc": "Days of the moon on which the monks of a place meet and recite the rules of the order. Many lay people keep eight precepts on them.",
+   "src": [
+    {
+     "id": "source/eliot-hinduism-and-buddhism-1",
+     "loc": "chapter XI",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "the table of moons",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
+    },
+    {
+     "id": "source/sri-lanka-desk-calendar-2026",
+     "loc": "the list of full moon Poya holidays",
+     "url": "https://documents.gov.lk/api/content-file-proxy?file=%2Fdesk-calendar-content%2F2026_E_1784568382.pdf"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XLVI",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "names": [
+    {
+     "t": "Poya",
+     "lang": "en",
+     "s": 2
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "In 2026 Sri Lanka had a public holiday, called Poya, at every full moon.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "A book of 1921 says that Chinese monasteries recite the rules on two uposatha days of each month.",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "id": "feast/vassa",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "season",
+   "label": "Vassa, the rains retreat",
+   "desc": "The three months of the rains, when monks and nuns stay in one place.",
+   "src": [
+    {
+     "id": "source/eliot-hinduism-and-buddhism-1",
+     "loc": "chapter XI",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    },
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "Vassa begins, Vassa ends",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
+    },
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "29 July 2026",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "names": [
+    {
+     "t": "Yarne",
+     "lang": "bo-Latn",
+     "s": 2
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "For both Thai orders it began on 30 July 2026 and ended on 26 October 2026.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "The Tibetan monastery of Mindrolling began a retreat of 45 days, the Yarne, on 29 July 2026.",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "id": "feast/vesak",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "feast",
+   "label": "Vesak",
+   "desc": "The day on which the birth, the awakening and the death of the Buddha are remembered together, at the full moon of the month Vesak, about May.",
+   "src": [
+    {
+     "id": "source/olcott-buddhist-catechism",
+     "loc": "question 8",
+     "url": "https://www.gutenberg.org/ebooks/30216"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/sri-lanka-desk-calendar-2026",
+     "loc": "May 2026",
+     "url": "https://documents.gov.lk/api/content-file-proxy?file=%2Fdesk-calendar-content%2F2026_E_1784568382.pdf"
+    },
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "Visakha Puja",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
+    },
+    {
+     "id": "source/myanmar-public-holidays-2026",
+     "loc": "page 1, Full Moon Day of Kasong",
+     "url": "https://ais.gov.mm/wp-content/uploads/2025/12/AIC-03-2026.pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "loc": "Q215700, revision 2549973455",
+     "url": "https://www.wikidata.org/w/index.php?title=Q215700&oldid=2549973455"
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "names": [
+    {
+     "t": "වෙසක්",
+     "lang": "si",
+     "s": 5
+    },
+    {
+     "t": "วันวิสาขบูชา",
+     "lang": "th",
+     "s": 5
+    },
+    {
+     "t": "ကဆုန်လပြည့် ဗုဒ္ဓနေ့",
+     "lang": "my",
+     "s": 5
+    },
+    {
+     "t": "ວິສາຂະ",
+     "lang": "lo",
+     "s": 5
+    },
+    {
+     "t": "Lễ Phật Đản",
+     "lang": "vi",
+     "s": 5
+    },
+    {
+     "t": "Waisak",
+     "lang": "id",
+     "s": 5
+    },
+    {
+     "t": "Visakha Puja",
+     "lang": "en",
+     "s": 3
+    }
+   ],
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/theravada",
+     "t": "The Buddha was born, awakened and died on a day of full moon in this month.",
+     "s": 0
+    },
+    {
+     "k": "record",
+     "t": "In 2026 the calendar of Sri Lanka has Vesak on 1 May.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "In 2026 the calendar for both Thai orders has it on 31 May.",
+     "s": 3
+    },
+    {
+     "k": "record",
+     "t": "In 2026 Myanmar had the full moon of Kason on 30 April.",
+     "s": 4
+    }
+   ]
+  }
+ ]
+}

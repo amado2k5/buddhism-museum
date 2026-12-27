@@ -6,11 +6,13 @@
   "tradition": "/lineages/jodo-shinshu/",
   "place": "/lands/anuradhapura/",
   "object": "/giving/perfection-of-wisdom-cleveland-1938-301/",
+  "feast": "/reckonings/vesak/",
   "record": "/work/samyutta-nikaya/",
   "list-passage": "/thread/",
   "list-tradition": "/lineages/",
   "list-place": "/lands/",
   "list-object": "/giving/",
+  "list-feast": "/reckonings/",
   "names": "/finding-list/",
   "letter": "/finding-list/a/",
   "connections": "/lineages/buddhism/i-related-to/",
@@ -22,7 +24,8 @@
  "also": [
   "/about/support/",
   "/thread/song-of-the-eastern-snow-mountain/",
-  "/thread/diamond-sutra-5/"
+  "/thread/diamond-sutra-5/",
+  "/reckonings/saga-dawa/"
  ],
  "scripted": [
   {

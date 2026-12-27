@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "id": "saga-dawa",
+ "calendar": "tibetan",
+ "title": "Saga Dawa, 2026 to 2035",
+ "rule": "The table gives the 15th day of the fourth month of the Tibetan calendar in the Phugpa reckoning. The monastery of Mindrolling kept the feast on this day in 2026.",
+ "source": "source/tibcal",
+ "maker": {
+  "name": "tibcal",
+  "url": "https://github.com/dorjeduck/tibcal",
+  "terms": "MIT; run to make the table, no code copied"
+ },
+ "tested": [
+  "the calendar of the monastery of Mindrolling for 2026 and 2027: 1 day of this feast compared, 0 differ (6 days of five feasts, 0 differ)"
+ ],
+ "limits": [
+  "The Tsurphu reckoning, and the calendars of Bhutan and Mongolia, count differently. Their days are not in this table.",
+  "Only the days of the year 2026 and the New Year of 2027 could be compared with a published calendar.",
+  "2034 and 2035: the calendar leaves this day out or has it twice, and no source on file says which day is kept. The table has no line for those years."
+ ],
+ "days": [
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2026-05-31",
+   "local": "day 15 of month 4, royal year 2153"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2027-06-18",
+   "local": "day 15 of month 4, royal year 2154"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2028-06-07",
+   "local": "day 15 of month 4, royal year 2155"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2029-05-27",
+   "local": "day 15 of month 4, royal year 2156"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2030-06-15",
+   "local": "day 15 of month 4, royal year 2157"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2031-06-05",
+   "local": "day 15 of month 4, royal year 2158"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2032-05-25",
+   "local": "day 15 of month 4, royal year 2159"
+  },
+  {
+   "feast": "feast/saga-dawa",
+   "on": "2033-06-12",
+   "local": "day 15 of month 4, royal year 2160"
+  }
+ ]
+}

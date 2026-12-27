@@ -366,7 +366,7 @@
    "src": [
     {
      "id": "source/yan-2026-constructing-collective-identity",
-     "loc": "abstract (DOAJ 53d35f410d7d4c21bea73600337dcbae)",
+     "loc": "abstract (DOAJ 53d35f410d7d4c21bea73600337dcbae); page 7 of the pdf",
      "url": "https://doi.org/10.3389/fsoc.2026.1775508"
     },
     {
@@ -393,6 +393,13 @@
     [
      "related_to",
      "place/xishuangbanna",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/kathina",
      {
       "s": 0
      }
@@ -505,7 +512,7 @@
    "src": [
     {
      "id": "source/eliot-hinduism-and-buddhism-3",
-     "loc": "chapter XLV",
+     "loc": "chapter XLV; chapter XLVI; chapter XLIII",
      "url": "https://www.gutenberg.org/ebooks/16847"
     }
    ],
@@ -513,9 +520,28 @@
    "rel": [
     [
      "part_of",
-     "tradition/buddhism"
+     "tradition/buddhism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/uposatha",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/ullambana"
     ]
-   ]
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
   },
   {
    "id": "tradition/chinese-buddhism-in-myanmar",
@@ -652,6 +678,11 @@
      "id": "source/lei-2023-recitation-buddho-thai",
      "loc": "page 2 of the pdf",
      "url": "https://doi.org/10.3390/rel14081059"
+    },
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "the table of moons; Magha Puja; full moon of March; Asalha Puja; full moon of July",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
     }
    ],
    "tie": "A reform order of monks founded in the 19th century by Mongkut, later King Rama IV of Siam. A high monk of Cambodia, who died in 1894, brought it to Cambodia.",
@@ -673,6 +704,27 @@
      "tradition/theravada-in-cambodia",
      {
       "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/uposatha",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/magha-puja",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/asalha-puja",
+     {
+      "s": 2
      }
     ]
    ]
@@ -1222,7 +1274,7 @@
    "src": [
     {
      "id": "source/krajewska-2026-meditation-aspiration-kagyu",
-     "loc": "abstract (DOAJ b3852d1fd5e54558a5184a44b4b2a56a)",
+     "loc": "abstract (DOAJ b3852d1fd5e54558a5184a44b4b2a56a); pages 1 and 2 of the pdf",
      "url": "https://doi.org/10.3390/rel17080911"
     },
     {
@@ -1248,6 +1300,13 @@
     [
      "related_to",
      "place/bodh-gaya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/kagyu-monlam",
      {
       "s": 0
      }
@@ -2289,6 +2348,11 @@
      "loc": "abstract (DOAJ 5403b04039f648788e79b701ad1e91d2)",
      "url": "https://www.saet.ac.uk/Buddhism/Dogen",
      "line": "articles/doaj/buddhist-meditation.jsonl"
+    },
+    {
+     "id": "source/soto-zen-event-calendar",
+     "loc": "O-bon; Flower Festival; Equinox Ceremony",
+     "url": "https://www.sotozen.com/eng/practice/event/index.html"
     }
    ],
    "tie": "The Zen line that Dōgen (1200–1253) brought from China to Japan, where he had studied under the master Rujing.",
@@ -2319,6 +2383,27 @@
      {
       "s": 0,
       "basis": "told"
+     }
+    ],
+    [
+     "keeps",
+     "feast/obon",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/hana-matsuri",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/higan",
+     {
+      "s": 2
      }
     ]
    ]
@@ -2456,7 +2541,7 @@
     },
     {
      "id": "source/olcott-buddhist-catechism",
-     "loc": "questions 2 to 4; certificate of 7 July 1881",
+     "loc": "questions 2 to 4; certificate of 7 July 1881; question 8",
      "url": "https://www.gutenberg.org/ebooks/30216"
     },
     {
@@ -2490,6 +2575,20 @@
     [
      "related_to",
      "place/anuradhapura",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/vesak",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "keeps",
+     "feast/uposatha",
      {
       "s": 0
      }
@@ -2593,6 +2692,11 @@
      "loc": "abstract (DOAJ 0ae66685bcb7412a8e1164175b378935)",
      "url": "https://doi.org/10.3390/rel13070662",
      "line": "articles/doaj/buddhism-myanmar.jsonl"
+    },
+    {
+     "id": "source/myanmar-public-holidays-2026",
+     "loc": "page 1, Full Moon Day of Kasong",
+     "url": "https://ais.gov.mm/wp-content/uploads/2025/12/AIC-03-2026.pdf"
     }
    ],
    "tie": "The Buddhism of most people in Myanmar. In 1921 its order of monks was described as two schools: Mahāgandi, the larger one, and Sūlagandi, the stricter one.",
@@ -2622,6 +2726,13 @@
      {
       "s": 0
      }
+    ],
+    [
+     "keeps",
+     "feast/vesak",
+     {
+      "s": 2
+     }
     ]
    ]
   },
@@ -2635,19 +2746,84 @@
      "id": "source/eliot-hinduism-and-buddhism-3",
      "loc": "chapter XXXVII",
      "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/metta-uposatha-2026",
+     "loc": "the table of moons; Vassa begins, Vassa ends; Magha Puja; full moon of March; Asalha Puja; full moon of July",
+     "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf"
     }
    ],
    "tie": "The Buddhism of most people in Thailand. Besides the larger, older body of monks stands the Dhammayut, a stricter community founded by King Mongkut.",
    "rel": [
     [
      "part_of",
-     "tradition/theravada"
+     "tradition/theravada",
+     {
+      "s": 0
+     }
     ],
     [
      "related_to",
-     "place/bangkok"
+     "place/bangkok",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/vesak",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/uposatha",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "keeps",
+     "feast/vassa",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "keeps",
+     "feast/kathina",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/magha-puja",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "keeps",
+     "feast/asalha-puja",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "keeps",
+     "feast/songkran",
+     {
+      "s": 0
+     }
     ]
-   ]
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
   },
   {
    "id": "tradition/tiantai",
@@ -2684,6 +2860,11 @@
      "id": "source/eliot-hinduism-and-buddhism-3",
      "loc": "chapter LIII",
      "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/mindrolling-calendar",
+     "loc": "29 July 2026; 18 February 2026 and 7 February 2027; 3 March 2026; 31 May 2026; 18 July 2026; 1 November 2026",
+     "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/"
     }
    ],
    "tie": "The schools of Tibet. A study of 1,479 temples in the east of the Tibetan lands names Nyingma, Kagyu, Sakya, Gelug, Jonang and Bon.",
@@ -2698,6 +2879,48 @@
      "tradition/buddhism",
      {
       "s": 0
+     }
+    ],
+    [
+     "keeps",
+     "feast/vassa",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/losar",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/chotrul-duchen",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/saga-dawa",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/chokhor-duchen",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "keeps",
+     "feast/lhabab-duchen",
+     {
+      "s": 2
      }
     ]
    ]

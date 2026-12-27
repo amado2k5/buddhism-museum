@@ -1556,6 +1556,97 @@
    "inside": [
     "tradition/buddhism"
    ]
+  },
+  {
+   "id": "source/mindrolling-calendar",
+   "kind": "web-page",
+   "label": "Mindrolling Monastery Calendar, 2026 to 2027",
+   "desc": "The feasts and ceremonies of a Tibetan monastery in India",
+   "lic": "read-only",
+   "url": "https://mindrollinginternational.org/mindrolling-monastery-calendar/",
+   "publisher": "Mindrolling International",
+   "inside": [
+    "tradition/tibetan-buddhism"
+   ]
+  },
+  {
+   "id": "source/soto-zen-event-calendar",
+   "kind": "web-page",
+   "label": "The Soto Zen Annual Event Calendar",
+   "desc": "The feasts of the year, explained by the Sōtō school",
+   "lic": "read-only",
+   "url": "https://www.sotozen.com/eng/practice/event/index.html",
+   "publisher": "Sotoshu",
+   "inside": [
+    "tradition/soto-zen"
+   ]
+  },
+  {
+   "id": "source/metta-uposatha-2026",
+   "kind": "document",
+   "label": "Uposatha 2026",
+   "desc": "The moon days and feasts of the year for both Thai orders, one page",
+   "lic": "read-only",
+   "url": "https://watmetta-photos.b-cdn.net/uposatha2026.pdf",
+   "publisher": "Metta Forest Monastery",
+   "inside": [
+    "tradition/theravada-in-thailand",
+    "tradition/dhammayut-nikaya"
+   ]
+  },
+  {
+   "id": "source/sri-lanka-desk-calendar-2026",
+   "kind": "document",
+   "label": "Sri Lanka desk calendar, 2026",
+   "desc": "Public, bank, mercantile and full moon Poya holidays",
+   "lic": "read-only",
+   "url": "https://documents.gov.lk/api/content-file-proxy?file=%2Fdesk-calendar-content%2F2026_E_1784568382.pdf",
+   "publisher": "Department of Government Printing, Sri Lanka"
+  },
+  {
+   "id": "source/myanmar-public-holidays-2026",
+   "kind": "document",
+   "label": "Myanmar public holidays for the year 2026",
+   "desc": "AIC A 03/2026, 1 January 2026",
+   "lic": "read-only",
+   "url": "https://ais.gov.mm/wp-content/uploads/2025/12/AIC-03-2026.pdf",
+   "publisher": "Department of Civil Aviation, Myanmar"
+  },
+  {
+   "id": "source/tibcal",
+   "kind": "dataset",
+   "label": "tibcal, a converter of the Tibetan calendar",
+   "desc": "Program for the Phugpa and Tsurphu reckonings, after Svante Janson, Tibetan Calendar Mathematics",
+   "lic": "read-only",
+   "url": "https://github.com/dorjeduck/tibcal",
+   "publisher": "dorjeduck"
+  },
+  {
+   "id": "source/upcal",
+   "kind": "dataset",
+   "label": "upcal, Myanmar Uposatha calendar",
+   "desc": "Program for the moon days of Myanmar, with the MMCAL library",
+   "lic": "read-only",
+   "url": "https://github.com/vpnry/upcal",
+   "publisher": "vpnry"
+  },
+  {
+   "id": "source/iso-2018-contemporary-thai-version",
+   "kind": "article",
+   "label": "Contemporary Thai Version of the Kathin Ceremony: Ceremonial Importance of the Distribution of White Envelops and the Money Tree Tradition",
+   "desc": "Article by Klairung Iso, Journal of International Buddhist Studies, 2018",
+   "lic": "read-only",
+   "url": "https://so09.tci-thaijo.org/index.php/jibs/article/view/2502",
+   "publisher": "Journal of International Buddhist Studies"
+  },
+  {
+   "id": "source/abdullah-2026-songkran-islamic-boundaries",
+   "kind": "article",
+   "label": "Songkran and Islamic Boundaries: Muslim Participation, Cultural Commodification, and Religious Tension in Malaysia and Thailand",
+   "desc": "Article by MOHD FIRDAUS ABDULLAH, SAIFULAZRY MOKHTAR, MOHD AZRI IBRAHIM and others, Islamiyyat, 2026",
+   "lic": "read-only",
+   "url": "https://doi.org/10.17576/islamiyyat-2026-4802-11",
+   "publisher": "Islamiyyat"
   }
  ]
 }

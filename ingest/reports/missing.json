@@ -2,6 +2,14 @@
  "v": 1,
  "about": "For each class, how many records have no date, no place, no picture, no licence and no second source. Written by \"museum ingest\".",
  "classes": {
+  "feast": {
+   "records": 17,
+   "no_date": 17,
+   "no_place": 16,
+   "no_picture": 17,
+   "no_licence": 0,
+   "no_second_source": 11
+  },
   "holder": {
    "records": 1,
    "no_date": 1,
@@ -35,12 +43,12 @@
    "no_second_source": 23
   },
   "source": {
-   "records": 162,
-   "no_date": 162,
-   "no_place": 162,
-   "no_picture": 162,
+   "records": 171,
+   "no_date": 171,
+   "no_place": 171,
+   "no_picture": 171,
    "no_licence": 0,
-   "no_second_source": 162
+   "no_second_source": 171
   },
   "tradition": {
    "records": 84,
@@ -48,7 +56,7 @@
    "no_place": 44,
    "no_picture": 84,
    "no_licence": 0,
-   "no_second_source": 29
+   "no_second_source": 28
   },
   "work": {
    "records": 11,

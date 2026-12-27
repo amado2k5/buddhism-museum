@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "lhabab-duchen",
+ "calendar": "tibetan",
+ "title": "Lhabab Düchen, 2026 to 2035",
+ "rule": "The table gives the 22nd day of the ninth month of the Tibetan calendar in the Phugpa reckoning. The monastery of Mindrolling kept the feast on this day in 2026.",
+ "source": "source/tibcal",
+ "maker": {
+  "name": "tibcal",
+  "url": "https://github.com/dorjeduck/tibcal",
+  "terms": "MIT; run to make the table, no code copied"
+ },
+ "tested": [
+  "the calendar of the monastery of Mindrolling for 2026 and 2027: 1 day of this feast compared, 0 differ (6 days of five feasts, 0 differ)"
+ ],
+ "limits": [
+  "The Tsurphu reckoning, and the calendars of Bhutan and Mongolia, count differently. Their days are not in this table.",
+  "Only the days of the year 2026 and the New Year of 2027 could be compared with a published calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2026-11-01",
+   "local": "day 22 of month 9, royal year 2153"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2027-11-20",
+   "local": "day 22 of month 9, royal year 2154"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2028-11-09",
+   "local": "day 22 of month 9, royal year 2155"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2029-10-29",
+   "local": "day 22 of month 9, royal year 2156"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2030-11-17",
+   "local": "day 22 of month 9, royal year 2157"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2031-11-06",
+   "local": "day 22 of month 9, royal year 2158"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2032-11-24",
+   "local": "day 22 of month 9, royal year 2159"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2033-11-13",
+   "local": "day 22 of month 9, royal year 2160"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2034-11-02",
+   "local": "day 22 of month 9, royal year 2161"
+  },
+  {
+   "feast": "feast/lhabab-duchen",
+   "on": "2035-11-21",
+   "local": "day 22 of month 9, royal year 2162"
+  }
+ ]
+}
