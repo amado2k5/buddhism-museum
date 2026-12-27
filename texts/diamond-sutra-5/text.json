@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/diamond-sutra-5",
+ "title": "Diamond Sutra, chapter 5",
+ "system": "The 32 chapters of the Chinese edition",
+ "versions": [
+  "chinese-kumarajiva",
+  "english-gemmell"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "chinese-kumarajiva",
+    "english-gemmell"
+   ],
+   "why": "Both editions count the same 32 chapters.",
+   "source": "source/diamond-sutra-gemmell"
+  }
+ ],
+ "notes": [
+  "The Chinese is punctuated by modern editors. The English is of 1912; the notes of its translator are left out."
+ ]
+}

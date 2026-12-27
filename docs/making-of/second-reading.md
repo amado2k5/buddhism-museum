@@ -1,0 +1,28 @@
+# Second reading of the pages of the communities (R-04)
+
+Read by Gemini on 2026-12-27. No person has checked these pages.
+
+The report stands beside this file: `religions-build-gemini-buddhism-r04-20261227-144500.md`. Its counts of pages do not agree with its own lists: it says 16 and 18 pages without a fault, and it lists 36 and 27.
+
+Gemini saw the packets, which did not print every line that carries a sentence. Each remark was then compared with the source file itself. "Kept" means that the source carries the sentence at the place named. "Corrected" means that the sentence, its place or its source was changed.
+
+| Remark | Page | Result |
+|---|---|---|
+| 1 | amarapura-nikaya | Kept: Eliot, volume 3, chapter XXXV (line 1409 of the file). Made exact: "the first three castes". |
+| 2 | bhikkhuni-order-in-sri-lanka | Kept: Silva 2023, page 7 of the pdf, which names a work of 2019 for the count and for the refusal of the state. |
+| 3 | buddhism-in-champa | Kept, "Mahayana" and the worship of Śiva: Eliot, volume 3, chapter XXXIX (lines 6293 to 6296 and 6437 to 6439). Corrected: the inscription speaks of a temple and monastery, not of a great monastery. |
+| 4 | buddhism-in-ladakh | Kept: Eliot, volume 3, chapter L (lines 15917 to 15922), Ladakh as a dependency of Tibet in church matters. |
+| 5 | buddhism-in-srivijaya | Corrected: a second source now carries the name Śrīvijaya (DOAJ b140ab7816b5). Eliot writes Śrîbhoja. |
+| 6 | dhammayut-nikaya | Kept: Eliot, volume 3, chapter XXXVIII (lines 5426 and 5427). The place now names this chapter too. |
+| 7 | dharma-drum-mountain | Corrected to the words of the source: a university that trains its monastics (Zimmerman-Liu 2023, page 4 of the pdf). |
+| 8 | dharmaguptaka | Kept: Park 2023, page 1 of the pdf, says that the monastics of the Jogye Order vow to follow this Vinaya. |
+| 9 | drukpa | Kept: Eliot, volume 3, chapter L (line 15929). The place now names chapters L and LIII. |
+| 10 | gelug | Kept: Eliot, volume 3, chapter L (lines 15501 to 15548 and 15618). The place now names chapters L and LIII. |
+| 11 | jogye-order | Kept: Park 2023, page 1 of the pdf, has the temples, the 12,000 and "almost half". |
+| 12 | navayana | Kept: the sentence was cut by a script from page 341 of the pdf (page 322 of the book). |
+| 13 | nichiren-buddhism | Kept: Cobbold, Religion in Japan (line 1039 of the file), calls the school an offshoot of the Tendai. |
+| 14 | plum-village | Kept: Kocot 2025, page 2 of the pdf: the exile lasted 39 years. |
+| 15 | sarvastivada | Corrected: the place was wrong and the sentence too wide. It now says what pages 12 and 13 of Tang 2026 say of the nuns of Kucha. |
+| 16 | sil-mata | Corrected: Silva 2023, page 7 of the pdf, names the "precept mothers" and calls them an alternative order. It does not speak of their rules, so that part is gone. |
+| 17 | theravada-in-cambodia | Corrected: the finding is of one district, and the sentence now says so (summary of judgement, paragraphs 35 and 36). |
+| 18 | vietnamese-buddhism | Corrected: most Buddhists follow Pure Land practice (DOAJ 502a92dd9207). "Side by side" is gone. |

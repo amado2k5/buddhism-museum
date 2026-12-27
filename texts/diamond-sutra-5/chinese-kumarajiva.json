@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "id": "chinese-kumarajiva",
+ "lang": "lzh",
+ "dir": "ltr",
+ "edition": "金剛般若波羅蜜經; Project Gutenberg 24098",
+ "translator": "Kumārajīva, into Chinese",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/diamond-sutra-kumarajiva",
+ "url": "https://www.gutenberg.org/ebooks/24098",
+ "from": {
+  "file": "texts/passages/diamond-sutra-5.json",
+  "version": 0
+ },
+ "hash": "c983040d6933cd2bd2e0d20d675d05557fe0d169e38cf891d7b94a37f556b036",
+ "lines": [
+  [
+   "chapter 5",
+   "「須菩提！於意云何？可以身相見如來不？」「不也，世尊！不可以身相得見如來。何以故？如來所說身相，即非身相。」佛告須菩提：「凡所有相，皆是虛妄。若見諸相非相，即見如來。」"
+  ]
+ ]
+}

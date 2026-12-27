@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "id": "english-suzuki",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Essays in Zen Buddhism, 1927; Project Gutenberg 71157",
+ "translator": "Daisetz Teitaro Suzuki",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/suzuki-essays-in-zen-buddhism",
+ "url": "https://www.gutenberg.org/ebooks/71157",
+ "from": {
+  "file": "texts/passages/platform-sutra-two-verses.json",
+  "version": 1
+ },
+ "hash": "41a908fde74e35e10b20f94c702c2ec34fd467088ef3db14db09c27dc2f94b03",
+ "lines": [
+  [
+   "verse of Shenxiu",
+   "“This body is the Bodhi-tree, The soul is like a mirror bright; Take heed to keep it always clean, And let not dust collect on it.”"
+  ],
+  [
+   "verse of Huineng",
+   "“The Bodhi is not like the tree, The mirror bright is nowhere shining; As there is nothing from the first, Where can the dust itself collect?”"
+  ]
+ ]
+}

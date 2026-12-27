@@ -1,0 +1,608 @@
+{
+ "v": 1,
+ "about": "Passages of the sacred texts and the works that they come from.",
+ "by": "Claude, for the museum",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "passage/diamond-sutra-32",
+   "file": "texts/passages/diamond-sutra-32.json",
+   "kind": "chapter",
+   "label": "Last chapter of the Diamond Sutra",
+   "src": [
+    {
+     "id": "source/diamond-sutra-kumarajiva",
+     "loc": "chapter 32"
+    },
+    {
+     "id": "source/diamond-sutra-gemmell",
+     "loc": "chapter 32"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "passage_of",
+     "work/diamond-sutra",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "passage/diamond-sutra-5",
+   "file": "texts/passages/diamond-sutra-5.json",
+   "kind": "chapter",
+   "label": "Fifth chapter of the Diamond Sutra",
+   "src": [
+    {
+     "id": "source/diamond-sutra-kumarajiva",
+     "loc": "chapter 5"
+    },
+    {
+     "id": "source/diamond-sutra-gemmell",
+     "loc": "chapter 5"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "passage_of",
+     "work/diamond-sutra",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "passage/larger-pure-land-sutra-vows-17-19",
+   "file": "texts/passages/larger-pure-land-sutra-vows-17-19.json",
+   "kind": "section",
+   "label": "Vows 17 to 19 of the Buddha of the Pure Land",
+   "src": [
+    {
+     "id": "source/larger-pure-land-sutra-chinese",
+     "loc": "vows 17 to 19"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "passage_of",
+     "work/larger-pure-land-sutra"
+    ],
+    [
+     "related_to",
+     "tradition/chinese-pure-land"
+    ],
+    [
+     "related_to",
+     "tradition/jodo-shinshu"
+    ]
+   ]
+  },
+  {
+   "id": "passage/migtsema",
+   "file": "texts/passages/migtsema.json",
+   "kind": "prayer",
+   "label": "A daily prayer to Tsongkhapa",
+   "src": [
+    {
+     "id": "source/van-manen-minor-tibetan-texts",
+     "loc": "introduction"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "related_to",
+     "tradition/gelug"
+    ]
+   ]
+  },
+  {
+   "id": "passage/platform-sutra-two-verses",
+   "file": "texts/passages/platform-sutra-two-verses.json",
+   "kind": "verse",
+   "label": "Two verses on a wall",
+   "src": [
+    {
+     "id": "source/platform-sutra-chinese",
+     "loc": "chapter 1"
+    },
+    {
+     "id": "source/suzuki-essays-in-zen-buddhism",
+     "loc": "the essay on the history of Zen Buddhism, story of Hui-nêng"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "passage_of",
+     "work/platform-sutra",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/chan",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "passage/shinran-psalms-1-6",
+   "file": "texts/passages/shinran-psalms-1-6.json",
+   "kind": "hymn",
+   "label": "Psalms of Shinran, 1 to 6",
+   "src": [
+    {
+     "id": "source/shinran-buddhist-psalms",
+     "loc": "psalms 1 to 6"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "passage_of",
+     "work/shinran-psalms"
+    ],
+    [
+     "related_to",
+     "tradition/jodo-shinshu"
+    ]
+   ]
+  },
+  {
+   "id": "passage/snp-1-8",
+   "file": "texts/passages/snp-1-8.json",
+   "kind": "discourse",
+   "label": "Discourse on Love (Mettasutta)",
+   "src": [
+    {
+     "id": "source/sutta-nipata-sujato",
+     "loc": "1.8"
+    },
+    {
+     "id": "source/sutta-nipata-pali",
+     "loc": "1.8"
+    }
+   ],
+   "lic": "cc0",
+   "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)",
+   "rel": [
+    [
+     "passage_of",
+     "work/sutta-nipata",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "passage/song-of-the-eastern-snow-mountain",
+   "file": "texts/passages/song-of-the-eastern-snow-mountain.json",
+   "kind": "verse",
+   "label": "The Song of the Eastern Snow Mountain, all fourteen verses",
+   "src": [
+    {
+     "id": "source/van-manen-minor-tibetan-texts",
+     "loc": "text and translation"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "rel": [
+    [
+     "passage_of",
+     "work/song-of-the-eastern-snow-mountain"
+    ],
+    [
+     "related_to",
+     "tradition/gelug"
+    ]
+   ]
+  },
+  {
+   "id": "passage/thig-1-11",
+   "file": "texts/passages/thig-1-11.json",
+   "kind": "verse",
+   "label": "Verse of the nun Muttā",
+   "src": [
+    {
+     "id": "source/therigatha-sujato",
+     "loc": "1.11"
+    },
+    {
+     "id": "source/therigatha-pali",
+     "loc": "1.11"
+    },
+    {
+     "id": "source/therigatha-soma",
+     "loc": "1.11"
+    }
+   ],
+   "lic": "cc0",
+   "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)",
+   "rel": [
+    [
+     "passage_of",
+     "work/therigatha",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "passage/thig-5-10",
+   "file": "texts/passages/thig-5-10.json",
+   "kind": "verse",
+   "label": "Verses of the nun Paṭācārā",
+   "src": [
+    {
+     "id": "source/therigatha-sujato",
+     "loc": "5.10"
+    },
+    {
+     "id": "source/therigatha-pali",
+     "loc": "5.10"
+    },
+    {
+     "id": "source/therigatha-soma",
+     "loc": "5.10"
+    }
+   ],
+   "lic": "cc0",
+   "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)",
+   "rel": [
+    [
+     "passage_of",
+     "work/therigatha",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "passage/thig-6-6",
+   "file": "texts/passages/thig-6-6.json",
+   "kind": "verse",
+   "label": "Verses of the nun Mahāpajāpatī Gotamī",
+   "src": [
+    {
+     "id": "source/therigatha-sujato",
+     "loc": "6.6"
+    },
+    {
+     "id": "source/therigatha-pali",
+     "loc": "6.6"
+    },
+    {
+     "id": "source/therigatha-soma",
+     "loc": "6.6"
+    }
+   ],
+   "lic": "cc0",
+   "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)",
+   "rel": [
+    [
+     "passage_of",
+     "work/therigatha",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "work/diamond-sutra",
+   "file": "texts/passages/diamond-sutra-32.json",
+   "kind": "text",
+   "label": "Diamond Sutra",
+   "src": [
+    {
+     "id": "source/diamond-sutra-kumarajiva",
+     "loc": "the title"
+    },
+    {
+     "id": "source/diamond-sutra-gemmell",
+     "loc": "the title"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "tie": "A talk of the Buddha with his pupil Subhūti. In the Chinese edition it has 32 chapters.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "names": [
+    {
+     "t": "金剛般若波羅蜜經",
+     "lang": "lzh",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/chinese-buddhism",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/chan",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "work/heart-sutra",
+   "unfiled": "The text of the Derge Kangyur is cited by its folio; no words of it are copied into the record",
+   "kind": "text",
+   "label": "Heart Sutra",
+   "src": [
+    {
+     "id": "source/derge-kangyur-21",
+     "loc": "volume 34, folio 144b, the title"
+    }
+   ],
+   "tie": "A short sutra. The Tibetan canon of Derge has it as number 21.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/tibetan-buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "work/jatakamala",
+   "file": "texts/gutenberg/gutenberg-books.zip",
+   "kind": "text",
+   "label": "Jātakamālā",
+   "src": [
+    {
+     "id": "source/speyer-jatakamala",
+     "loc": "title page",
+     "url": "https://www.gutenberg.org/ebooks/46984"
+    }
+   ],
+   "tie": "A garland of stories in Sanskrit about former lives of the Buddha, by Āryaśūra.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "work/larger-pure-land-sutra",
+   "file": "texts/passages/larger-pure-land-sutra-vows-17-19.json",
+   "kind": "text",
+   "label": "Larger Pure Land Sutra",
+   "src": [
+    {
+     "id": "source/larger-pure-land-sutra-chinese",
+     "loc": "the title"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "tie": "The sutra with the vows of the Buddha of the Pure Land.",
+   "names": [
+    {
+     "t": "佛說無量壽經",
+     "lang": "lzh"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/chinese-pure-land"
+    ],
+    [
+     "related_to",
+     "tradition/jodo-shu"
+    ],
+    [
+     "related_to",
+     "tradition/jodo-shinshu"
+    ]
+   ]
+  },
+  {
+   "id": "work/platform-sutra",
+   "file": "texts/passages/platform-sutra-two-verses.json",
+   "kind": "text",
+   "label": "Platform Sutra",
+   "src": [
+    {
+     "id": "source/platform-sutra-chinese",
+     "loc": "the title and chapter 1"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "tie": "The life and talks of Huineng, the sixth patriarch of Chan, collected by his pupil Fahai, as the book says.",
+   "names": [
+    {
+     "t": "六祖壇經",
+     "lang": "lzh"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/chan"
+    ]
+   ]
+  },
+  {
+   "id": "work/shinran-psalms",
+   "file": "texts/passages/shinran-psalms-1-6.json",
+   "kind": "text",
+   "label": "Buddhist Psalms of Shinran",
+   "src": [
+    {
+     "id": "source/shinran-buddhist-psalms",
+     "loc": "the title"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "tie": "Hymns of Shinran, translated from the Japanese in the series Wisdom of the East.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/jodo-shinshu"
+    ]
+   ]
+  },
+  {
+   "id": "work/song-of-the-eastern-snow-mountain",
+   "file": "texts/passages/song-of-the-eastern-snow-mountain.json",
+   "kind": "poem",
+   "label": "The Song of the Eastern Snow Mountain",
+   "src": [
+    {
+     "id": "source/van-manen-minor-tibetan-texts",
+     "loc": "introduction"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "tie": "A poem of Gendün Drup, who may be called the first Dalai Lama, in praise of his teacher Tsongkhapa and two of Tsongkhapa’s pupils.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/gelug"
+    ]
+   ]
+  },
+  {
+   "id": "work/sutta-nipata",
+   "file": "texts/passages/snp-1-8.json",
+   "kind": "text",
+   "label": "Sutta Nipāta",
+   "src": [
+    {
+     "id": "source/sutta-nipata-sujato",
+     "loc": "the title of the book"
+    },
+    {
+     "id": "source/sutta-nipata-pali",
+     "loc": "the title of the book"
+    }
+   ],
+   "lic": "cc0",
+   "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)",
+   "tie": "A book of the Pali canon. This museum shows its discourse on love.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "names": [
+    {
+     "t": "Anthology of Discourses",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/theravada",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "work/the-buddha-and-his-dhamma",
+   "unfiled": "The book is cited only; no words of it are copied into the record",
+   "kind": "book",
+   "label": "The Buddha and His Dhamma",
+   "src": [
+    {
+     "id": "source/ambedkar-buddha-and-his-dhamma",
+     "loc": "the title"
+    }
+   ],
+   "tie": "A book of B. R. Ambedkar on the Buddha and his teaching.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/navayana"
+    ]
+   ]
+  },
+  {
+   "id": "work/therigatha",
+   "file": "texts/passages/thig-6-6.json",
+   "kind": "text",
+   "label": "Therīgāthā",
+   "src": [
+    {
+     "id": "source/therigatha-sujato",
+     "loc": "the title of the book"
+    },
+    {
+     "id": "source/therigatha-pali",
+     "loc": "the title of the book"
+    }
+   ],
+   "lic": "cc0",
+   "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)",
+   "tie": "Verses of senior Buddhist nuns, a book of the Pali canon.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "names": [
+    {
+     "t": "Verses of the Senior Nuns",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/theravada",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/bhikkhuni-order-in-sri-lanka",
+     {
+      "s": 0
+     }
+    ]
+   ]
+  }
+ ]
+}

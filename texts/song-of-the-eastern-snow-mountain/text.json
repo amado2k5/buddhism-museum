@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "passage": "passage/song-of-the-eastern-snow-mountain",
+ "title": "The Song of the Eastern Snow Mountain",
+ "system": "The fourteen verses, numbered by the editor in the text and in the translation",
+ "versions": [
+  "tibetan",
+  "english-van-manen"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "tibetan",
+    "english-van-manen"
+   ],
+   "why": "The editor numbers the fourteen verses alike in the text and in the translation.",
+   "source": "source/van-manen-minor-tibetan-texts"
+  }
+ ],
+ "notes": [
+  "The numbers of the editor’s notes are left out. Everything else is the digital text as it stands, with a space in verse 2 where a point between syllables is missing."
+ ]
+}

@@ -19,7 +19,6 @@
   },
   {
    "id": "tradition/newar-buddhism",
-   "file": "texts/samples/prototype-records.json",
    "kind": "school",
    "label": "Newar Buddhism",
    "src": [
@@ -55,11 +54,11 @@
       "s": 1
      }
     ]
-   ]
+   ],
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence"
   },
   {
    "id": "tradition/jodo-shinshu",
-   "file": "texts/samples/prototype-records.json",
    "kind": "school",
    "label": "Jōdo Shinshū",
    "names": [
@@ -116,7 +115,8 @@
       "basis": "told"
      }
     ]
-   ]
+   ],
+   "unfiled": "The Wikidata revision is named in the source; the harvest file holds it together with sentences under another licence"
   },
   {
    "id": "work/samyutta-nikaya",

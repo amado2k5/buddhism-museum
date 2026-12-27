@@ -506,7 +506,10 @@
    "id": "family/nuns-and-laywomen/mahapajapati-and-the-therigatha-as-texts-tell",
    "under": "Nuns and laywomen",
    "name": "Mahapajapati and the Therigatha as texts tell of them",
-   "left": "Comes with the passages: the verses of the nuns are on file, the page is not made yet."
+   "has": [
+    "passage/thig-6-6",
+    "work/therigatha"
+   ]
   },
   {
    "id": "family/nuns-and-laywomen/bhikkhuni-lineages-and-their-revival-each-side",
@@ -894,72 +897,115 @@
   {
    "id": "axis/texts/the-pali-canon-and-commentaries-by-sutta",
    "under": "Texts",
-   "name": "the Pali Canon and commentaries, by sutta number"
+   "name": "the Pali Canon and commentaries, by sutta number",
+   "has": [
+    "passage/sn-56-11",
+    "passage/snp-1-8",
+    "work/sutta-nipata",
+    "work/therigatha"
+   ]
   },
   {
    "id": "axis/texts/the-chinese-canon-by-taisho-number",
    "under": "Texts",
-   "name": "the Chinese canon, by Taisho number"
+   "name": "the Chinese canon, by Taisho number",
+   "has": [
+    "passage/sn-56-11"
+   ]
   },
   {
    "id": "axis/texts/kangyur-and-tengyur-by-tohoku-number",
    "under": "Texts",
-   "name": "Kangyur and Tengyur, by Tohoku number"
+   "name": "Kangyur and Tengyur, by Tohoku number",
+   "has": [
+    "passage/sn-56-11"
+   ]
   },
   {
    "id": "axis/texts/gandhari-and-sanskrit-manuscripts",
    "under": "Texts",
-   "name": "Gandhari and Sanskrit manuscripts"
+   "name": "Gandhari and Sanskrit manuscripts",
+   "left": "The files on hand hold studies of these manuscripts and no edition with an open licence."
   },
   {
    "id": "axis/texts/agamas-beside-nikayas",
    "under": "Texts",
-   "name": "Agamas beside Nikayas"
+   "name": "Agamas beside Nikayas",
+   "has": [
+    "passage/sn-56-11"
+   ]
   },
   {
    "id": "axis/texts/vinayas-of-the-schools",
    "under": "Texts",
-   "name": "Vinayas of the schools"
+   "name": "Vinayas of the schools",
+   "has": [
+    "tradition/dharmaguptaka",
+    "tradition/nanshan-vinaya"
+   ]
   },
   {
    "id": "axis/texts/lotus-heart-diamond-pure-land-avatamsaka-lankavatara",
    "under": "Texts",
-   "name": "Lotus, Heart, Diamond, Pure Land, Avatamsaka, Lankavatara"
+   "name": "Lotus, Heart, Diamond, Pure Land, Avatamsaka, Lankavatara",
+   "has": [
+    "work/diamond-sutra",
+    "work/heart-sutra",
+    "work/larger-pure-land-sutra"
+   ]
   },
   {
    "id": "axis/texts/nagarjuna-vasubandhu-asanga-dignaga-dharmakirti-buddhaghosa-shantideva",
    "under": "Texts",
-   "name": "Nagarjuna, Vasubandhu, Asanga, Dignaga, Dharmakirti, Buddhaghosa, Shantideva"
+   "name": "Nagarjuna, Vasubandhu, Asanga, Dignaga, Dharmakirti, Buddhaghosa, Shantideva",
+   "left": "No open edition or translation of these writers is on file; the Derge Tengyur waits for a check of its text."
   },
   {
    "id": "axis/texts/chan-and-zen-records-koans",
    "under": "Texts",
-   "name": "Chan and Zen records, koans"
+   "name": "Chan and Zen records, koans",
+   "has": [
+    "passage/platform-sutra-two-verses",
+    "work/platform-sutra"
+   ]
   },
   {
    "id": "axis/texts/tantras",
    "under": "Texts",
-   "name": "tantras"
+   "name": "tantras",
+   "left": "No open translation of a tantra is on file; a passage without a translation and an explanation from inside would help nobody."
   },
   {
    "id": "axis/texts/jataka",
    "under": "Texts",
-   "name": "Jataka"
+   "name": "Jataka",
+   "has": [
+    "work/jatakamala"
+   ]
   },
   {
    "id": "axis/texts/poems-of-the-nuns-milarepa-yeshe-tsogyal",
    "under": "Texts",
-   "name": "poems of the nuns, Milarepa, Yeshe Tsogyal, women masters"
+   "name": "poems of the nuns, Milarepa, Yeshe Tsogyal, women masters",
+   "has": [
+    "passage/thig-1-11",
+    "passage/thig-5-10",
+    "passage/thig-6-6"
+   ]
   },
   {
    "id": "axis/texts/printing-from-the-diamond-sutra-of-dunhuang",
    "under": "Texts",
-   "name": "printing: from the Diamond Sutra of Dunhuang to the Tripitaka Koreana"
+   "name": "printing: from the Diamond Sutra of Dunhuang to the Tripitaka Koreana",
+   "left": "Waits for a source on the Dunhuang print and on the Tripitaka Koreana with a date from its holder."
   },
   {
    "id": "axis/texts/modern-writers",
    "under": "Texts",
-   "name": "modern writers"
+   "name": "modern writers",
+   "has": [
+    "work/the-buddha-and-his-dhamma"
+   ]
   },
   {
    "id": "axis/practice/refuge-and-precepts",

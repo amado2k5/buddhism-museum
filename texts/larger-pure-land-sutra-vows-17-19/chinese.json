@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "chinese",
+ "lang": "lzh",
+ "dir": "ltr",
+ "edition": "佛說無量壽經; Project Gutenberg 25498",
+ "translator": "Attributed in the edition to Kang Sengkai (康僧鎧), into Chinese",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/larger-pure-land-sutra-chinese",
+ "url": "https://www.gutenberg.org/ebooks/25498",
+ "from": {
+  "file": "texts/passages/larger-pure-land-sutra-vows-17-19.json",
+  "version": 0
+ },
+ "hash": "415133ae9b12017ea08ccf712ff2c2dc5c8680dda206b229393892aeecd3f495",
+ "lines": [
+  [
+   "vow 17",
+   "設我得佛，十方世界無量諸佛，不悉咨嗟稱我名者，不取正覺。"
+  ],
+  [
+   "vow 18",
+   "設我得佛，十方眾生，至心信樂，欲生我國，乃至十念，若不生者，不取正覺。唯除五逆，誹謗正法。"
+  ],
+  [
+   "vow 19",
+   "設我得佛，十方眾生，發菩提心，修諸功德，至心發願，欲生我國，臨壽終時，假令不與大眾圍繞現其人前者，不取正覺。"
+  ]
+ ]
+}

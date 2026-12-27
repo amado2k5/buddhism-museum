@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "tibetan",
+ "lang": "bo",
+ "dir": "ltr",
+ "edition": "Minor Tibetan Texts I, Asiatic Society, Calcutta 1919; Project Gutenberg 67451",
+ "translator": null,
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/van-manen-minor-tibetan-texts",
+ "url": "https://www.gutenberg.org/ebooks/67451",
+ "from": {
+  "file": "texts/passages/migtsema.json",
+  "version": 0
+ },
+ "hash": "3ca28eda1bb34a28ff46da64e448f1f27d451be2c7674db3d38a3fd6ff141aba",
+ "lines": [
+  [
+   "line 1",
+   "དམིགས་མེད་བརྩེ་བའི་གཏེར་ཆེན་སྤྱན་རས་གཟིགས ༎"
+  ],
+  [
+   "line 2",
+   "དྲི་མེད་མཁྱེན་པའི་དབང་པོ་འཇམ་པའི་དབྱངས ༎"
+  ],
+  [
+   "line 3",
+   "བདུད་དཔུང་མ་ལུས་འཇོམས་མཛད་གསང་བའི་བདག །"
+  ],
+  [
+   "line 4",
+   "གངས་ཅན་མཁས་པའི་གཙུག་རྒྱན་ཙོང་ཁ་པ ༎"
+  ],
+  [
+   "line 5",
+   "བློ་བཟང་གྲགས་པའི་ཞབས་ལ་གསོལ་བ་འདེབས ༎"
+  ]
+ ]
+}

@@ -45,6 +45,347 @@
     "The Chinese is punctuated by modern editors.",
     "There is no open English translation of the Chinese and the Tibetan here."
    ]
+  },
+  {
+   "passage": "passage/thig-1-11",
+   "file": "texts/passages/thig-1-11.json",
+   "versions": [
+    {
+     "id": "pali",
+     "version": 0,
+     "lang": "pi-Latn",
+     "lic": "pd",
+     "source": "source/therigatha-pali",
+     "note": "The ancient text is in the public domain by age"
+    },
+    {
+     "id": "english-sujato",
+     "version": 1,
+     "lic": "cc0",
+     "source": "source/therigatha-sujato",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    },
+    {
+     "id": "english-soma",
+     "version": 2,
+     "lic": "cc0",
+     "source": "source/therigatha-soma",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "pali",
+      "english-sujato",
+      "english-soma"
+     ],
+     "why": "The translations carry the segment numbers of the Pali text.",
+     "source": "source/therigatha-sujato"
+    }
+   ],
+   "notes": [
+    "The second English translation is by a nun."
+   ]
+  },
+  {
+   "passage": "passage/thig-5-10",
+   "file": "texts/passages/thig-5-10.json",
+   "versions": [
+    {
+     "id": "pali",
+     "version": 0,
+     "lang": "pi-Latn",
+     "lic": "pd",
+     "source": "source/therigatha-pali",
+     "note": "The ancient text is in the public domain by age"
+    },
+    {
+     "id": "english-sujato",
+     "version": 1,
+     "lic": "cc0",
+     "source": "source/therigatha-sujato",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    },
+    {
+     "id": "english-soma",
+     "version": 2,
+     "lic": "cc0",
+     "source": "source/therigatha-soma",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "pali",
+      "english-sujato",
+      "english-soma"
+     ],
+     "why": "The translations carry the segment numbers of the Pali text.",
+     "source": "source/therigatha-sujato"
+    }
+   ],
+   "notes": [
+    "The second English translation is by a nun."
+   ]
+  },
+  {
+   "passage": "passage/thig-6-6",
+   "file": "texts/passages/thig-6-6.json",
+   "versions": [
+    {
+     "id": "pali",
+     "version": 0,
+     "lang": "pi-Latn",
+     "lic": "pd",
+     "source": "source/therigatha-pali",
+     "note": "The ancient text is in the public domain by age"
+    },
+    {
+     "id": "english-sujato",
+     "version": 1,
+     "lic": "cc0",
+     "source": "source/therigatha-sujato",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    },
+    {
+     "id": "english-soma",
+     "version": 2,
+     "lic": "cc0",
+     "source": "source/therigatha-soma",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "pali",
+      "english-sujato",
+      "english-soma"
+     ],
+     "why": "The translations carry the segment numbers of the Pali text.",
+     "source": "source/therigatha-sujato"
+    }
+   ],
+   "notes": [
+    "The second English translation is by a nun."
+   ]
+  },
+  {
+   "passage": "passage/snp-1-8",
+   "file": "texts/passages/snp-1-8.json",
+   "versions": [
+    {
+     "id": "pali",
+     "version": 0,
+     "lang": "pi-Latn",
+     "lic": "pd",
+     "source": "source/sutta-nipata-pali",
+     "note": "The ancient text is in the public domain by age"
+    },
+    {
+     "id": "english-sujato",
+     "version": 1,
+     "lic": "cc0",
+     "source": "source/sutta-nipata-sujato",
+     "note": "CC0 1.0 (statement of the repository: all translations made in Bilara)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "pali",
+      "english-sujato"
+     ],
+     "why": "The translation carries the segment numbers of the Pali text.",
+     "source": "source/sutta-nipata-sujato"
+    }
+   ]
+  },
+  {
+   "passage": "passage/diamond-sutra-5",
+   "file": "texts/passages/diamond-sutra-5.json",
+   "versions": [
+    {
+     "id": "chinese-kumarajiva",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/diamond-sutra-kumarajiva",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    },
+    {
+     "id": "english-gemmell",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/diamond-sutra-gemmell",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "chinese-kumarajiva",
+      "english-gemmell"
+     ],
+     "why": "Both editions count the same 32 chapters.",
+     "source": "source/diamond-sutra-gemmell"
+    }
+   ],
+   "notes": [
+    "The Chinese is punctuated by modern editors. The English is of 1912; the notes of its translator are left out."
+   ]
+  },
+  {
+   "passage": "passage/diamond-sutra-32",
+   "file": "texts/passages/diamond-sutra-32.json",
+   "versions": [
+    {
+     "id": "chinese-kumarajiva",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/diamond-sutra-kumarajiva",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    },
+    {
+     "id": "english-gemmell",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/diamond-sutra-gemmell",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "chinese-kumarajiva",
+      "english-gemmell"
+     ],
+     "why": "Both editions count the same 32 chapters.",
+     "source": "source/diamond-sutra-gemmell"
+    }
+   ],
+   "notes": [
+    "The Chinese is punctuated by modern editors. The English is of 1912; the notes of its translator are left out."
+   ]
+  },
+  {
+   "passage": "passage/platform-sutra-two-verses",
+   "file": "texts/passages/platform-sutra-two-verses.json",
+   "versions": [
+    {
+     "id": "chinese",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/platform-sutra-chinese",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    },
+    {
+     "id": "english-suzuki",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/suzuki-essays-in-zen-buddhism",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "In the story the monk Shenxiu writes the first verse on a wall, and Huineng, who cannot write, has the second written beside it.",
+    "The English is of 1927 and may follow another edition of the Chinese, so the two are not set side by side line by line."
+   ]
+  },
+  {
+   "passage": "passage/larger-pure-land-sutra-vows-17-19",
+   "file": "texts/passages/larger-pure-land-sutra-vows-17-19.json",
+   "versions": [
+    {
+     "id": "chinese",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/larger-pure-land-sutra-chinese",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The edition does not number the vows; they are counted here in their order.",
+    "There is no open English translation of the Chinese on file."
+   ]
+  },
+  {
+   "passage": "passage/shinran-psalms-1-6",
+   "file": "texts/passages/shinran-psalms-1-6.json",
+   "versions": [
+    {
+     "id": "english-yamabe-beck",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/shinran-buddhist-psalms",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The Japanese text is not on file; this is an English translation alone."
+   ]
+  },
+  {
+   "passage": "passage/migtsema",
+   "file": "texts/passages/migtsema.json",
+   "versions": [
+    {
+     "id": "tibetan",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/van-manen-minor-tibetan-texts",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    },
+    {
+     "id": "english-van-manen",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/van-manen-minor-tibetan-texts",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [],
+   "notes": [
+    "The edition of 1919 says that this prayer is used in private more than in meetings.",
+    "The lines are not numbered in the edition, so text and translation are not set side by side line by line."
+   ]
+  },
+  {
+   "passage": "passage/song-of-the-eastern-snow-mountain",
+   "file": "texts/passages/song-of-the-eastern-snow-mountain.json",
+   "versions": [
+    {
+     "id": "tibetan",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/van-manen-minor-tibetan-texts",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    },
+    {
+     "id": "english-van-manen",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/van-manen-minor-tibetan-texts",
+     "note": "Public domain in the USA (statement of Project Gutenberg)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "tibetan",
+      "english-van-manen"
+     ],
+     "why": "The editor numbers the fourteen verses alike in the text and in the translation.",
+     "source": "source/van-manen-minor-tibetan-texts"
+    }
+   ],
+   "notes": [
+    "The numbers of the editor’s notes are left out. Everything else is the digital text as it stands, with a space in verse 2 where a point between syllables is missing."
+   ]
   }
  ]
 }

@@ -1,0 +1,123 @@
+{
+ "v": 1,
+ "id": "pali",
+ "lang": "pi-Latn",
+ "dir": "ltr",
+ "edition": "Mahāsaṅgīti edition, SuttaCentral bilara-data",
+ "translator": null,
+ "lic": "pd",
+ "terms": "The ancient text is in the public domain by age; the repository states CC0 for its translations and says nothing separate about this edition of the Pali",
+ "source": "source/therigatha-pali",
+ "url": "https://github.com/suttacentral/bilara-data/blob/8851e5e80806bf9983f0da10ddb0a9cb2032d8a0/root/pli/ms/sutta/kn/thig/thig5.10_root-pli-ms.json",
+ "from": {
+  "file": "texts/passages/thig-5-10.json",
+  "version": 0
+ },
+ "hash": "f4a5ec5866f2d8f2d582cdf2aa74d6c1842317488962d1c76552b66acce76016",
+ "lines": [
+  [
+   "thig5.10:0.1",
+   "Therīgāthā 5.10"
+  ],
+  [
+   "thig5.10:0.2",
+   "Pañcakanipāta"
+  ],
+  [
+   "thig5.10:0.3",
+   "Paṭācārātherīgāthā"
+  ],
+  [
+   "thig5.10:1.1",
+   "“Naṅgalehi kasaṁ khettaṁ,"
+  ],
+  [
+   "thig5.10:1.2",
+   "bījāni pavapaṁ chamā;"
+  ],
+  [
+   "thig5.10:1.3",
+   "Puttadārāni posentā,"
+  ],
+  [
+   "thig5.10:1.4",
+   "dhanaṁ vindanti māṇavā."
+  ],
+  [
+   "thig5.10:2.1",
+   "Kimahaṁ sīlasampannā,"
+  ],
+  [
+   "thig5.10:2.2",
+   "satthusāsanakārikā;"
+  ],
+  [
+   "thig5.10:2.3",
+   "Nibbānaṁ nādhigacchāmi,"
+  ],
+  [
+   "thig5.10:2.4",
+   "akusītā anuddhatā."
+  ],
+  [
+   "thig5.10:3.1",
+   "Pāde pakkhālayitvāna,"
+  ],
+  [
+   "thig5.10:3.2",
+   "udakesu karomahaṁ;"
+  ],
+  [
+   "thig5.10:3.3",
+   "Pādodakañca disvāna,"
+  ],
+  [
+   "thig5.10:3.4",
+   "thalato ninnamāgataṁ."
+  ],
+  [
+   "thig5.10:4.1",
+   "Tato cittaṁ samādhesiṁ,"
+  ],
+  [
+   "thig5.10:4.2",
+   "assaṁ bhadraṁvajāniyaṁ;"
+  ],
+  [
+   "thig5.10:4.3",
+   "Tato dīpaṁ gahetvāna,"
+  ],
+  [
+   "thig5.10:4.4",
+   "vihāraṁ pāvisiṁ ahaṁ;"
+  ],
+  [
+   "thig5.10:4.5",
+   "Seyyaṁ olokayitvāna,"
+  ],
+  [
+   "thig5.10:4.6",
+   "mañcakamhi upāvisiṁ."
+  ],
+  [
+   "thig5.10:5.1",
+   "Tato sūciṁ gahetvāna,"
+  ],
+  [
+   "thig5.10:5.2",
+   "vaṭṭiṁ okassayāmahaṁ;"
+  ],
+  [
+   "thig5.10:5.3",
+   "Padīpasseva nibbānaṁ,"
+  ],
+  [
+   "thig5.10:5.4",
+   "vimokkho ahu cetaso”ti."
+  ],
+  [
+   "thig5.10:6.1",
+   "… Paṭācārā therī …."
+  ]
+ ]
+}

@@ -1405,6 +1405,157 @@
    "inside": [
     "tradition/chinese-pure-land"
    ]
+  },
+  {
+   "id": "source/therigatha-pali",
+   "kind": "scripture",
+   "label": "Therīgāthā, Pali text",
+   "desc": "Mahāsaṅgīti edition, digital text of SuttaCentral",
+   "lic": "pd",
+   "url": "https://github.com/suttacentral/bilara-data/tree/8851e5e80806bf9983f0da10ddb0a9cb2032d8a0/root/pli/ms/sutta/kn/thig",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/theravada",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/therigatha-sujato",
+   "kind": "scripture",
+   "label": "Verses of the Senior Nuns, translated by Bhikkhu Sujato",
+   "desc": "English translation of the Therīgāthā; first draft by Jessica Walton",
+   "lic": "cc0",
+   "url": "https://github.com/suttacentral/bilara-data/tree/8851e5e80806bf9983f0da10ddb0a9cb2032d8a0/translation/en/sujato/sutta/kn/thig",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/theravada",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/therigatha-soma",
+   "kind": "scripture",
+   "label": "Verses of the Elder Bhikkhunis, translated by Bhikkhuni Soma",
+   "desc": "English translation of the Therīgāthā by a nun",
+   "lic": "cc0",
+   "url": "https://github.com/suttacentral/bilara-data/tree/8851e5e80806bf9983f0da10ddb0a9cb2032d8a0/translation/en/soma/sutta/kn/thig",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/theravada",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/sutta-nipata-pali",
+   "kind": "scripture",
+   "label": "Sutta Nipāta, Pali text",
+   "desc": "Mahāsaṅgīti edition, digital text of SuttaCentral",
+   "lic": "pd",
+   "url": "https://github.com/suttacentral/bilara-data/tree/8851e5e80806bf9983f0da10ddb0a9cb2032d8a0/root/pli/ms/sutta/kn/snp",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/theravada",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/sutta-nipata-sujato",
+   "kind": "scripture",
+   "label": "Anthology of Discourses, translated by Bhikkhu Sujato",
+   "desc": "English translation of the Sutta Nipāta",
+   "lic": "cc0",
+   "url": "https://github.com/suttacentral/bilara-data/tree/8851e5e80806bf9983f0da10ddb0a9cb2032d8a0/translation/en/sujato/sutta/kn/snp",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/theravada",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/diamond-sutra-kumarajiva",
+   "kind": "scripture",
+   "label": "金剛般若波羅蜜經",
+   "desc": "The Diamond Sutra in the Chinese of Kumārajīva, digital text",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/24098",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/diamond-sutra-gemmell",
+   "kind": "scripture",
+   "label": "The Diamond Sutra, translated by William Gemmell",
+   "desc": "English translation from the Chinese, London 1912",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/64623",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/platform-sutra-chinese",
+   "kind": "scripture",
+   "label": "六祖壇經",
+   "desc": "The Platform Sutra in Chinese, digital text",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/23844",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/chan"
+   ]
+  },
+  {
+   "id": "source/larger-pure-land-sutra-chinese",
+   "kind": "scripture",
+   "label": "佛說無量壽經",
+   "desc": "The Larger Pure Land Sutra in Chinese, digital text",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/25498",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/chinese-pure-land",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/van-manen-minor-tibetan-texts",
+   "kind": "scripture",
+   "label": "Minor Tibetan Texts, I: The Song of the Eastern Snow Mountain",
+   "desc": "Tibetan text and English translation by Johan van Manen, Asiatic Society, Calcutta 1919",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/67451",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/gelug"
+   ]
+  },
+  {
+   "id": "source/derge-kangyur-21",
+   "kind": "scripture",
+   "label": "Heart Sutra, Tohoku 21, in Tibetan",
+   "desc": "Derge Kangyur, digital text of Esukhia, volume 34",
+   "lic": "pd",
+   "url": "https://github.com/Esukhia/derge-kangyur",
+   "publisher": "Esukhia",
+   "inside": [
+    "tradition/tibetan-buddhism",
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/speyer-jatakamala",
+   "kind": "scripture",
+   "label": "The Gātakamālā, or Garland of Birth-Stories",
+   "desc": "Translated from the Sanskrit by J. S. Speyer",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/46984",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/buddhism"
+   ]
   }
  ]
 }
