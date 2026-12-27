@@ -21,3 +21,5 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 15 | 2026-12-26 | The openings in Pali, Chinese and Tibetan stand side by side. | None is a translation of another; equal rank must be visible. |
 | 16 | 2026-12-26 | Titles and our own words have no serifs; the texts of the traditions have them. | A visitor sees at once which words are the museum's. |
 | 17 | 2026-12-26 | A strong dyed yellow as the ground, with pale leaves on it. This changes the colours of decision 6. | A pale ground was too near to other museums of the group, by measurement. |
+| 18 | 2026-12-26 | The page on Myanmar is written, from the judgment of the International Court of Justice of 19 November 2026 alone. This replaces decision 12. | The document is published openly by a news site for courts. One primary document with paragraph numbers is stronger than many reports. |
+| 19 | 2026-12-26 | "A court found" is a kind of sentence of its own, as in the museum of Judaism. | A court's finding is neither evidence for a visitor to weigh nor one view. |

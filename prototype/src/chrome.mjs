@@ -20,8 +20,9 @@ export const fork = (...knots) => html`<div class="fork" data-n="${knots.length}
 export const handed = (list) => html`<ul class="hand">${list.map(([href, words, note]) => html`<li>${href ? html`<a href="${href}">${words}</a>` : words}${note ? html` <span class="gives">${note}</span>` : ''}</li>`)}</ul>`;
 
 /** A sentence with its kind. tradition: what a tradition tells; taught: what a school or teacher teaches;
- *  evidence: what inscriptions, objects or research show; view: one side's view; record: what a record states; witness: what a person who lived through it says. */
-const KIND = { tradition: 'The tradition tells', taught: 'Taught', evidence: 'Evidence', view: 'One view', record: 'Record', witness: 'Witness' };
+ *  evidence: what inscriptions, objects or research show; view: one side's view; record: what a record states; witness: what a person who lived through it says;
+ *  court: what a court has established as a fact. */
+const KIND = { tradition: 'The tradition tells', taught: 'Taught', evidence: 'Evidence', view: 'One view', record: 'Record', witness: 'Witness', court: 'A court found' };
 export const word = (kind, who, body) => html`<div class="word" data-kind="${kind}"><p class="who"><b>${KIND[kind]}</b> <span>${who}</span></p>${body}</div>`;
 
 export function figure(p, { lazy = true } = {}) {
