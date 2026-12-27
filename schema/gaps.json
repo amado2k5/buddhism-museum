@@ -6,232 +6,381 @@
   {
    "id": "family/theravada",
    "under": "Families",
-   "name": "Theravada"
+   "name": "Theravada",
+   "has": [
+    "tradition/theravada"
+   ]
   },
   {
    "id": "family/theravada/sri-lanka-siyam-amarapura-and-ramanna-fraternities",
    "under": "Theravada",
-   "name": "Sri Lanka: Siyam, Amarapura and Ramanna fraternities"
+   "name": "Sri Lanka: Siyam, Amarapura and Ramanna fraternities",
+   "has": [
+    "tradition/amarapura-nikaya",
+    "tradition/ramanna-nikaya",
+    "tradition/siyam-nikaya"
+   ]
   },
   {
    "id": "family/theravada/myanmar-and-its-nikayas",
    "under": "Theravada",
-   "name": "Myanmar and its nikayas"
+   "name": "Myanmar and its nikayas",
+   "has": [
+    "tradition/theravada-in-myanmar"
+   ]
   },
   {
    "id": "family/theravada/thailand-maha-nikaya-and-thammayut-the-forest",
    "under": "Theravada",
-   "name": "Thailand: Maha Nikaya and Thammayut, the forest tradition"
+   "name": "Thailand: Maha Nikaya and Thammayut, the forest tradition",
+   "has": [
+    "tradition/dhammayut-nikaya",
+    "tradition/thai-forest-tradition",
+    "tradition/theravada-in-thailand"
+   ]
   },
   {
    "id": "family/theravada/laos",
    "under": "Theravada",
-   "name": "Laos"
+   "name": "Laos",
+   "has": [
+    "tradition/theravada-in-laos"
+   ]
   },
   {
    "id": "family/theravada/cambodia-its-destruction-and-return",
    "under": "Theravada",
-   "name": "Cambodia, its destruction and return"
+   "name": "Cambodia, its destruction and return",
+   "has": [
+    "tradition/theravada-in-cambodia"
+   ]
   },
   {
    "id": "family/theravada/dai-of-yunnan",
    "under": "Theravada",
-   "name": "Dai of Yunnan"
+   "name": "Dai of Yunnan",
+   "has": [
+    "tradition/bulang-theravada",
+    "tradition/dai-theravada"
+   ]
   },
   {
    "id": "family/theravada/chittagong-and-the-barua",
    "under": "Theravada",
-   "name": "Chittagong and the Barua"
+   "name": "Chittagong and the Barua",
+   "left": "No file of the harvest says anything about the Barua or the Buddhists of Chittagong; a source has to be found first."
   },
   {
    "id": "family/theravada/khmer-krom-of-vietnam",
    "under": "Theravada",
-   "name": "Khmer Krom of Vietnam"
+   "name": "Khmer Krom of Vietnam",
+   "has": [
+    "tradition/khmer-theravada-in-vietnam"
+   ]
   },
   {
    "id": "family/chinese-traditions",
    "under": "Families",
-   "name": "Chinese traditions"
+   "name": "Chinese traditions",
+   "has": [
+    "tradition/chinese-buddhism"
+   ]
   },
   {
    "id": "family/chinese-traditions/chan",
    "under": "Chinese traditions",
-   "name": "Chan"
+   "name": "Chan",
+   "has": [
+    "tradition/chan"
+   ]
   },
   {
    "id": "family/chinese-traditions/pure-land",
    "under": "Chinese traditions",
-   "name": "Pure Land"
+   "name": "Pure Land",
+   "has": [
+    "tradition/chinese-pure-land"
+   ]
   },
   {
    "id": "family/chinese-traditions/tiantai",
    "under": "Chinese traditions",
-   "name": "Tiantai"
+   "name": "Tiantai",
+   "has": [
+    "tradition/tiantai"
+   ]
   },
   {
    "id": "family/chinese-traditions/huayan",
    "under": "Chinese traditions",
-   "name": "Huayan"
+   "name": "Huayan",
+   "has": [
+    "tradition/huayan"
+   ]
   },
   {
    "id": "family/chinese-traditions/vinaya",
    "under": "Chinese traditions",
-   "name": "Vinaya"
+   "name": "Vinaya",
+   "has": [
+    "tradition/nanshan-vinaya"
+   ]
   },
   {
    "id": "family/chinese-traditions/the-modern-orders-of-taiwan-tzu-chi",
    "under": "Chinese traditions",
-   "name": "the modern orders of Taiwan (Tzu Chi, Fo Guang Shan, Dharma Drum)"
+   "name": "the modern orders of Taiwan (Tzu Chi, Fo Guang Shan, Dharma Drum)",
+   "has": [
+    "tradition/dharma-drum-mountain",
+    "tradition/fo-guang-shan",
+    "tradition/tzu-chi"
+   ]
   },
   {
    "id": "family/chinese-traditions/hong-kong-and-the-overseas-chinese",
    "under": "Chinese traditions",
-   "name": "Hong Kong and the overseas Chinese"
+   "name": "Hong Kong and the overseas Chinese",
+   "has": [
+    "tradition/chinese-buddhism-in-myanmar"
+   ]
   },
   {
    "id": "family/japanese-traditions",
    "under": "Families",
-   "name": "Japanese traditions"
+   "name": "Japanese traditions",
+   "has": [
+    "tradition/japanese-buddhism"
+   ]
   },
   {
    "id": "family/japanese-traditions/tendai",
    "under": "Japanese traditions",
-   "name": "Tendai"
+   "name": "Tendai",
+   "has": [
+    "tradition/tendai"
+   ]
   },
   {
    "id": "family/japanese-traditions/shingon",
    "under": "Japanese traditions",
-   "name": "Shingon"
+   "name": "Shingon",
+   "has": [
+    "tradition/shingon"
+   ]
   },
   {
    "id": "family/japanese-traditions/jodo-and-jodo-shin",
    "under": "Japanese traditions",
-   "name": "Jodo and Jodo Shin"
+   "name": "Jodo and Jodo Shin",
+   "has": [
+    "tradition/jodo-shinshu",
+    "tradition/jodo-shu"
+   ]
   },
   {
    "id": "family/japanese-traditions/rinzai-soto-and-obaku-zen",
    "under": "Japanese traditions",
-   "name": "Rinzai, Soto and Obaku Zen"
+   "name": "Rinzai, Soto and Obaku Zen",
+   "has": [
+    "tradition/obaku",
+    "tradition/rinzai",
+    "tradition/soto-zen"
+   ]
   },
   {
    "id": "family/japanese-traditions/nichiren-schools",
    "under": "Japanese traditions",
-   "name": "Nichiren schools"
+   "name": "Nichiren schools",
+   "has": [
+    "tradition/nichiren-buddhism"
+   ]
   },
   {
    "id": "family/japanese-traditions/shugendo-as-neighbour",
    "under": "Japanese traditions",
-   "name": "Shugendo as neighbour"
+   "name": "Shugendo as neighbour",
+   "has": [
+    "tradition/shugendo"
+   ]
   },
   {
    "id": "family/japanese-traditions/lay-movements-soka-gakkai-rissho-kosei-kai",
    "under": "Japanese traditions",
-   "name": "lay movements: Soka Gakkai, Rissho Kosei-kai and others, in their own words and their critics'"
+   "name": "lay movements: Soka Gakkai, Rissho Kosei-kai and others, in their own words and their critics'",
+   "has": [
+    "tradition/reiyukai",
+    "tradition/rissho-koseikai",
+    "tradition/soka-gakkai"
+   ]
   },
   {
    "id": "family/korean-traditions",
    "under": "Families",
-   "name": "Korean traditions"
+   "name": "Korean traditions",
+   "has": [
+    "tradition/korean-buddhism"
+   ]
   },
   {
    "id": "family/korean-traditions/jogye-and-taego-orders",
    "under": "Korean traditions",
-   "name": "Jogye and Taego orders"
+   "name": "Jogye and Taego orders",
+   "has": [
+    "tradition/jogye-order"
+   ]
   },
   {
    "id": "family/korean-traditions/won-buddhism-membership-described-in-its-own",
    "under": "Korean traditions",
-   "name": "Won Buddhism (membership described in its own words)"
+   "name": "Won Buddhism (membership described in its own words)",
+   "has": [
+    "tradition/won-buddhism"
+   ]
   },
   {
    "id": "family/vietnamese-traditions",
    "under": "Families",
-   "name": "Vietnamese traditions"
+   "name": "Vietnamese traditions",
+   "has": [
+    "tradition/vietnamese-buddhism"
+   ]
   },
   {
    "id": "family/vietnamese-traditions/thien-and-pure-land",
    "under": "Vietnamese traditions",
-   "name": "Thien and Pure Land"
+   "name": "Thien and Pure Land",
+   "has": [
+    "tradition/truc-lam"
+   ]
   },
   {
    "id": "family/vietnamese-traditions/plum-village-and-engaged-buddhism",
    "under": "Vietnamese traditions",
-   "name": "Plum Village and Engaged Buddhism"
+   "name": "Plum Village and Engaged Buddhism",
+   "has": [
+    "tradition/plum-village"
+   ]
   },
   {
    "id": "family/vietnamese-traditions/hoa-hao-membership-disputed",
    "under": "Vietnamese traditions",
-   "name": "Hoa Hao (membership disputed)"
+   "name": "Hoa Hao (membership disputed)",
+   "left": "No file of the harvest is about Hòa Hảo, neither its own words nor a study."
   },
   {
    "id": "family/tibetan-traditions",
    "under": "Families",
-   "name": "Tibetan traditions"
+   "name": "Tibetan traditions",
+   "has": [
+    "tradition/tibetan-buddhism"
+   ]
   },
   {
    "id": "family/tibetan-traditions/nyingma",
    "under": "Tibetan traditions",
-   "name": "Nyingma"
+   "name": "Nyingma",
+   "has": [
+    "tradition/nyingma"
+   ]
   },
   {
    "id": "family/tibetan-traditions/kagyu",
    "under": "Tibetan traditions",
-   "name": "Kagyu"
+   "name": "Kagyu",
+   "has": [
+    "tradition/kagyu"
+   ]
   },
   {
    "id": "family/tibetan-traditions/sakya",
    "under": "Tibetan traditions",
-   "name": "Sakya"
+   "name": "Sakya",
+   "has": [
+    "tradition/sakya"
+   ]
   },
   {
    "id": "family/tibetan-traditions/gelug",
    "under": "Tibetan traditions",
-   "name": "Gelug"
+   "name": "Gelug",
+   "has": [
+    "tradition/gelug"
+   ]
   },
   {
    "id": "family/tibetan-traditions/jonang",
    "under": "Tibetan traditions",
-   "name": "Jonang"
+   "name": "Jonang",
+   "has": [
+    "tradition/jonang"
+   ]
   },
   {
    "id": "family/tibetan-traditions/bon-its-own-account-of-itself-and",
    "under": "Tibetan traditions",
-   "name": "Bon (its own account of itself, and the Buddhist one)"
+   "name": "Bon (its own account of itself, and the Buddhist one)",
+   "has": [
+    "tradition/bon"
+   ]
   },
   {
    "id": "family/tibetan-traditions/rime",
    "under": "Tibetan traditions",
-   "name": "Rime"
+   "name": "Rime",
+   "left": "The files on hand name the Rimé movement in book titles only; none describes it."
   },
   {
    "id": "family/the-himalaya-and-mongolia",
    "under": "Families",
-   "name": "The Himalaya and Mongolia"
+   "name": "The Himalaya and Mongolia",
+   "has": [
+    "tradition/drukpa",
+    "tradition/mongolian-buddhism"
+   ]
   },
   {
    "id": "family/the-himalaya-and-mongolia/bhutan",
    "under": "The Himalaya and Mongolia",
-   "name": "Bhutan"
+   "name": "Bhutan",
+   "has": [
+    "place/bhutan",
+    "tradition/drukpa"
+   ]
   },
   {
    "id": "family/the-himalaya-and-mongolia/ladakh-sikkim-spiti",
    "under": "The Himalaya and Mongolia",
-   "name": "Ladakh, Sikkim, Spiti"
+   "name": "Ladakh, Sikkim, Spiti",
+   "has": [
+    "tradition/buddhism-in-ladakh",
+    "tradition/buddhism-in-sikkim"
+   ]
   },
   {
    "id": "family/the-himalaya-and-mongolia/sherpa-and-tamang",
    "under": "The Himalaya and Mongolia",
-   "name": "Sherpa and Tamang"
+   "name": "Sherpa and Tamang",
+   "has": [
+    "tradition/sherpa-buddhism"
+   ]
   },
   {
    "id": "family/the-himalaya-and-mongolia/mongolia-its-destruction-and-return",
    "under": "The Himalaya and Mongolia",
-   "name": "Mongolia, its destruction and return"
+   "name": "Mongolia, its destruction and return",
+   "has": [
+    "tradition/mongolian-buddhism"
+   ]
   },
   {
    "id": "family/the-himalaya-and-mongolia/buryatia-kalmykia-tuva",
    "under": "The Himalaya and Mongolia",
-   "name": "Buryatia, Kalmykia, Tuva"
+   "name": "Buryatia, Kalmykia, Tuva",
+   "has": [
+    "tradition/buryat-buddhism",
+    "tradition/kalmyk-buddhism",
+    "tradition/tuvan-buddhism"
+   ]
   },
   {
    "id": "family/newar-buddhism",
@@ -244,127 +393,214 @@
   {
    "id": "family/newar-buddhism/the-sanskrit-tradition-of-the-kathmandu-valley",
    "under": "Newar Buddhism",
-   "name": "the Sanskrit tradition of the Kathmandu valley, its vihara and its priests"
+   "name": "the Sanskrit tradition of the Kathmandu valley, its vihara and its priests",
+   "has": [
+    "tradition/newar-buddhism"
+   ]
   },
   {
    "id": "family/india-old-and-new",
    "under": "Families",
-   "name": "India, old and new"
+   "name": "India, old and new",
+   "has": [
+    "tradition/navayana",
+    "tradition/sthavira"
+   ]
   },
   {
    "id": "family/india-old-and-new/the-early-schools-sthavira-mahasanghika-sarvastivada-dharmaguptaka",
    "under": "India, old and new",
-   "name": "the early schools (Sthavira, Mahasanghika, Sarvastivada, Dharmaguptaka and others)"
+   "name": "the early schools (Sthavira, Mahasanghika, Sarvastivada, Dharmaguptaka and others)",
+   "has": [
+    "tradition/dharmaguptaka",
+    "tradition/mahasanghika",
+    "tradition/sarvastivada",
+    "tradition/sthavira"
+   ]
   },
   {
    "id": "family/india-old-and-new/nalanda-vikramashila",
    "under": "India, old and new",
-   "name": "Nalanda, Vikramashila"
+   "name": "Nalanda, Vikramashila",
+   "has": [
+    "place/nalanda"
+   ]
   },
   {
    "id": "family/india-old-and-new/ambedkar-and-the-navayana",
    "under": "India, old and new",
-   "name": "Ambedkar and the Navayana"
+   "name": "Ambedkar and the Navayana",
+   "has": [
+    "tradition/navayana"
+   ]
   },
   {
    "id": "family/india-old-and-new/indian-theravada-revival",
    "under": "India, old and new",
-   "name": "Indian Theravada revival"
+   "name": "Indian Theravada revival",
+   "has": [
+    "tradition/maha-bodhi-society"
+   ]
   },
   {
    "id": "family/lands-where-it-was-and-is-no",
    "under": "Families",
-   "name": "Lands where it was and is no more"
+   "name": "Lands where it was and is no more",
+   "has": [
+    "tradition/buddhism-in-gandhara",
+    "tradition/buddhism-in-khotan"
+   ]
   },
   {
    "id": "family/lands-where-it-was-and-is-no/gandhara-and-bactria",
    "under": "Lands where it was and is no more",
-   "name": "Gandhara and Bactria"
+   "name": "Gandhara and Bactria",
+   "has": [
+    "tradition/buddhism-in-gandhara"
+   ]
   },
   {
    "id": "family/lands-where-it-was-and-is-no/khotan-kucha-turfan-dunhuang",
    "under": "Lands where it was and is no more",
-   "name": "Khotan, Kucha, Turfan, Dunhuang"
+   "name": "Khotan, Kucha, Turfan, Dunhuang",
+   "has": [
+    "place/kucha",
+    "place/mogao",
+    "tradition/buddhism-in-khotan",
+    "tradition/uyghur-buddhism"
+   ]
   },
   {
    "id": "family/lands-where-it-was-and-is-no/the-maldives",
    "under": "Lands where it was and is no more",
-   "name": "the Maldives"
+   "name": "the Maldives",
+   "left": "No file of the harvest speaks of Buddhism on the Maldives."
   },
   {
    "id": "family/lands-where-it-was-and-is-no/java-and-sumatra-srivijaya-borobudur-with-the",
    "under": "Lands where it was and is no more",
-   "name": "Java and Sumatra (Srivijaya, Borobudur) with the small community of today"
+   "name": "Java and Sumatra (Srivijaya, Borobudur) with the small community of today",
+   "has": [
+    "place/borobudur",
+    "tradition/buddhism-in-srivijaya"
+   ]
   },
   {
    "id": "family/lands-where-it-was-and-is-no/champa",
    "under": "Lands where it was and is no more",
-   "name": "Champa"
+   "name": "Champa",
+   "has": [
+    "tradition/buddhism-in-champa"
+   ]
   },
   {
    "id": "family/nuns-and-laywomen",
    "under": "Families",
-   "name": "Nuns and laywomen"
+   "name": "Nuns and laywomen",
+   "has": [
+    "tradition/bhikkhuni-order-in-sri-lanka",
+    "tradition/tibetan-nuns"
+   ]
   },
   {
    "id": "family/nuns-and-laywomen/mahapajapati-and-the-therigatha-as-texts-tell",
    "under": "Nuns and laywomen",
-   "name": "Mahapajapati and the Therigatha as texts tell of them"
+   "name": "Mahapajapati and the Therigatha as texts tell of them",
+   "left": "Comes with the passages: the verses of the nuns are on file, the page is not made yet."
   },
   {
    "id": "family/nuns-and-laywomen/bhikkhuni-lineages-and-their-revival-each-side",
    "under": "Nuns and laywomen",
-   "name": "bhikkhuni lineages and their revival, each side in its own words"
+   "name": "bhikkhuni lineages and their revival, each side in its own words",
+   "has": [
+    "tradition/bhikkhuni-order-in-sri-lanka"
+   ]
   },
   {
    "id": "family/nuns-and-laywomen/mae-chi-thilashin-dasa-sil-mata",
    "under": "Nuns and laywomen",
-   "name": "mae chi, thilashin, dasa sil mata"
+   "name": "mae chi, thilashin, dasa sil mata",
+   "has": [
+    "tradition/mae-chi",
+    "tradition/sil-mata"
+   ]
   },
   {
    "id": "family/nuns-and-laywomen/tibetan-nuns",
    "under": "Nuns and laywomen",
-   "name": "Tibetan nuns"
+   "name": "Tibetan nuns",
+   "has": [
+    "tradition/tibetan-nuns"
+   ]
   },
   {
    "id": "family/the-global-west-and-new-communities",
    "under": "Families",
-   "name": "The global West and new communities"
+   "name": "The global West and new communities",
+   "has": [
+    "tradition/diamond-sangha",
+    "tradition/triratna"
+   ]
   },
   {
    "id": "family/the-global-west-and-new-communities/asian-migrants-temples-in-america-australia-europe",
    "under": "The global West and new communities",
-   "name": "Asian migrants' temples in America, Australia, Europe"
+   "name": "Asian migrants' temples in America, Australia, Europe",
+   "has": [
+    "tradition/buddhists-in-new-zealand",
+    "tradition/fo-guang-shan",
+    "tradition/vietnamese-buddhists-in-france"
+   ]
   },
   {
    "id": "family/the-global-west-and-new-communities/convert-communities-zen-insight-meditation-tibetan-centres",
    "under": "The global West and new communities",
-   "name": "convert communities: Zen, insight meditation, Tibetan centres, Triratna"
+   "name": "convert communities: Zen, insight meditation, Tibetan centres, Triratna",
+   "has": [
+    "tradition/diamond-sangha",
+    "tradition/triratna"
+   ]
   },
   {
    "id": "family/the-global-west-and-new-communities/secular-mindfulness-and-its-critics",
    "under": "The global West and new communities",
-   "name": "secular mindfulness and its critics"
+   "name": "secular mindfulness and its critics",
+   "has": [
+    "tradition/secular-buddhism"
+   ]
   },
   {
    "id": "family/the-global-west-and-new-communities/africa-and-latin-america",
    "under": "The global West and new communities",
-   "name": "Africa and Latin America"
+   "name": "Africa and Latin America",
+   "has": [
+    "tradition/diamond-sangha",
+    "tradition/sgi-south-africa"
+   ]
   },
   {
    "id": "family/membership-disputed",
    "under": "Families",
-   "name": "Membership disputed"
+   "name": "Membership disputed",
+   "has": [
+    "tradition/soka-gakkai",
+    "tradition/won-buddhism"
+   ]
   },
   {
    "id": "family/membership-disputed/new-movements-of-east-asia-that-call",
    "under": "Membership disputed",
-   "name": "new movements of East Asia that call themselves Buddhist, and who disagrees"
+   "name": "new movements of East Asia that call themselves Buddhist, and who disagrees",
+   "has": [
+    "tradition/soka-gakkai",
+    "tradition/won-buddhism"
+   ]
   },
   {
    "id": "family/membership-disputed/new-kadampa",
    "under": "Membership disputed",
-   "name": "New Kadampa"
+   "name": "New Kadampa",
+   "left": "No file of the harvest is about the New Kadampa Tradition or about those who dispute its place."
   },
   {
    "id": "axis/time/the-buddha-the-traditions-account-and-what",
@@ -813,7 +1049,12 @@
   {
    "id": "axis/life/monks-and-nuns-novices-children-laywomen-and",
    "under": "Life",
-   "name": "monks and nuns, novices, children, laywomen and laymen, food, work, money, death, Buddhists as minorities"
+   "name": "monks and nuns, novices, children, laywomen and laymen, food, work, money, death, Buddhists as minorities",
+   "has": [
+    "tradition/jogye-order",
+    "tradition/mae-chi",
+    "tradition/sil-mata"
+   ]
   },
   {
    "id": "axis/hard-subjects/the-rohingya-in-myanmar-labelled-perspectives-established",

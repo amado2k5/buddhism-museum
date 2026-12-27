@@ -27,6 +27,11 @@
    "lang": "bo"
   },
   {
+   "id": "deva",
+   "lang": "hi",
+   "device": true
+  },
+  {
    "id": "hang",
    "lang": "ko",
    "device": true
