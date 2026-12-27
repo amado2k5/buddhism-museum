@@ -10,7 +10,7 @@
  "source": "source/derge-337",
  "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/",
  "from": {
-  "file": "dhammacakkappavattana-sn-56-11.json",
+  "file": "texts/samples/dhammacakkappavattana-sn-56-11.json",
   "version": 3
  },
  "hash": "36c44f597cd7fd3d72f895bb1e9a11530177e9b2dc58902d6ab0d751148f6328",

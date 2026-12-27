@@ -6,6 +6,7 @@
  "records": [
   {
    "id": "tradition/buddhism",
+   "unfiled": "The museum's own subject; its number is in the engine's register of museums.",
    "kind": "family",
    "label": "Buddhism",
    "src": [
@@ -18,6 +19,7 @@
   },
   {
    "id": "tradition/newar-buddhism",
+   "file": "texts/samples/prototype-records.json",
    "kind": "school",
    "label": "Newar Buddhism",
    "src": [
@@ -30,6 +32,7 @@
   },
   {
    "id": "tradition/jodo-shinshu",
+   "file": "texts/samples/prototype-records.json",
    "kind": "school",
    "label": "Jōdo Shinshū",
    "names": [
@@ -48,6 +51,7 @@
   },
   {
    "id": "work/samyutta-nikaya",
+   "file": "texts/samples/dhammacakkappavattana-sn-56-11.json",
    "kind": "text",
    "label": "Saṁyutta Nikāya",
    "names": [
@@ -67,6 +71,7 @@
   },
   {
    "id": "passage/sn-56-11",
+   "file": "texts/samples/dhammacakkappavattana-sn-56-11.json",
    "kind": "discourse",
    "label": "Saṁyutta Nikāya 56.11",
    "rel": [
@@ -84,6 +89,7 @@
   },
   {
    "id": "place/bodh-gaya",
+   "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "site",
    "label": "Bodh Gaya",
    "geo": [
@@ -100,6 +106,7 @@
   },
   {
    "id": "place/anuradhapura",
+   "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "ancient-city",
    "label": "Anuradhapura",
    "geo": [
@@ -116,6 +123,7 @@
   },
   {
    "id": "place/taxila",
+   "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "ancient-city",
    "label": "Taxila",
    "geo": [
@@ -132,6 +140,7 @@
   },
   {
    "id": "object/perfection-of-wisdom-cleveland-1938-301",
+   "file": "datasets/museums/cleveland-data.json",
    "kind": "manuscript",
    "label": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines",
    "start": {
@@ -191,6 +200,7 @@
   },
   {
    "id": "holder/cleveland-museum-of-art",
+   "file": "datasets/museums/cleveland-data.json",
    "kind": "museum",
    "label": "The Cleveland Museum of Art",
    "src": [
