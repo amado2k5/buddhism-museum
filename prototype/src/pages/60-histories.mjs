@@ -2,8 +2,8 @@
 import { html, page, ph, src, knot, strand, handed, word } from '../chrome.mjs';
 import { HOME } from '../common.mjs';
 
-const COPY = 'https://courthousenews.com/wp-content/uploads/2026/11/the-gambia-v-myanmar-icj-judgment.pdf';
-const icj = (paras) => src({ title: 'The Gambia v. Myanmar, judgment of 19 November 2026', by: 'International Court of Justice', where: `${paras}; read in the copy at ${COPY}`, licence: 'told in our own words', checked: false });
+const FILE = 'https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-jud-01-00-en.pdf';
+const icj = (paras) => src({ title: 'The Gambia v. Myanmar, judgment of 19 November 2026', by: 'International Court of Justice', where: `${paras}; the court's own file: ${FILE}`, licence: 'told in our own words', checked: false });
 
 export default function () {
   const landing = () => page({ path: '/histories/', title: 'Hard histories', desc: 'Painful history in Buddhist lands. One page is written; the others wait for their sources.', crumb: [HOME],
