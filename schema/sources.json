@@ -1,0 +1,84 @@
+{
+ "about": "The sources of the first small piece.",
+ "sources": [
+  {
+   "id": "source/buddhism-museum",
+   "kind": "reference",
+   "label": "Handed On",
+   "desc": "The choices of this museum itself",
+   "lic": "cc0",
+   "url": "https://buddhism.islam.museum/",
+   "publisher": "Handed On"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "database",
+   "label": "Wikidata",
+   "desc": "The free knowledge base. Anyone can edit it; the museum takes names from it and no more",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://pleiades.stoa.org/downloads",
+   "publisher": "Pleiades"
+  },
+  {
+   "id": "source/cleveland-open-access",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://clevelandart.org/open-access",
+   "publisher": "The Cleveland Museum of Art"
+  },
+  {
+   "id": "source/sn-56-11-pali",
+   "kind": "scripture",
+   "label": "Saṁyutta Nikāya 56.11, Mahāsaṅgīti edition, SuttaCentral",
+   "lic": "pd",
+   "url": "https://github.com/suttacentral/bilara-data",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/sn-56-11-sujato",
+   "kind": "scripture",
+   "label": "Linked Discourses 56.11, translated by Bhikkhu Sujato",
+   "lic": "cc0",
+   "url": "https://github.com/suttacentral/bilara-data",
+   "publisher": "SuttaCentral",
+   "inside": [
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/sa-379",
+   "kind": "scripture",
+   "label": "Saṃyuktāgama 379, Chinese Wikisource",
+   "lic": "cc-by-sa",
+   "url": "https://zh.wikisource.org/w/index.php?oldid=2010765",
+   "publisher": "Wikisource",
+   "inside": [
+    "tradition/buddhism"
+   ]
+  },
+  {
+   "id": "source/derge-337",
+   "kind": "scripture",
+   "label": "Derge Kangyur, volume 72, digital text of Esukhia",
+   "lic": "pd",
+   "url": "https://github.com/Esukhia/derge-kangyur",
+   "publisher": "Esukhia",
+   "inside": [
+    "tradition/buddhism"
+   ]
+  }
+ ]
+}

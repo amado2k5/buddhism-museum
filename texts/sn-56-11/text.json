@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "passage": "passage/sn-56-11",
+ "title": "Saṁyutta Nikāya 56.11, with parallels",
+ "system": "Pali: collection chapter.discourse:segment. Chinese: Saṃyuktāgama SA 379, Taishō 99, fascicle 15. Tibetan: Tōhoku 337, Derge Kangyur, volume 72, folio.line",
+ "versions": [
+  "pali",
+  "english-sujato",
+  "chinese-sa-379",
+  "tibetan-derge-337"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "pali",
+    "english-sujato"
+   ],
+   "why": "The translation carries the segment numbers of the Pali text.",
+   "source": "source/sn-56-11-sujato"
+  }
+ ],
+ "notes": [
+  "The Chinese is punctuated by modern editors.",
+  "There is no open English translation of the Chinese and the Tibetan here."
+ ]
+}

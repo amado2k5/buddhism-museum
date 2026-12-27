@@ -1,0 +1,57 @@
+{
+ "country": {
+  "slug": "buddhism",
+  "name": "Buddhism",
+  "wikidata": "Q748"
+ },
+ "engine": {
+  "ref": "e220443afaac31f5a539d1da43826cf0fe82b90b",
+  "sha": "e220443afaac31f5a539d1da43826cf0fe82b90b"
+ },
+ "lang": "en",
+ "title": "Handed On",
+ "short_title": "Buddhism",
+ "tagline": "A museum of Buddhism: what was handed on, by whom, and where.",
+ "themes": {
+  "dark": "Night",
+  "light": "Day"
+ },
+ "scripts": [
+  {
+   "id": "hani",
+   "lang": "lzh",
+   "device": true
+  },
+  {
+   "id": "tibt",
+   "lang": "bo"
+  }
+ ],
+ "map": {
+  "frame": [
+   60,
+   5,
+   145,
+   45
+  ],
+  "known": {
+   "north_of": [
+    "place/taxila",
+    "place/anuradhapura"
+   ],
+   "east_of": [
+    "place/bodh-gaya",
+    "place/taxila"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 1,
+  "same_point": 1,
+  "min_nodes": 5
+ },
+ "budgets": {
+  "scripts": 50000,
+  "fonts": 320000
+ }
+}
