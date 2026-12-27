@@ -22,7 +22,7 @@ names it; the last line for a path wins.
 | B. R. Ambedkar, Writings and Speeches | volume 11, *The Buddha and His Dhamma* | 1 file | public domain in India by the author's death in 1956; the editors' notes are not |
 | Courts and the United Nations | the judgment in Gambia v. Myanmar, two reports on Myanmar, one on Sri Lanka, the Khmer Rouge tribunal | 5 files | cite only |
 | Reports on abuse in Buddhist communities | Rigpa and Shambhala | 3 files | cite only |
-| The Met, Cleveland, National Gallery of Art | pictures of objects | 443 so far, still running | CC0 |
+| The Met, Cleveland, National Gallery of Art | pictures of objects | 443 looked at, 422 to use | CC0 |
 
 **Chosen and waiting for their turn:** 267 books of the Internet Archive (11.8 GB), 188 lists of pictures on Wikimedia Commons, 35 records of
 Zenodo (Tibetan and Pyu texts, Dunhuang Chan texts), lists of monasteries, people, texts and festivals from Wikidata.
@@ -40,7 +40,7 @@ Zenodo (Tibetan and Pyu texts, Dunhuang Chan texts), lists of monasteries, peopl
 ## What a builder must keep to
 
 1. **Licence and credit of each file.** They stand in its manifest line.
-2. **Pictures.** Use none until `sources/pictures-buddhism-review.jsonl` is on the drive. The first list misses the mark `holy-figure` on many
+2. **Pictures.** `sources/pictures-buddhism-review.jsonl` on the drive decides, not the first list, which missed the mark `holy-figure` on 97
    pictures. A picture so marked stands only on an inside page, whole and with a note; never in a preview, loader, error page or footer.
 3. **Figures with a consort** are explained in the tradition's own words, never as erotic art.
 4. **Heads and hands of statues** were often broken off for sale. Say how the object left its country, or that it is not known.
@@ -66,5 +66,5 @@ A zero means "no title has the word". It does not mean that nothing exists.
 
 ## What was checked
 
-The files named in the manifests are there. **Not done yet:** opening every file, comparing checksums, reviewing the pictures, screening the
-books' text. Nobody has read the books.
+The files named in the manifests are there. The pictures were looked at on contact sheets: 15 are weak and 6 are left out. **Not done yet:**
+opening every file, comparing checksums, screening the books' text. Nobody has read the books.
