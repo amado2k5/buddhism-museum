@@ -1,0 +1,88 @@
+{
+ "about": "The typefaces of the museum, from Google Fonts, each under the SIL Open Font License.",
+ "faces": [
+  {
+   "family": "Noto Serif",
+   "file": "NotoSerif[wdth,wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ],
+    "wdth": 100
+   },
+   "regular": {
+    "wght": 400,
+    "wdth": 100
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-notoserif.txt"
+  },
+  {
+   "family": "Noto Serif",
+   "file": "NotoSerif-Italic[wdth,wght].ttf",
+   "weight": "400 700",
+   "style": "italic",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ],
+    "wdth": 100
+   },
+   "regular": {
+    "wght": 400,
+    "wdth": 100
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-notoserif.txt"
+  },
+  {
+   "family": "Ysabeau",
+   "file": "Ysabeau[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ],
+   "licence": "OFL-ysabeau.txt"
+  },
+  {
+   "family": "Noto Serif Tibetan",
+   "file": "NotoSerifTibetan[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "subsets": [
+    "tibt"
+   ],
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "licence": "OFL-notoseriftibetan.txt"
+  }
+ ]
+}

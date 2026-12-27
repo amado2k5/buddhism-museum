@@ -1,0 +1,204 @@
+{
+ "v": 1,
+ "about": "The first small piece of the museum, copied by a program from files of the harvest.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "tradition/buddhism",
+   "kind": "family",
+   "label": "Buddhism",
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q748",
+     "url": "https://www.wikidata.org/wiki/Q748"
+    }
+   ]
+  },
+  {
+   "id": "tradition/newar-buddhism",
+   "kind": "school",
+   "label": "Newar Buddhism",
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q3655926, revision 2268658991",
+     "url": "https://www.wikidata.org/w/index.php?title=Q3655926&oldid=2268658991"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jodo-shinshu",
+   "kind": "school",
+   "label": "Jōdo Shinshū",
+   "names": [
+    {
+     "t": "浄土真宗",
+     "lang": "ja"
+    }
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q912221, revision 2588402305",
+     "url": "https://www.wikidata.org/w/index.php?title=Q912221&oldid=2588402305"
+    }
+   ]
+  },
+  {
+   "id": "work/samyutta-nikaya",
+   "kind": "text",
+   "label": "Saṁyutta Nikāya",
+   "names": [
+    {
+     "t": "Linked Discourses",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "src": [
+    {
+     "id": "source/sn-56-11-sujato",
+     "loc": "the title of the collection, segment 0.1"
+    }
+   ],
+   "tie": "This museum shows a discourse of it."
+  },
+  {
+   "id": "passage/sn-56-11",
+   "kind": "discourse",
+   "label": "Saṁyutta Nikāya 56.11",
+   "rel": [
+    [
+     "passage_of",
+     "work/samyutta-nikaya"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sn-56-11-sujato",
+     "loc": "56.11"
+    }
+   ]
+  },
+  {
+   "id": "place/bodh-gaya",
+   "kind": "site",
+   "label": "Bodh Gaya",
+   "geo": [
+    24.699188,
+    84.987942
+   ],
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "963537714",
+     "url": "https://pleiades.stoa.org/places/963537714"
+    }
+   ]
+  },
+  {
+   "id": "place/anuradhapura",
+   "kind": "ancient-city",
+   "label": "Anuradhapura",
+   "geo": [
+    8.32444,
+    80.41276
+   ],
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "49863",
+     "url": "https://pleiades.stoa.org/places/49863"
+    }
+   ]
+  },
+  {
+   "id": "place/taxila",
+   "kind": "ancient-city",
+   "label": "Taxila",
+   "geo": [
+    33.745685,
+    72.815207
+   ],
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "60083",
+     "url": "https://pleiades.stoa.org/places/60083"
+    }
+   ]
+  },
+  {
+   "id": "object/perfection-of-wisdom-cleveland-1938-301",
+   "kind": "manuscript",
+   "label": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines",
+   "start": {
+    "y": 1119
+   },
+   "dated": [
+    {
+     "k": "start",
+     "cal": "nepal",
+     "t": "year 239 of the Newar Samvat, in the month of Ashvina",
+     "s": 0
+    }
+   ],
+   "said": [
+    {
+     "k": "record",
+     "t": "The Cleveland Museum of Art reads in the colophon that a monk from Nepal, Aryashrimittra, travelled to a monastic university in India and had this copy made there.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1938.301"
+    },
+    {
+     "k": "date as the museum gives it",
+     "v": "Sunday, September 14, 1119"
+    },
+    {
+     "k": "material",
+     "v": "Covers: Gum tempera, colors, and paper on wood; pages: gum tempera and ink on palm leaves"
+    },
+    {
+     "k": "dimensions",
+     "v": "Covers overall: 6.5 x 57 x 1.5 cm (2 9/16 x 22 7/16 x 9/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Eastern India, Bihar, Vikramashila Monastery. Paintings: Nepal, Kathmandu"
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "1938.301",
+     "url": "https://clevelandart.org/art/1938.301"
+    }
+   ],
+   "tie": "The Cleveland Museum of Art calls it a copy of a sacred Buddhist philosophical text."
+  },
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "kind": "museum",
+   "label": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "the name of the museum in its open data"
+    }
+   ]
+  }
+ ]
+}

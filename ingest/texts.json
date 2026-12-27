@@ -1,0 +1,50 @@
+{
+ "passages": [
+  {
+   "passage": "passage/sn-56-11",
+   "file": "dhammacakkappavattana-sn-56-11.json",
+   "title": "Saṁyutta Nikāya 56.11, with parallels",
+   "versions": [
+    {
+     "id": "pali",
+     "version": 0,
+     "lang": "pi-Latn",
+     "lic": "pd",
+     "source": "source/sn-56-11-pali"
+    },
+    {
+     "id": "english-sujato",
+     "version": 1,
+     "lic": "cc0",
+     "source": "source/sn-56-11-sujato"
+    },
+    {
+     "id": "chinese-sa-379",
+     "version": 2,
+     "lic": "cc-by-sa",
+     "source": "source/sa-379"
+    },
+    {
+     "id": "tibetan-derge-337",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/derge-337"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "pali",
+      "english-sujato"
+     ],
+     "why": "The translation carries the segment numbers of the Pali text.",
+     "source": "source/sn-56-11-sujato"
+    }
+   ],
+   "notes": [
+    "The Chinese is punctuated by modern editors.",
+    "There is no open English translation of the Chinese and the Tibetan here."
+   ]
+  }
+ ]
+}

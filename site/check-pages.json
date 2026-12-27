@@ -1,0 +1,29 @@
+{
+ "about": "One address of every page family of the first piece, and the parts that a script fills.",
+ "families": {
+  "home": "/",
+  "record": "/passage/sn-56-11/",
+  "timeline": "/time/",
+  "index": "/all/place/",
+  "stories": "/stories/",
+  "about": "/about/",
+  "method": "/about/method/",
+  "search": "/search/"
+ },
+ "also": [
+  "/tradition/buddhism/",
+  "/tradition/newar-buddhism/",
+  "/tradition/jodo-shinshu/",
+  "/object/perfection-of-wisdom-cleveland-1938-301/"
+ ],
+ "scripted": [
+  {
+   "fills": "search",
+   "page": "/search/#q=nikaya",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#results",
+   "empty": "/search/#q=zzzz+qqqq"
+  }
+ ]
+}
