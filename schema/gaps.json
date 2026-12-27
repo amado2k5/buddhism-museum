@@ -454,77 +454,206 @@
   {
    "id": "axis/regions/the-ganges-plain-and-lumbini",
    "under": "Regions",
-   "name": "the Ganges plain and Lumbini"
+   "name": "the Ganges plain and Lumbini",
+   "has": [
+    "place/bodh-gaya",
+    "place/kushinagar",
+    "place/lumbini",
+    "place/nalanda",
+    "place/paharpur-somapura",
+    "place/rajgir",
+    "place/sarnath",
+    "place/shravasti",
+    "place/vaishali"
+   ]
   },
   {
    "id": "axis/regions/gandhara-swat-bamiyan",
    "under": "Regions",
-   "name": "Gandhara, Swat, Bamiyan"
+   "name": "Gandhara, Swat, Bamiyan",
+   "has": [
+    "place/ajina-tepe",
+    "place/bamiyan",
+    "place/hadda",
+    "place/mes-aynak",
+    "place/panr",
+    "place/peshawar",
+    "place/saidu-sharif",
+    "place/taxila",
+    "place/termez"
+   ]
   },
   {
    "id": "axis/regions/the-deccan-caves",
    "under": "Regions",
-   "name": "the Deccan caves"
+   "name": "the Deccan caves",
+   "has": [
+    "place/ajanta",
+    "place/ellora",
+    "place/kanheri"
+   ]
   },
   {
    "id": "axis/regions/sri-lanka",
    "under": "Regions",
-   "name": "Sri Lanka"
+   "name": "Sri Lanka",
+   "has": [
+    "place/anuradhapura",
+    "place/kandy",
+    "place/mihintale",
+    "place/polonnaruwa",
+    "place/sri-pada"
+   ]
   },
   {
    "id": "axis/regions/myanmar",
    "under": "Regions",
-   "name": "Myanmar"
+   "name": "Myanmar",
+   "has": [
+    "place/bagan",
+    "place/mandalay",
+    "place/sagaing",
+    "place/yangon"
+   ]
   },
   {
    "id": "axis/regions/thailand-laos-cambodia",
    "under": "Regions",
-   "name": "Thailand, Laos, Cambodia"
+   "name": "Thailand, Laos, Cambodia",
+   "has": [
+    "place/angkor",
+    "place/ayutthaya",
+    "place/bangkok",
+    "place/bayon",
+    "place/luang-prabang",
+    "place/sukhothai"
+   ]
   },
   {
    "id": "axis/regions/vietnam",
    "under": "Regions",
-   "name": "Vietnam"
+   "name": "Vietnam",
+   "has": [
+    "place/an-giang",
+    "place/hanoi",
+    "place/hue",
+    "place/my-son"
+   ]
   },
   {
    "id": "axis/regions/indonesia-and-malaysia",
    "under": "Regions",
-   "name": "Indonesia and Malaysia"
+   "name": "Indonesia and Malaysia",
+   "has": [
+    "place/borobudur",
+    "place/candi-sewu",
+    "place/mendut",
+    "place/muara-jambi",
+    "place/palembang"
+   ]
   },
   {
    "id": "axis/regions/xinjiang-and-dunhuang",
    "under": "Regions",
-   "name": "Xinjiang and Dunhuang"
+   "name": "Xinjiang and Dunhuang",
+   "has": [
+    "place/bezeklik",
+    "place/khotan",
+    "place/kizil",
+    "place/kucha",
+    "place/mogao",
+    "place/turfan"
+   ]
   },
   {
    "id": "axis/regions/china-and-taiwan",
    "under": "Regions",
-   "name": "China and Taiwan"
+   "name": "China and Taiwan",
+   "has": [
+    "place/emei-shan",
+    "place/fo-guang-shan",
+    "place/hualien",
+    "place/luoyang",
+    "place/putuo-shan",
+    "place/shaolin",
+    "place/tiantai-shan",
+    "place/wutai-shan",
+    "place/xian",
+    "place/xishuangbanna",
+    "place/yungang"
+   ]
   },
   {
    "id": "axis/regions/korea",
    "under": "Regions",
-   "name": "Korea"
+   "name": "Korea",
+   "has": [
+    "place/bulguksa",
+    "place/haeinsa",
+    "place/iksan",
+    "place/jogyesa",
+    "place/seokguram"
+   ]
   },
   {
    "id": "axis/regions/japan",
    "under": "Regions",
-   "name": "Japan"
+   "name": "Japan",
+   "has": [
+    "place/hiei-zan",
+    "place/horyuji",
+    "place/kamakura",
+    "place/koya-san",
+    "place/kyoto",
+    "place/nara",
+    "place/shikoku"
+   ]
   },
   {
    "id": "axis/regions/tibet-and-the-himalaya",
    "under": "Regions",
-   "name": "Tibet and the Himalaya"
+   "name": "Tibet and the Himalaya",
+   "has": [
+    "place/bhutan",
+    "place/boudhanath",
+    "place/dharamsala",
+    "place/drepung",
+    "place/ganden",
+    "place/kathmandu",
+    "place/ladakh",
+    "place/lhasa",
+    "place/sakya",
+    "place/samye",
+    "place/sera",
+    "place/sikkim",
+    "place/swayambhunath",
+    "place/tashilhunpo"
+   ]
   },
   {
    "id": "axis/regions/mongolia-and-russia",
    "under": "Regions",
-   "name": "Mongolia and Russia"
+   "name": "Mongolia and Russia",
+   "has": [
+    "place/elista",
+    "place/erdene-zuu",
+    "place/ivolginsk",
+    "place/kyzyl",
+    "place/ulaanbaatar"
+   ]
   },
   {
    "id": "axis/regions/the-americas-europe-africa-australia",
    "under": "Regions",
-   "name": "the Americas, Europe, Africa, Australia"
+   "name": "the Americas, Europe, Africa, Australia",
+   "has": [
+    "place/australia",
+    "place/brazil",
+    "place/honolulu",
+    "place/los-angeles",
+    "place/scotland",
+    "place/south-africa"
+   ]
   },
   {
    "id": "axis/texts/the-pali-canon-and-commentaries-by-sutta",

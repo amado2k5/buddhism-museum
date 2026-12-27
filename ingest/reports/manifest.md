@@ -4,24 +4,35 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 12 files, 393 lines, 393 different paths
+- 15 files, 757 lines, 745 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 393 paths are left to import
+- 745 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work
 
-- cc-by: 33, such as `articles/open/ambedkar-buddhism/53b32961b396.pdf`, `articles/open/ambedkar-buddhism/774123bddd95.pdf`, `articles/open/ambedkar-buddhism/b082d3354fd7.pdf`, `articles/open/ambedkar-buddhism/e76b15a2c8da.pdf`, `articles/open/bamiyan/89ed03d427f4.pdf`, `articles/open/bamiyan/e7655e53eb4b.pdf`, `articles/open/bodh-gaya/7d150b92ae56.pdf`, `articles/open/bodh-gaya/b3852d1fd5e5.pdf`, `articles/open/buddhism-cambodia/3bb32e7c8ecf.pdf`, `articles/open/buddhism-myanmar/79d8d191bde9.pdf`
-- unknown: 28, such as `datasets/git/dorjeduck__tibcal.LICENSE`, `datasets/git/dorjeduck__tibcal.README.md`, `datasets/git/dorjeduck__tibcal.files.tsv`, `datasets/git/dorjeduck__tibcal.tar.gz`, `datasets/git/hnw__date-tibetan.LICENSE`, `datasets/git/hnw__date-tibetan.README.md`, `datasets/git/hnw__date-tibetan.files.tsv`, `datasets/git/hnw__date-tibetan.tar.gz`, `datasets/git/vpnry__upcal.LICENSE`, `datasets/git/vpnry__upcal.README.md`
+- cc-by: 151, such as `articles/chrome/A-review-on-the-Shouzhen-s-religion-identity-of-the-Eight-Patriarch-of-the-Huayan-School.pdf`, `articles/chrome/ER-Article-Reck-Vol-11-6-10-11-2021.pdf`, `articles/chrome/ER-Sorensen-14-2026.pdf`, `articles/chrome/Making-Medicine-Buddha-local-text-sound-image-and-healing-practice-in-Thailand-s-Buddhist-ecology.pdf`, `articles/chrome/The-varieties-of-religious-experience-in-the-Soka-Gakkai-a-comparative-analysis-with-Jamesian-theory.pdf`, `articles/chrome/a-in-Red-the-adaptation-and-interpretation-of-Vietnamese-Buddhist-doctrine-under-communist-rule-1975-1981-.pdf`, `articles/chrome/inforced-concrete-Buddhist-temple-in-colonial-Korea-architectural-expression-of-colonialism-and-permanence.pdf`, `articles/chrome/jreiker-Anderl-Upload-fn2.pdf`, `articles/chrome/jreiker-Berkwitz-Divine-Kingship-Upload.pdf`, `articles/chrome/tjurczyk-Chen-canon-FINAL.pdf`
+- unknown: 16, such as `docs/hard-pages/icj-gambia-v-myanmar-judgment-2026-11-19.pdf`, `docs/hard-pages/un-ffm-myanmar-A-HRC-39-64-2018.pdf`, `docs/hard-pages/un-ffm-myanmar-A-HRC-39-CRP2-2018.pdf`, `docs/leads-2026-12-27/mindrolling-calendar-2026-2027.html`, `docs/leads-2026-12-27/myanmar-public-holidays-2026.pdf`, `docs/leads-2026-12-27/roy-2020-buddhist-nuns-dialogue-myanmar.pdf`, `docs/leads-2026-12-27/siyam-nikaya-wachissara-1968.pdf`, `docs/leads-2026-12-27/soto-zen-event-calendar.html`, `docs/leads-2026-12-27/spring-revolution-interfaith-network-2021-08-25.pdf`, `docs/leads-2026-12-27/sri-lanka-poya-days-2026.pdf`
 - pd: 14, such as `datasets/git/Esukhia__derge-kangyur.README.bo.md`, `datasets/git/Esukhia__derge-kangyur.README.md`, `datasets/git/Esukhia__derge-kangyur.README.zh-cn.md`, `datasets/git/Esukhia__derge-kangyur.README.zh-tw.md`, `datasets/git/Esukhia__derge-kangyur.files.tsv`, `datasets/git/Esukhia__derge-kangyur.tar.gz`, `datasets/git/Esukhia__derge-tengyur.README.bo.md`, `datasets/git/Esukhia__derge-tengyur.README.md`, `datasets/git/Esukhia__derge-tengyur.README.zh-cn.md`, `datasets/git/Esukhia__derge-tengyur.README.zh-tw.md`
+- permissive: 12, such as `datasets/git/dorjeduck__tibcal.LICENSE`, `datasets/git/dorjeduck__tibcal.README.md`, `datasets/git/dorjeduck__tibcal.files.tsv`, `datasets/git/dorjeduck__tibcal.tar.gz`, `datasets/git/hnw__date-tibetan.LICENSE`, `datasets/git/hnw__date-tibetan.README.md`, `datasets/git/hnw__date-tibetan.files.tsv`, `datasets/git/hnw__date-tibetan.tar.gz`, `datasets/git/vpnry__upcal.LICENSE`, `datasets/git/vpnry__upcal.README.md`
+- cc-by-sa: 5, such as `articles/open/bon-religion-tibet/8b1a112ee825.pdf`, `articles/open/chinese/2fb98e3a575a.pdf`, `articles/open/hard/ca9bbac34acc.pdf`, `articles/open/nyingma/b7e084876a03.pdf`, `articles/open/thich-nhat-hanh/4a4828aa3963.pdf`
 
 ## For a person to decide
 
+- a detail is missing: 156, such as `articles/chrome/A-review-on-the-Shouzhen-s-religion-identity-of-the-Eight-Patriarch-of-the-Huayan-School.pdf`, `articles/chrome/ER-Article-Reck-Vol-11-6-10-11-2021.pdf`, `articles/chrome/ER-Sorensen-14-2026.pdf`, `articles/chrome/Making-Medicine-Buddha-local-text-sound-image-and-healing-practice-in-Thailand-s-Buddhist-ecology.pdf`, `articles/chrome/The-varieties-of-religious-experience-in-the-Soka-Gakkai-a-comparative-analysis-with-Jamesian-theory.pdf`, `articles/chrome/a-in-Red-the-adaptation-and-interpretation-of-Vietnamese-Buddhist-doctrine-under-communist-rule-1975-1981-.pdf`, `articles/chrome/inforced-concrete-Buddhist-temple-in-colonial-Korea-architectural-expression-of-colonialism-and-permanence.pdf`, `articles/chrome/jreiker-Anderl-Upload-fn2.pdf`, `articles/chrome/jreiker-Berkwitz-Divine-Kingship-Upload.pdf`, `articles/chrome/tjurczyk-Chen-canon-FINAL.pdf`
 - a licence of the metadata: 146, such as `articles/doaj/ajanta.jsonl`, `articles/doaj/ambedkar-buddhism.jsonl`, `articles/doaj/ashoka-inscriptions.jsonl`, `articles/doaj/bagan-temples.jsonl`, `articles/doaj/bamiyan.jsonl`, `articles/doaj/barua-buddhist.jsonl`, `articles/doaj/barua-buddhists-bangladesh.jsonl`, `articles/doaj/bhikkhuni-ordination.jsonl`, `articles/doaj/bhikkhuni.jsonl`, `articles/doaj/bodh-gaya.jsonl`
-- a detail is missing: 33, such as `articles/open/ambedkar-buddhism/53b32961b396.pdf`, `articles/open/ambedkar-buddhism/774123bddd95.pdf`, `articles/open/ambedkar-buddhism/b082d3354fd7.pdf`, `articles/open/ambedkar-buddhism/e76b15a2c8da.pdf`, `articles/open/bamiyan/89ed03d427f4.pdf`, `articles/open/bamiyan/e7655e53eb4b.pdf`, `articles/open/bodh-gaya/7d150b92ae56.pdf`, `articles/open/bodh-gaya/b3852d1fd5e5.pdf`, `articles/open/buddhism-cambodia/3bb32e7c8ecf.pdf`, `articles/open/buddhism-myanmar/79d8d191bde9.pdf`
 - public domain without a reason: 13, such as `datasets/git/Esukhia__derge-kangyur.README.bo.md`, `datasets/git/Esukhia__derge-kangyur.README.md`, `datasets/git/Esukhia__derge-kangyur.README.zh-cn.md`, `datasets/git/Esukhia__derge-kangyur.README.zh-tw.md`, `datasets/git/Esukhia__derge-kangyur.files.tsv`, `datasets/git/Esukhia__derge-kangyur.tar.gz`, `datasets/git/Esukhia__derge-tengyur.README.bo.md`, `datasets/git/Esukhia__derge-tengyur.README.md`, `datasets/git/Esukhia__derge-tengyur.README.zh-cn.md`, `datasets/git/Esukhia__derge-tengyur.README.zh-tw.md`
+- a class that the engine does not know: 12, such as `datasets/git/dorjeduck__tibcal.LICENSE`, `datasets/git/dorjeduck__tibcal.README.md`, `datasets/git/dorjeduck__tibcal.files.tsv`, `datasets/git/dorjeduck__tibcal.tar.gz`, `datasets/git/hnw__date-tibetan.LICENSE`, `datasets/git/hnw__date-tibetan.README.md`, `datasets/git/hnw__date-tibetan.files.tsv`, `datasets/git/hnw__date-tibetan.tar.gz`, `datasets/git/vpnry__upcal.LICENSE`, `datasets/git/vpnry__upcal.README.md`
 - the class and the statement disagree: 1, such as `official/ambedkar-writings-and-speeches-11.pdf`
+
+## The manifests (own-manifest.jsonl)
+
+- 1 files, 1 lines, 1 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- 0 paths wait: their file is not finished
+- 1 paths are left to import
+- 0 lines cannot be read
 
 ## The manifests (shared)
 

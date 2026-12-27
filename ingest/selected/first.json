@@ -102,6 +102,13 @@
      "loc": "963537714",
      "url": "https://pleiades.stoa.org/places/963537714"
     }
+   ],
+   "tie": "Held to be the place where the Buddha awakened; the Mahabodhi temple stands there, and it is one of the four main places of Buddhist pilgrimage.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
    ]
   },
   {
@@ -118,7 +125,28 @@
      "id": "source/pleiades",
      "loc": "49863",
      "url": "https://pleiades.stoa.org/places/49863"
+    },
+    {
+     "id": "source/pleiades",
+     "loc": "224541893, Vessagiriya",
+     "url": "https://pleiades.stoa.org/places/224541893"
     }
+   ],
+   "tie": "An old capital of Sri Lanka with an ancient Buddhist forest monastery, Vessagiriya, among its ruins.",
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
    ]
   },
   {
@@ -136,6 +164,13 @@
      "loc": "60083",
      "url": "https://pleiades.stoa.org/places/60083"
     }
+   ],
+   "tie": "A city of ancient Gandhara whose ruins show an important Buddhist centre.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
    ]
   },
   {

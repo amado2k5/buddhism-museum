@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-serif-var-latin-9199fffddb.woff2",
-  "bytes": 20552,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D1, U+00F1, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
+  "file": "text/noto-serif-var-latin-b506ee86a2.woff2",
+  "bytes": 21564,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00D1, U+00D4, U+00D6, U+00E0, U+00E2-00E3, U+00E7, U+00EC-00ED, U+00F1, U+00F9, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,24 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/noto-serif-var-latin-ext-789a290d45.woff2",
-  "bytes": 3328,
-  "range": "U+0101, U+012B, U+014D, U+016B, U+02BD, U+1E0D, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E6D",
+  "file": "text/noto-serif-var-latin-ext-cf2919f37a.woff2",
+  "bytes": 6452,
+  "range": "U+0101, U+0103, U+0107, U+0110, U+012B, U+014D, U+014F, U+015A-015B, U+0161, U+016B, U+02BD, U+1E0D, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EBF, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EF9",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2b280f32c9da7014",
+  "licence": "text/OFL-notoserif.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
+ },
+ {
+  "family": "Noto Serif",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/noto-serif-var-latin-more-d4c728cfa4.woff2",
+  "bytes": 1468,
+  "range": "U+01A1, U+01B0",
   "scripts": [
    "latn"
   ],
@@ -34,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/noto-serif-var-italic-latin-3c60fc5b0e.woff2",
-  "bytes": 22952,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D1, U+00F1, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
+  "file": "text/noto-serif-var-italic-latin-3f6eca78a4.woff2",
+  "bytes": 23692,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00D1, U+00D4, U+00D6, U+00E0, U+00E2-00E3, U+00E7, U+00EC-00ED, U+00F1, U+00F9, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
   "scripts": [
    "latn"
   ],
@@ -49,9 +64,24 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/noto-serif-var-italic-latin-ext-211da01927.woff2",
-  "bytes": 3684,
-  "range": "U+0101, U+012B, U+014D, U+016B, U+02BD, U+1E0D, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E6D",
+  "file": "text/noto-serif-var-italic-latin-ext-cac922717e.woff2",
+  "bytes": 6828,
+  "range": "U+0101, U+0103, U+0107, U+0110, U+012B, U+014D, U+014F, U+015A-015B, U+0161, U+016B, U+02BD, U+1E0D, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EBF, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EF9",
+  "scripts": [
+   "latn"
+  ],
+  "source": "79e90fa7c2959552",
+  "licence": "text/OFL-notoserif.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
+ },
+ {
+  "family": "Noto Serif",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/noto-serif-var-italic-latin-more-7b90590d17.woff2",
+  "bytes": 1600,
+  "range": "U+01A1, U+01B0",
   "scripts": [
    "latn"
   ],
@@ -64,9 +94,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/ysabeau-var-latin-792a813461.woff2",
-  "bytes": 21612,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D1, U+00F1, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
+  "file": "text/ysabeau-var-latin-18331ce097.woff2",
+  "bytes": 22568,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00D1, U+00D4, U+00D6, U+00E0, U+00E2-00E3, U+00E7, U+00EC-00ED, U+00F1, U+00F9, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
   "scripts": [
    "latn"
   ],
@@ -79,9 +109,24 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/ysabeau-var-latin-ext-6e58e7d123.woff2",
-  "bytes": 3412,
-  "range": "U+0101, U+012B, U+014D, U+016B, U+1E0D, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E6D",
+  "file": "text/ysabeau-var-latin-ext-4104182080.woff2",
+  "bytes": 6952,
+  "range": "U+0101, U+0103, U+0107, U+0110, U+012B, U+014D, U+014F, U+015A-015B, U+0161, U+016B, U+1E0D, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EBF, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EF9",
+  "scripts": [
+   "latn"
+  ],
+  "source": "cf703a9150373250",
+  "licence": "text/OFL-ysabeau.txt",
+  "copyright": "Copyright 2023 The Ysabeau Project Authors (https://github.com/CatharsisFonts/Ysabeau)"
+ },
+ {
+  "family": "Ysabeau",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/ysabeau-var-latin-more-a14df528b6.woff2",
+  "bytes": 1784,
+  "range": "U+01A1, U+01B0",
   "scripts": [
    "latn"
   ],
