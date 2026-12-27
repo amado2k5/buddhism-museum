@@ -23,9 +23,13 @@ export function leaves(x: NonNullable<RecordView['reader']>): Raw[] {
   const reader = (body: Raw) => h`<div data-ui="reader" data-title="${x.title}" data-say-at="At {ref}" data-say-copied="Reference copied"><p class="vh" data-live aria-live="polite"></p>${body}</div>`;
   if (first) out.push(knot('here', h`<b>In ${tongue(first)}</b>${more.length ? ', with a translation' : ''}`, h`${f.alike.map((e) => h`<p class="gives" data-version="${e.id}" data-align="ref" data-cite="${citeOf(e)}"><b>${tongue(e)}</b> ${versionHead(e)}</p>`)}${
     reader(h`${f.rows.map((r) => h`<div class="seg" data-seg="${r.ref}" id="${anchor(r.ref)}"><a href="#${anchor(r.ref)}" data-ref><span class="vh">Segment </span>${short(r.ref)}</a><div>${f.alike.map((e, i) => (r.cells[i] ? h`<p${i ? h` class="en"` : ''} dir="${e.dir}"><span lang="${e.lang}">${r.cells[i]}</span></p>` : ''))}</div></div>`)}`)}`, { id: 'h-reader' }));
-  for (const e of f.apart) out.push(knot('parallel', h`<b>In ${tongue(e)}</b>, a parallel`, h`<p class="gives" data-version="${e.id}" data-align="none" data-cite="${citeOf(e)}">${versionLine(e)} Nothing is matched line by line.</p>${upright(e)
-    ? h`<label class="across"><input type="checkbox"> Set it in lines across the page</label><div class="tate" role="region" aria-label="The text in upright columns, read from right to left" tabindex="0" dir="rtl"><div class="upright" dir="ltr">${e.lines.map(([, words]) => h`<p lang="${e.lang}">${words}</p>`)}</div></div>`
-    : h`${e.lines.map(([ref, words]) => h`<p dir="${e.dir}"><span class="vh">${ref}</span> <span lang="${e.lang}">${words}</span></p>`)}`}`, { id: `h-p-${e.id}` }));
+  for (const e of f.apart) {
+    // Each line of a parallel has its own address: a found line of the search leads to it.
+    const own = (ref: string): string => `p-${e.id}-${anchor(ref)}`;
+    out.push(knot('parallel', h`<b>In ${tongue(e)}</b>, a parallel`, h`<p class="gives" data-version="${e.id}" data-align="none" data-cite="${citeOf(e)}">${versionLine(e)} Nothing is matched line by line.</p>${upright(e)
+    ? h`<label class="across"><input type="checkbox"> Set it in lines across the page</label><div class="tate" role="region" aria-label="The text in upright columns, read from right to left" tabindex="0" dir="rtl"><div class="upright" dir="ltr">${e.lines.map(([ref, words]) => h`<p data-seg="${ref}" id="${own(ref)}" lang="${e.lang}">${words}</p>`)}</div></div>`
+    : h`${e.lines.map(([ref, words]) => h`<p data-seg="${ref}" id="${own(ref)}" dir="${e.dir}"><span class="vh">${ref}</span> <span lang="${e.lang}">${words}</span></p>`)}`}`, { id: `h-p-${e.id}` }));
+  }
   out.push(knot('received', 'The editions, and what each says of its rights', h`${editions([...f.alike, ...f.apart])}${readerNotes(x)}`, { id: 'h-editions' }));
   return out;
 }
