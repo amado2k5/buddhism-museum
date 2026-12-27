@@ -1,7 +1,83 @@
 {
- "about": "The spellings that the names of this museum share: still to be written.",
- "folds": [],
+ "about": "The spellings that the names of this museum share. Ways to write Pali, Sanskrit, Chinese, Tibetan and Thai names in Latin letters. The engine leaves out the signs of the scholars and the tones of pinyin. The silent letters of Wylie need the name in both spellings on the record.",
+ "folds": [
+  [
+   "sh",
+   "s",
+   "hs",
+   "x"
+  ],
+  [
+   "zh",
+   "ch",
+   "c",
+   "q",
+   "j"
+  ],
+  [
+   "ts",
+   "tz",
+   "z"
+  ],
+  [
+   "ee",
+   "i"
+  ],
+  [
+   "oo",
+   "u"
+  ],
+  [
+   "aa",
+   "a"
+  ],
+  [
+   "v",
+   "w"
+  ],
+  [
+   "th",
+   "t"
+  ],
+  [
+   "dh",
+   "d"
+  ],
+  [
+   "bh",
+   "b"
+  ],
+  [
+   "ph",
+   "p"
+  ],
+  [
+   "kh",
+   "k"
+  ],
+  [
+   "gh",
+   "g"
+  ],
+  [
+   "ou",
+   "o"
+  ],
+  [
+   "uu",
+   "u"
+  ],
+  [
+   "am$",
+   "a$",
+   ""
+  ]
+ ],
  "words": [
   "en"
- ]
+ ],
+ "own": {
+  "titles": "ven venerable lama ajahn ajaan sayadaw bhikkhu bhikkhuni bhikshu thera theri roshi rinpoche geshe dharma master",
+  "kinds": "vihara wat stupa pagoda gompa dera chorten chedi monastery"
+ }
 }
