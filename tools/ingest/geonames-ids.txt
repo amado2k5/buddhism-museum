@@ -1,0 +1,81 @@
+# The numbers of GeoNames that this museum uses, one a line, with the name in GeoNames.
+563514 # Elista
+953987 # South Africa
+1241622 # Kandy
+1252292 # Adam’s Peak
+1252634 # Kingdom of Bhutan
+1256312 # Sikkim
+1257137 # Sārnāth
+1262180 # Nagpur
+1265342 # Ladākh
+1268067 # Kānheri
+1272058 # Ellora Caves
+1272832 # Dharamsala
+1278917 # Amaravati
+1280107 # Sajia
+1280737 # Lhasa
+1281016 # Hetian
+1282839 # Rummin-dei
+1283240 # Kathmandu
+1283648 # Baudhanāth Stupa
+1298482 # Sagaing
+1298824 # Yangon
+1302638 # Pagan
+1311874 # Mandalay
+1500973 # Kyzyl
+1529114 # Turpan
+1529362 # Kuqa Chang
+1529388 # Kizil
+1580240 # Huế
+1581130 # Hanoi
+1607532 # Phra Nakhon Si Ayutthaya
+1609350 # Bangkok
+1627356 # Candi Sewu
+1633070 # Palembang
+1634881 # Muara Jambi
+1635555 # Candi Mendut
+1648141 # Candi Borobudur
+1655559 # Luang Prabang
+1674504 # Hualien City
+1790630 # Xi’an
+1790956 # Wutaishan
+1792888 # Tiantai Shan
+1795864 # Shaolinsi Shequ
+1798437 # Putuo Shan
+1801792 # Luoyang
+1811733 # Emei Shan
+1838615 # Bulguksa
+1843491 # Iksan
+1844757 # Haein-sa
+1852487 # Shikoku
+1855612 # Nara-shi
+1857910 # Kyoto
+1860672 # Kamakura
+1862136 # Hōryūji
+1862860 # Hiei-zan
+2023377 # Ivolginsk
+2028462 # Ulan Bator
+2031407 # Erdene-Dzuu
+2033254 # Yungang
+2077456 # Commonwealth of Australia
+2638360 # Scotland
+3469034 # Federative Republic of Brazil
+5368361 # Los Angeles
+5856195 # Honolulu
+6417596 # Kōya
+6547221 # Sera
+6547222 # Drepung
+6601012 # Foguangshan
+6694226 # Mỹ Sơn
+6800582 # Jogyesa
+8556333 # Tashilhunpo Monastery
+9166631 # Bezeklik Thousand Buddha Caves
+9795645 # Xishuangbanna
+9855408 # Sukhothai
+9855411 # Sanchi
+10272937 # Sangye Si
+10272953 # Gandan Si
+10276844 # Swayambhunāth
+11077675 # Seokguram
+12032137 # Kushinagar
+13494362 # An Giang

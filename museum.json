@@ -25,14 +25,39 @@
   {
    "id": "tibt",
    "lang": "bo"
+  },
+  {
+   "id": "hang",
+   "lang": "ko",
+   "device": true
+  },
+  {
+   "id": "laoo",
+   "lang": "lo",
+   "device": true
+  },
+  {
+   "id": "mymr",
+   "lang": "my",
+   "device": true
+  },
+  {
+   "id": "sinh",
+   "lang": "si",
+   "device": true
+  },
+  {
+   "id": "thai",
+   "lang": "th",
+   "device": true
   }
  ],
  "map": {
   "frame": [
    60,
-   5,
-   145,
-   45
+   -12,
+   150,
+   54
   ],
   "known": {
    "north_of": [
@@ -43,7 +68,16 @@
     "place/bodh-gaya",
     "place/taxila"
    ]
-  }
+  },
+  "outside": [
+   "place/australia",
+   "place/brazil",
+   "place/elista",
+   "place/honolulu",
+   "place/los-angeles",
+   "place/scotland",
+   "place/south-africa"
+  ]
  },
  "floors": {
   "connections": 1,

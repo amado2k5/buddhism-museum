@@ -1,0 +1,3968 @@
+{
+ "v": 1,
+ "about": "The places that the records of this museum need: the point is that of the gazetteer, the sentence that of the source.",
+ "by": "Claude, for the museum",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "place/ajanta",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Ajanta Caves",
+   "geo": [
+    20.552562,
+    75.700746
+   ],
+   "tie": "Among the earliest Buddhist cave monuments, begun in the 2nd and 1st centuries BCE, with painted caves added in the 5th and 6th centuries.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "308085066",
+     "url": "https://pleiades.stoa.org/places/308085066"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/ajina-tepe",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Ajina Tepe",
+   "geo": [
+    37.797966,
+    68.854472
+   ],
+   "tie": "A Buddhist monastery of the 7th and 8th centuries in the south of Tajikistan.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "656996448",
+     "url": "https://pleiades.stoa.org/places/656996448"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/amaravati",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Amaravati",
+   "geo": [
+    16.57528,
+    80.35803
+   ],
+   "tie": "Its great stupa stood within a stone railing that is dated to about 160 to 200 CE.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1278917",
+     "url": "https://www.geonames.org/1278917"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-2",
+     "loc": "chapter XXII",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/an-giang",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "region",
+   "label": "An Giang",
+   "geo": [
+    10.18289,
+    105.02866
+   ],
+   "tie": "A province of the Mekong delta where Khmer Buddhists make and keep manuscripts on palm leaf.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "13494362",
+     "url": "https://www.geonames.org/13494362"
+    },
+    {
+     "id": "source/anh-2021-palm-leaf-manuscripts",
+     "loc": "abstract (DOAJ b20646ac82b045418bb2e7cd2811a393)",
+     "url": "https://doi.org/10.46223/HCMCOUJS.soci.vi.16.1.1628.2021",
+     "line": "articles/doaj/theravada.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/angkor",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Angkor",
+   "geo": [
+    13.43333,
+    103.8333
+   ],
+   "tie": "The capital of the Khmer empire; when the city was left, the temple Angkor Wat stayed a Buddhist shrine.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "531398484",
+     "url": "https://pleiades.stoa.org/places/531398484"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/australia",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "country",
+   "label": "Australia",
+   "geo": [
+    -25.0,
+    135.0
+   ],
+   "tie": "Fo Guang Shan keeps the birthday of the Buddha here as a festival of several days in public places.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "2077456",
+     "url": "https://www.geonames.org/2077456"
+    },
+    {
+     "id": "source/shi-2022-flows-innovation-guang",
+     "loc": "abstract (DOAJ c3da48f9af814075a3631b28ecde321b)",
+     "url": "https://doi.org/10.26034/lu.jgb.2022.1998",
+     "line": "articles/doaj/buddhism-australia.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/ayutthaya",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Ayutthaya",
+   "geo": [
+    14.35167,
+    100.57739
+   ],
+   "tie": "From this capital of Siam monks and letters went to and from Sri Lanka.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1607532",
+     "url": "https://www.geonames.org/1607532"
+    },
+    {
+     "id": "source/beliatte-2024-religious-cooperation-between",
+     "loc": "abstract (DOAJ 62dbfc4e34dc468e9b329c3ac3b80f9d)",
+     "url": "https://doi.org/10.3390/rel15070869",
+     "line": "articles/doaj/buddhism-sri-lanka.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "พระนครศรีอยุธยา",
+     "lang": "th",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/bagan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "ancient-city",
+   "label": "Bagan",
+   "geo": [
+    21.17264,
+    94.86154
+   ],
+   "tie": "More than 2,500 temples with wall paintings stand here.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1302638",
+     "url": "https://www.geonames.org/1302638"
+    },
+    {
+     "id": "source/ortiz-2019-theoretical-framework-multi",
+     "loc": "abstract (DOAJ 47ecb4f5e6ba4fbaab6f1d6c89e89750)",
+     "url": "https://doi.org/10.5194/isprs-archives-XLII-2-W15-973-2019",
+     "line": "articles/doaj/bagan-temples.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/bamiyan",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Bamiyan",
+   "geo": [
+    34.831944,
+    67.826667
+   ],
+   "tie": "Two monumental figures of the Buddha, 35 and 53 metres tall, stood in the cliff here until they were destroyed in 2001.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "122728089",
+     "url": "https://pleiades.stoa.org/places/122728089"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/bangkok",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Bangkok",
+   "geo": [
+    13.75398,
+    100.50144
+   ],
+   "tie": "A monastery for women stands on the edge of the city and works for equality between women and men.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1609350",
+     "url": "https://www.geonames.org/1609350"
+    },
+    {
+     "id": "source/halafoff-2018-sacred-places-sustainable",
+     "loc": "abstract (DOAJ fa89aa945630430e9c3b36d0c1be49ad)",
+     "url": "https://doi.org/10.3390/rel9100299",
+     "line": "articles/doaj/bhikkhuni.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "กรุงเทพ",
+     "lang": "th",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/bayon",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Bayon",
+   "geo": [
+    13.441223,
+    103.858916
+   ],
+   "tie": "A temple of Angkor with shrines for gods, for Buddhas of healing and for kings of the country.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "96853716",
+     "url": "https://pleiades.stoa.org/places/96853716"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVIII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/bezeklik",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Bezeklik",
+   "geo": [
+    42.99536,
+    89.52759
+   ],
+   "tie": "Caves near Turfan with paintings of vows made before the Buddhas, from the Uyghur kingdom of Gaochang.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "9166631",
+     "url": "https://www.geonames.org/9166631"
+    },
+    {
+     "id": "source/seung-2026-pranidhi-paintings-inscriptions",
+     "loc": "abstract (DOAJ 18b3f6d0b16d4edbaacb119b815f5e50)",
+     "url": "https://doi.org/10.3390/rel17050533",
+     "line": "articles/doaj/vinaya.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/bhutan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "country",
+   "label": "Bhutan",
+   "geo": [
+    27.5,
+    90.5
+   ],
+   "tie": "The constitution of 2008 largely keeps religion apart from the state, and the state must protect some Buddhist things as part of the heritage of the country.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1252634",
+     "url": "https://www.geonames.org/1252634"
+    },
+    {
+     "id": "source/windischgraetz-2023-buddhist-values-legal",
+     "loc": "abstract (DOAJ 3ab67d1c094a49acabe1e9d25ec526d5)",
+     "url": "https://doi.org/10.2218/himalaya.2023.8032",
+     "line": "articles/doaj/buddhism-bhutan.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/borobudur",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Borobudur",
+   "geo": [
+    -7.60778,
+    110.20389
+   ],
+   "tie": "A stupa of the 9th century with galleries of some 2,000 reliefs, where worshippers walked round and saw the former births and the life of the Buddha.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1648141",
+     "url": "https://www.geonames.org/1648141"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XL",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/boudhanath",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Boudhanath",
+   "geo": [
+    27.71667,
+    85.36667
+   ],
+   "tie": "A stupa in Nepal to which Buddhists go as pilgrims.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1283648",
+     "url": "https://www.geonames.org/1283648"
+    },
+    {
+     "id": "source/lo-2025-spatial-representation-participatory",
+     "loc": "abstract (DOAJ 04b13adc87b14153a09c9084f4b46030)",
+     "url": "https://doi.org/10.3390/heritage8090365",
+     "line": "articles/doaj/buddhist-pilgrimage.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "near",
+     "place/kathmandu",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/brazil",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "country",
+   "label": "Brazil",
+   "geo": [
+    -10.0,
+    -55.0
+   ],
+   "tie": "A study of two national censuses found that Buddhism is not the fast-growing religion here that the newspapers make it.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "3469034",
+     "url": "https://www.geonames.org/3469034"
+    },
+    {
+     "id": "source/usarski-2004-dharma-verde-amarelo",
+     "loc": "abstract (DOAJ 8818e17a1a7540d9a116d8f0d45fb343)",
+     "url": "https://doi.org/10.1590/S0103-40142004000300019",
+     "line": "articles/doaj/buddhism-brazil.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/bulguksa",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Bulguksa",
+   "geo": [
+    35.79156,
+    129.33333
+   ],
+   "tie": "A monastery whose courts, terraces and lotus ponds were laid out as an image of the Pure Land.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1838615",
+     "url": "https://www.geonames.org/1838615"
+    },
+    {
+     "id": "source/kim-2021-reconstructing-pure-land",
+     "loc": "abstract (DOAJ 11f5040899564b729c9de8def2739a10)",
+     "url": "https://doi.org/10.3390/rel12090764",
+     "line": "articles/doaj/pure-land-buddhism.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "불국사",
+     "lang": "ko",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/candi-sewu",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Candi Sewu",
+   "geo": [
+    -7.74389,
+    110.4928
+   ],
+   "tie": "A shrine in the form of a cross with about 240 small chapels around it, each of which seems to have held a statue of a Buddha.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1627356",
+     "url": "https://www.geonames.org/1627356"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XL",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/dharamsala",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "town",
+   "label": "Dharamsala",
+   "geo": [
+    32.22006,
+    76.32013
+   ],
+   "tie": "The town in India where the Fourteenth Dalai Lama and a community of Tibetans in exile live.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1272832",
+     "url": "https://www.geonames.org/1272832"
+    },
+    {
+     "id": "source/gerke-2020-thinking-through-complex",
+     "loc": "abstract (DOAJ f14ba2e05fe145048713426f2dc43d1b)",
+     "url": "https://doi.org/10.17157/mat.7.1.789",
+     "line": "articles/doaj/dalai-lama.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/drepung",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Drepung",
+   "geo": [
+    29.67659,
+    91.04842
+   ],
+   "tie": "One of the three great monasteries near Lhasa where the monks of the Gelug school study.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6547222",
+     "url": "https://www.geonames.org/6547222"
+    },
+    {
+     "id": "source/daribazaron-2018-ploughing-ashes-ploughing",
+     "loc": "abstract (DOAJ 4500c6e91a9a462da4656dfe10cc6ebf)",
+     "url": "https://doi.org/10.22162/2075-7794-2016-26-4-146-153",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "འབྲས་སྤུངས",
+     "lang": "bo",
+     "s": 0
+    },
+    {
+     "t": "哲蚌寺",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/elista",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Elista",
+   "geo": [
+    46.30794,
+    44.25537
+   ],
+   "tie": "A city where stupas, gates, fountains and temples show the Buddhism of the Kalmyks.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "563514",
+     "url": "https://www.geonames.org/563514"
+    },
+    {
+     "id": "source/muzafarova-2024-buddhist-component-symbolic",
+     "loc": "abstract (DOAJ b15eccf88fea4262889c12dded4fad1c)",
+     "url": "https://doi.org/10.24833/2541-8831-2024-3-31-111-134",
+     "line": "articles/doaj/buddhist-art.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/ellora",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Ellora Caves",
+   "geo": [
+    20.02339,
+    75.17757
+   ],
+   "tie": "The Buddhist caves here stand beside caves of the Hindu gods, and their sculptures show a purely Buddhist worship.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1272058",
+     "url": "https://www.geonames.org/1272058"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XL",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/emei-shan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "mountain",
+   "label": "Mount Emei",
+   "geo": [
+    29.52287,
+    103.33626
+   ],
+   "tie": "A mountain that is held to be the place of the bodhisattva Samantabhadra.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1811733",
+     "url": "https://www.geonames.org/1811733"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-2",
+     "loc": "chapter XVII",
+     "url": "https://www.gutenberg.org/ebooks/16546"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "峨嵋山",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/erdene-zuu",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Erdene Zuu",
+   "geo": [
+    47.20149,
+    102.8425
+   ],
+   "tie": "The oldest Buddhist monastery that still stands in Mongolia, founded in the 16th century.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "2031407",
+     "url": "https://www.geonames.org/2031407"
+    },
+    {
+     "id": "source/bao-2024-spread-tibetan-buddhism",
+     "loc": "abstract (DOAJ b4b3ebbb88e841cf98cff359f9639229)",
+     "url": "https://doi.org/10.3390/rel15070843",
+     "line": "articles/doaj/mongolian-buddhism.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/fo-guang-shan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Fo Guang Shan",
+   "geo": [
+    22.75056,
+    120.44528
+   ],
+   "tie": "The place in Taiwan whose name is borne by an order with more than 200 temples and centres round the world.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6601012",
+     "url": "https://www.geonames.org/6601012"
+    },
+    {
+     "id": "source/reinke-2018-sacred-secularities-ritual",
+     "loc": "abstract (DOAJ 2e4edd96de2f48608c7cbf027f22cecb)",
+     "url": "https://doi.org/10.3390/rel9110338",
+     "line": "articles/doaj/buddhism-africa.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "佛光山",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/ganden",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Ganden",
+   "geo": [
+    29.7553,
+    91.47416
+   ],
+   "tie": "The monastery near Lhasa that Tsongkhapa founded and where he was the first abbot.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "10272953",
+     "url": "https://www.geonames.org/10272953"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter L",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "甘丹寺",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/hadda",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Hadda",
+   "geo": [
+    34.36605,
+    70.468993
+   ],
+   "tie": "A Buddhist site of ancient Gandhara, from which archaeologists took more than 23,000 sculptures in the 20th century.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "704746176",
+     "url": "https://pleiades.stoa.org/places/704746176"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/haeinsa",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Haeinsa",
+   "geo": [
+    35.80148,
+    128.09849
+   ],
+   "tie": "The monastery that keeps 81,000 wooden blocks, cut to print the whole of the Buddhist scriptures.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1844757",
+     "url": "https://www.geonames.org/1844757"
+    },
+    {
+     "id": "source/starr-korean-buddhism",
+     "loc": "lecture II, page 27, \"Hain-sa\"",
+     "url": "https://www.gutenberg.org/ebooks/47957"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "해인사",
+     "lang": "ko",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/hanoi",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Hanoi",
+   "geo": [
+    21.0245,
+    105.84117
+   ],
+   "tie": "A small temple here rises on one column out of the water and holds an image of Quan Âm with eight arms.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1581130",
+     "url": "https://www.geonames.org/1581130"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XLVIII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/hiei-zan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "mountain",
+   "label": "Mount Hiei",
+   "geo": [
+    35.06106,
+    135.83118
+   ],
+   "tie": "The mountain of the Tendai school, where Saichō set down the course of study for its monks.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1862860",
+     "url": "https://www.geonames.org/1862860"
+    },
+    {
+     "id": "source/kusumoto-2022-sources-japanese-buddhist",
+     "loc": "abstract (DOAJ ad82f6c74b4b4b849d6a5a372e852cfb)",
+     "url": "https://doi.org/10.3390/rel13070624",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "比叡山",
+     "lang": "ja",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/honolulu",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Honolulu",
+   "geo": [
+    21.30694,
+    -157.85833
+   ],
+   "tie": "The city where the Diamond Sangha, a network of Zen groups round the Pacific, began in a living room in 1959.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "5856195",
+     "url": "https://www.geonames.org/5856195"
+    },
+    {
+     "id": "source/baroni-2022-casting-indra-net",
+     "loc": "abstract (DOAJ 29c30418ded149dfbdc19940b7d890a9)",
+     "url": "https://doi.org/10.26034/lu.jgb.2022.1994",
+     "line": "articles/doaj/buddhism-america.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/horyuji",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Hōryūji",
+   "geo": [
+    34.61234,
+    135.73754
+   ],
+   "tie": "A temple near Nara whose records show how women gave for buildings and images in the Nara period.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1862136",
+     "url": "https://www.geonames.org/1862136"
+    },
+    {
+     "id": "source/ozdemir-2025-amida-worship-religious",
+     "loc": "abstract (DOAJ db07c6a1b9d44fbd891ca9782489dc9c)",
+     "url": "https://doi.org/10.62231/GP8.160001A01",
+     "line": "articles/doaj/japanese-buddhism.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/hualien",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Hualien",
+   "geo": [
+    23.97694,
+    121.60444
+   ],
+   "tie": "The nuns of the Tzu Chi foundation live here in the Abode of Still Thoughts.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1674504",
+     "url": "https://www.geonames.org/1674504"
+    },
+    {
+     "id": "source/zimmerman-liu-2023-development-dissemination-pro",
+     "loc": "note on the chanting of the nuns",
+     "url": "https://doi.org/10.3390/rel14020273",
+     "line": "articles/open/buddhism-taiwan/3de77d35d36d.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "花蓮市",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/hue",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Huế",
+   "geo": [
+    16.4619,
+    107.59546
+   ],
+   "tie": "The city of the root temple of the teacher Thích Nhất Hạnh, where he died on 22 January 2022.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1580240",
+     "url": "https://www.geonames.org/1580240"
+    },
+    {
+     "id": "source/kocot-2025-philosophy-practice-interbeing",
+     "loc": "note on his death on January 22, 2022",
+     "url": "https://doi.org/10.31261/rias.18020",
+     "line": "articles/open/thich-nhat-hanh/4a4828aa3963.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/iksan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Iksan",
+   "geo": [
+    35.94389,
+    126.95444
+   ],
+   "tie": "The city of the headquarters of Won Buddhism, where young women came to study and to serve.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1843491",
+     "url": "https://www.geonames.org/1843491"
+    },
+    {
+     "id": "source/yun-2023-female-practitioners-religious",
+     "loc": "the passage on the Iksan headquarters",
+     "url": "https://doi.org/10.3390/rel14050637",
+     "line": "articles/open/japanese-buddhism/0292fc716b17.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "익산시",
+     "lang": "ko",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/ivolginsk",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "town",
+   "label": "Ivolginsk",
+   "geo": [
+    51.74522,
+    107.28435
+   ],
+   "tie": "The Ivolginsky Datsan was the only registered Buddhist community of Buryatia in the late Soviet years.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "2023377",
+     "url": "https://www.geonames.org/2023377"
+    },
+    {
+     "id": "source/dashkovskiy-2025-situation-buddhists-buryatia",
+     "loc": "abstract (DOAJ 98bc7809baab478fa54a1447821753ff)",
+     "url": "https://doi.org/10.46539/jfs.v10i3.758",
+     "line": "articles/doaj/buryat-buddhism.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/jogyesa",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Jogyesa",
+   "geo": [
+    37.5739,
+    126.9818
+   ],
+   "tie": "A temple in Seoul where the head of a long walking pilgrimage of the Jogye Order gave a talk in March 2023.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6800582",
+     "url": "https://www.geonames.org/6800582"
+    },
+    {
+     "id": "source/park-2023-let-propagate-dharma",
+     "loc": "first page",
+     "url": "https://doi.org/10.3390/rel14121524",
+     "line": "articles/open/jogye/b5a4424f91c6.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "조계사",
+     "lang": "ko",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/kamakura",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Kamakura",
+   "geo": [
+    35.31085,
+    139.54698
+   ],
+   "tie": "The seat of the government that ranked the Zen monasteries; three of the first Five Mountains stood here.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1860672",
+     "url": "https://www.geonames.org/1860672"
+    },
+    {
+     "id": "source/antariksa-2000-study-history-architecture",
+     "loc": "abstract (DOAJ 75114fd854cc4f8aa83c154267c675b0)",
+     "url": "https://puslit2.petra.ac.id/ejournal/index.php/ars/article/view/15726",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "鎌倉",
+     "lang": "ja",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/kandy",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Kandy",
+   "geo": [
+    7.2906,
+    80.6336
+   ],
+   "tie": "A temple here keeps the relic that is venerated as a tooth of the Buddha.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1241622",
+     "url": "https://www.geonames.org/1241622"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXV",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "මහනුවර",
+     "lang": "si",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/kanheri",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Kanheri",
+   "geo": [
+    19.21667,
+    72.91667
+   ],
+   "tie": "Buddhist caves with inscriptions, one of which records a settlement of people from Gandhara at a port nearby.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1268067",
+     "url": "https://www.geonames.org/1268067"
+    },
+    {
+     "id": "source/bian-2026-non-exhaustible-endowment",
+     "loc": "page of the section on western India; the Kanheri cave inscription",
+     "url": "https://doi.org/10.3390/rel17060746",
+     "line": "articles/open/nalanda/b20b759d9341.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/kathmandu",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Kathmandu",
+   "geo": [
+    27.70169,
+    85.3206
+   ],
+   "tie": "The city of the valley where the Newars keep a Buddhism that rests on Sanskrit texts.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1283240",
+     "url": "https://www.geonames.org/1283240"
+    },
+    {
+     "id": "source/lewis-2026-role-art-buddhist",
+     "loc": "abstract (DOAJ 114c40ef2f8346e491fbcc87ee63f7d2)",
+     "url": "https://doi.org/10.3390/rel17111281",
+     "line": "articles/doaj/buddhist-art.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/newar-buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/khotan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "oasis",
+   "label": "Khotan",
+   "geo": [
+    36.08931,
+    79.49572
+   ],
+   "tie": "An oasis on the road between India and China; Buddhism came to it from Kashmir and went on from it to China.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1281016",
+     "url": "https://www.geonames.org/1281016"
+    },
+    {
+     "id": "source/warikoo-2018-karakoram-himalayas-central",
+     "loc": "abstract (DOAJ aeec7b7fc836440e8940874a5704893f)",
+     "url": "https://doi.org/10.22363/2312-8127-2018-10-2-109-125",
+     "line": "articles/doaj/bamiyan.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/kizil",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Kizil",
+   "geo": [
+    41.82056,
+    82.43472
+   ],
+   "tie": "The village of the Kizil caves in the kingdom of Kucha, the earliest large group of cave temples in China.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1529388",
+     "url": "https://www.geonames.org/1529388"
+    },
+    {
+     "id": "source/ma-2025-research-advancing-conservation",
+     "loc": "abstract (DOAJ be3c786f6b4b43e3afddcc3f17587906)",
+     "url": "https://doi.org/10.5194/isprs-archives-XLVIII-M-9-2025-925-2025",
+     "line": "articles/doaj/kucha.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/koya-san",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "town",
+   "label": "Kōyasan",
+   "geo": [
+    34.21294,
+    135.62244
+   ],
+   "tie": "The mountain headquarters of Shingon Buddhism since the early 9th century.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6417596",
+     "url": "https://www.geonames.org/6417596"
+    },
+    {
+     "id": "source/tinsley-2022-catechism-gods-koyasan",
+     "loc": "abstract (DOAJ 621c00b299264e9099a5d5e690dd3583)",
+     "url": "https://doi.org/10.3390/rel13070586",
+     "line": "articles/doaj/buddhist-ritual.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/kucha",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "oasis",
+   "label": "Kucha",
+   "geo": [
+    41.18333,
+    83.46667
+   ],
+   "tie": "A kingdom of the northern road whose caves for meditation, sitting or walking, still exist.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1529362",
+     "url": "https://www.geonames.org/1529362"
+    },
+    {
+     "id": "source/vignato-2024-kucha-termez-caves",
+     "loc": "abstract (DOAJ 7296e3e5b7f24708b49bcefaaa6462f3)",
+     "url": "https://doi.org/10.3390/rel15081003",
+     "line": "articles/doaj/buddhist-meditation.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/kushinagar",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "town",
+   "label": "Kushinagar",
+   "geo": [
+    26.74134,
+    83.88689
+   ],
+   "tie": "One of the eight places of a Buddhist pilgrimage circuit in India and Nepal, and one of the four that count as the most sacred.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "12032137",
+     "url": "https://www.geonames.org/12032137"
+    },
+    {
+     "id": "source/shinde-2022-how-effective-buddhist",
+     "loc": "abstract (DOAJ b8f2a0d88b81456e84b5c394af5b41cd)",
+     "url": "https://doi.org/10.3390/heritage5040198",
+     "line": "articles/doaj/buddhist-pilgrimage.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/kyoto",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Kyoto",
+   "geo": [
+    35.02107,
+    135.75385
+   ],
+   "tie": "The city of the Five Mountains, the great monasteries of Rinzai Zen.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1857910",
+     "url": "https://www.geonames.org/1857910"
+    },
+    {
+     "id": "source/antariksa-2000-study-history-architecture",
+     "loc": "abstract (DOAJ 75114fd854cc4f8aa83c154267c675b0)",
+     "url": "https://puslit2.petra.ac.id/ejournal/index.php/ars/article/view/15726",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "京都",
+     "lang": "ja",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/kyzyl",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Kyzyl",
+   "geo": [
+    51.71108,
+    94.43776
+   ],
+   "tie": "The temple Tubten Shedrub Ling, one of the largest Buddhist temples in Russia, was opened here in April 2023.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1500973",
+     "url": "https://www.geonames.org/1500973"
+    },
+    {
+     "id": "source/batorova-2024-altar-sculpture-tubten",
+     "loc": "abstract (DOAJ 53dbcb95954d473ab1af5e73a4a18579)",
+     "url": "https://doi.org/10.47055/19904126_2024_1(85)_24",
+     "line": "articles/doaj/buddhist-art.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/ladakh",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "region",
+   "label": "Ladakh",
+   "geo": [
+    34.5,
+    77.5
+   ],
+   "tie": "A land of the western Himalaya that keeps old manuscripts of the Tibetan canon.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1265342",
+     "url": "https://www.geonames.org/1265342"
+    },
+    {
+     "id": "source/halkias-2020-heritage-buddhist-manuscripts",
+     "loc": "abstract (DOAJ 0d116687785047e2a0e5b92520b0ff27)",
+     "url": "https://doi.org/10.2218/himalaya.2019.7858",
+     "line": "articles/doaj/buddhist-manuscripts.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/lhasa",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Lhasa",
+   "geo": [
+    29.65,
+    91.1
+   ],
+   "tie": "Chosen as the capital of Tibet in the 7th century, and later the seat of the Dalai Lamas.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1280737",
+     "url": "https://www.geonames.org/1280737"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter L",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "ལ་ས།",
+     "lang": "bo",
+     "s": 0
+    },
+    {
+     "t": "拉萨",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/los-angeles",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Los Angeles",
+   "geo": [
+    34.05223,
+    -118.24368
+   ],
+   "tie": "The city of Hsi Lai, a temple of the Taiwanese order Fo Guang Shan.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "5368361",
+     "url": "https://www.geonames.org/5368361"
+    },
+    {
+     "id": "source/reinke-2018-sacred-secularities-ritual",
+     "loc": "abstract (DOAJ 2e4edd96de2f48608c7cbf027f22cecb)",
+     "url": "https://doi.org/10.3390/rel9110338",
+     "line": "articles/doaj/buddhism-africa.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/luang-prabang",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Luang Prabang",
+   "geo": [
+    19.8933,
+    102.1525
+   ],
+   "tie": "The centre of Buddhism in Laos, where the making and keeping of manuscripts is still alive.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1655559",
+     "url": "https://www.geonames.org/1655559"
+    },
+    {
+     "id": "source/grabowsky-2019-nan-luang-prabang",
+     "loc": "abstract (DOAJ 6808684c86a043b89ed4f2feee62099e)",
+     "url": "https://so09.tci-thaijo.org/index.php/jibs/article/view/2539",
+     "line": "articles/doaj/buddhism-laos.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "ຫລວງພະບາງ",
+     "lang": "lo",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/lumbini",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Lumbini",
+   "geo": [
+    27.48619,
+    83.27714
+   ],
+   "tie": "The place that Buddhists hold to be the birthplace of the Buddha; excavation found an early tree shrine inside the Mayadevi Temple.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1282839",
+     "url": "https://www.geonames.org/1282839"
+    },
+    {
+     "id": "source/reay-2025-triterpenoid-wax-esters",
+     "loc": "abstract (DOAJ a46b26bf7c3040e184e61225b4edd2d7)",
+     "url": "https://doi.org/10.3389/fgeoc.2025.1507366",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/luoyang",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Luoyang",
+   "geo": [
+    34.67345,
+    112.43684
+   ],
+   "tie": "The first school that translated and taught Buddhist texts in China stood here, founded by the Parthian prince An Shigao.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1801792",
+     "url": "https://www.geonames.org/1801792"
+    },
+    {
+     "id": "source/zanous-2020-study-analysis-role",
+     "loc": "abstract (DOAJ 66a975a415f6473c9c4c7d3fbb3996c2)",
+     "url": "https://doi.org/10.22108/coth.2020.118634.1325",
+     "line": "articles/doaj/chinese-buddhism.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "洛阳",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/mandalay",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Mandalay",
+   "geo": [
+    21.97473,
+    96.08359
+   ],
+   "tie": "The Pali canon stands here on stone tablets, each in a shrine of its own, cut after the council that King Mindon called in 1868.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1311874",
+     "url": "https://www.geonames.org/1311874"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVI",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "မန္တလေးမြို့",
+     "lang": "my",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/mendut",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Mendut",
+   "geo": [
+    -7.60444,
+    110.23
+   ],
+   "tie": "A temple near Borobudur with great seated images of the Buddha, Mañjuśrī and Avalokita.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1635555",
+     "url": "https://www.geonames.org/1635555"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XL",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/mes-aynak",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Mes Aynak",
+   "geo": [
+    34.400073,
+    69.366728
+   ],
+   "tie": "More than 400 statues of the Buddha, stupas and a monastery of 40 hectares are recorded here, from the 5th to the 7th century.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "578900328",
+     "url": "https://pleiades.stoa.org/places/578900328"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/mihintale",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "mountain",
+   "label": "Mihintale",
+   "geo": [
+    8.315311,
+    80.508861
+   ],
+   "tie": "A mountain and place of Buddhist pilgrimage with monasteries and inscriptions from the 3rd century BCE to the 10th century CE.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "50132",
+     "url": "https://pleiades.stoa.org/places/50132"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/mogao",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Mogao Caves",
+   "geo": [
+    40.037306,
+    94.803745
+   ],
+   "tie": "Buddhist caves near Dunhuang, begun in 366 and used until the 14th century, with murals, painted figures and thousands of manuscripts.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "53922509",
+     "url": "https://pleiades.stoa.org/places/53922509"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/muara-jambi",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Muara Jambi",
+   "geo": [
+    -1.48207,
+    103.67144
+   ],
+   "tie": "Strips of copper found here name two Buddhist monasteries in India, one in Nagapattinam and one that was probably in Nalanda.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1634881",
+     "url": "https://www.geonames.org/1634881"
+    },
+    {
+     "id": "source/andhifani-2025-maritime-links-between",
+     "loc": "abstract (DOAJ b140ab7816b54fb9b2b187cfedb74eda)",
+     "url": "https://doi.org/10.3390/rel16060664",
+     "line": "articles/doaj/nalanda.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/my-son",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Mỹ Sơn",
+   "geo": [
+    15.76296,
+    108.12402
+   ],
+   "tie": "A valley with eight or nine groups of temples of Champa; the ruins of the Buddhist monastery of Đồng Dương lie about twenty kilometres to the south.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6694226",
+     "url": "https://www.geonames.org/6694226"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXIX",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/nagapattinam",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Nagapattinam",
+   "geo": [
+    10.764795,
+    79.843078
+   ],
+   "tie": "A seaport on the Indian Ocean and a Buddhist centre; a king of Srivijaya paid for a monastery here.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "50168",
+     "url": "https://pleiades.stoa.org/places/50168"
+    },
+    {
+     "id": "source/andhifani-2025-maritime-links-between",
+     "loc": "abstract (DOAJ b140ab7816b54fb9b2b187cfedb74eda)",
+     "url": "https://doi.org/10.3390/rel16060664",
+     "line": "articles/doaj/nalanda.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/nagarjunakonda",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Nagarjunakonda",
+   "geo": [
+    16.521989,
+    79.240416
+   ],
+   "tie": "A Buddhist archaeological site in Andhra Pradesh, India.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "50153",
+     "url": "https://pleiades.stoa.org/places/50153"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/nagpur",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Nagpur",
+   "geo": [
+    21.14631,
+    79.08491
+   ],
+   "tie": "The city where B. R. Ambedkar became a Buddhist in October 1956, together with some half a million people.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1262180",
+     "url": "https://www.geonames.org/1262180"
+    },
+    {
+     "id": "source/zhang-2026-conversion-sacred-rupture",
+     "loc": "first page",
+     "url": "https://doi.org/10.3390/rel17060714",
+     "line": "articles/open/ambedkar-buddhism/e76b15a2c8da.pdf"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/nalanda",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Nalanda",
+   "geo": [
+    25.136397,
+    85.44348
+   ],
+   "tie": "A Buddhist monastery and place of learning, founded in the 5th century and destroyed about 1200.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "154636892",
+     "url": "https://pleiades.stoa.org/places/154636892"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/nara",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Nara",
+   "geo": [
+    34.68505,
+    135.80485
+   ],
+   "tie": "The capital of the 8th century, where Tōdaiji was the head of a network of temples that were to protect the state.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1855612",
+     "url": "https://www.geonames.org/1855612"
+    },
+    {
+     "id": "source/keyworth-2022-bonshakuji-penultimate-buddhist",
+     "loc": "abstract (DOAJ bda617b5ce89481987e08a2485204b62)",
+     "url": "https://doi.org/10.3390/rel13070641",
+     "line": "articles/doaj/japanese-buddhism.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "奈良",
+     "lang": "ja",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/paharpur-somapura",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Somapura Mahavihara",
+   "geo": [
+    25.031275,
+    88.976914
+   ],
+   "tie": "A Buddhist monastery founded by King Dharmapala in the late 8th or early 9th century.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "510167491",
+     "url": "https://pleiades.stoa.org/places/510167491"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/palembang",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Palembang",
+   "geo": [
+    -2.91673,
+    104.7458
+   ],
+   "tie": "Taken to be the city where the Chinese monk Yijing stayed in the 7th century and counted more than a thousand monks.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1633070",
+     "url": "https://www.geonames.org/1633070"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XL",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/panr",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Pānṛ",
+   "geo": [
+    34.773868,
+    72.374928
+   ],
+   "tie": "A group of Buddhist temples in the Swat valley, used from the 1st century to the end of the 4th or 5th century.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "766186562",
+     "url": "https://pleiades.stoa.org/places/766186562"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/peshawar",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "city",
+   "label": "Peshawar",
+   "geo": [
+    34.012385,
+    71.578746
+   ],
+   "tie": "The capital of King Kanishka; bones that were kept there as relics of the Buddha were found in its ground.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "569531631",
+     "url": "https://pleiades.stoa.org/places/569531631"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXV",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/polonnaruwa",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Polonnaruwa",
+   "geo": [
+    7.947509,
+    81.001339
+   ],
+   "tie": "Its image house Thivanka Pilimage, of the 12th or 13th century, has paintings of the life of the Buddha and of the Jataka tales.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "348371058",
+     "url": "https://pleiades.stoa.org/places/348371058"
+    },
+    {
+     "id": "source/dehideniya-2022-zri-rab-new",
+     "loc": "abstract (DOAJ 594ddfaab6fb4bbcb709e6d7e8fe464e)",
+     "url": "https://doi.org/10.26650/CONS2022-1175163",
+     "line": "articles/doaj/jataka.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/putuo-shan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "island",
+   "label": "Mount Putuo",
+   "geo": [
+    30.00159,
+    122.38264
+   ],
+   "tie": "An island off the coast of Zhejiang that is the chief place of pilgrimage to the bodhisattva Guanyin.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1798437",
+     "url": "https://www.geonames.org/1798437"
+    },
+    {
+     "id": "source/pan-2021-legends-inspirations-space",
+     "loc": "abstract (DOAJ 37b5012924ee41cd9109b50e4dc9238f)",
+     "url": "https://doi.org/10.3390/rel12121050",
+     "line": "articles/doaj/buddhist-pilgrimage.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "普陀山",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/rajgir",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Rajgir",
+   "geo": [
+    25.024108,
+    85.420057
+   ],
+   "tie": "The Rājagaha of the Pali texts, where King Bimbisāra is said to have given the Buddha and his monks a garden outside the town.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "60016",
+     "url": "https://pleiades.stoa.org/places/60016"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-1",
+     "loc": "chapter VIII",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "Rājagṛha",
+     "lang": "sa-Latn",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/sagaing",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "town",
+   "label": "Sagaing",
+   "geo": [
+    21.8787,
+    95.97965
+   ],
+   "tie": "The hills by the Irrawaddy here are covered with monasteries, shrines and pagodas.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1298482",
+     "url": "https://www.geonames.org/1298482"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVI",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/saidu-sharif",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "site",
+   "label": "Saidu Sharif",
+   "geo": [
+    34.757084,
+    72.362463
+   ],
+   "tie": "A Buddhist monastery in the Swat valley with a stupa and a courtyard, probably in use from the 1st to the 5th century.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "394649379",
+     "url": "https://pleiades.stoa.org/places/394649379"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/sakya",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Sakya",
+   "geo": [
+    28.91667,
+    88.05
+   ],
+   "tie": "The monastery of the Sakya school, whose abbots ruled Tibet from 1270 to 1340.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1280107",
+     "url": "https://www.geonames.org/1280107"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter LIII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "萨迦",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/samye",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Samye",
+   "geo": [
+    29.32764,
+    91.504
+   ],
+   "tie": "A monastery built by a king of Tibet in the 8th century, where many texts were turned into Tibetan.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "10272937",
+     "url": "https://www.geonames.org/10272937"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter L",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "桑耶寺",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/sanchi",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Sanchi",
+   "geo": [
+    23.47944,
+    77.73944
+   ],
+   "tie": "Urns with the names of early Buddhist missionaries were found at its stupas, and its gateways carry scenes in relief.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "9855411",
+     "url": "https://www.geonames.org/9855411"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXV",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/sarnath",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Sarnath",
+   "geo": [
+    25.38092,
+    83.02452
+   ],
+   "tie": "Held to be the place where the Buddha gave his first sermon; it draws thousands of visitors every year.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1257137",
+     "url": "https://www.geonames.org/1257137"
+    },
+    {
+     "id": "source/shinde-2023-still-unesco-tentative",
+     "loc": "abstract (DOAJ c92a5a71b34b481d8f573139c15386bd)",
+     "url": "https://doi.org/10.3390/heritage6070267",
+     "line": "articles/doaj/buddhist-pilgrimage.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/scotland",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "region",
+   "label": "Scotland",
+   "geo": [
+    56.0,
+    -4.0
+   ],
+   "tie": "The land of Kagyu Samye Ling, a monastery of Tibetan Buddhism that has been compared with Samye in Tibet.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "2638360",
+     "url": "https://www.geonames.org/2638360"
+    },
+    {
+     "id": "source/xin-2018-reconstruction-buddhist-landscape",
+     "loc": "abstract (DOAJ f0b2a295485e4659b2fed8d0faa1c780)",
+     "url": "https://doi.org/10.1051/matecconf/201817504011",
+     "line": "articles/doaj/kagyu.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/seokguram",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Seokguram",
+   "geo": [
+    35.79553,
+    129.34943
+   ],
+   "tie": "A cave temple near a ridge above the Eastern Sea, with an image of the Buddha and guardians cut in stone.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "11077675",
+     "url": "https://www.geonames.org/11077675"
+    },
+    {
+     "id": "source/starr-korean-buddhism",
+     "loc": "lecture III, \"Sukkul-am\"",
+     "url": "https://www.gutenberg.org/ebooks/47957"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "석굴암",
+     "lang": "ko",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/sera",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Sera",
+   "geo": [
+    29.69713,
+    91.13275
+   ],
+   "tie": "One of the three great monasteries near Lhasa where the monks of the Gelug school study.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "6547221",
+     "url": "https://www.geonames.org/6547221"
+    },
+    {
+     "id": "source/daribazaron-2018-ploughing-ashes-ploughing",
+     "loc": "abstract (DOAJ 4500c6e91a9a462da4656dfe10cc6ebf)",
+     "url": "https://doi.org/10.22162/2075-7794-2016-26-4-146-153",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "སེ་ར",
+     "lang": "bo",
+     "s": 0
+    },
+    {
+     "t": "色拉寺",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/shaolin",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Shaolin Monastery",
+   "geo": [
+    34.50706,
+    112.93646
+   ],
+   "tie": "A monastery in Henan where fighting arts are practised as part of Chan Buddhism.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1795864",
+     "url": "https://www.geonames.org/1795864"
+    },
+    {
+     "id": "source/neskovic-2024-embodied-spirituality-shaolin",
+     "loc": "abstract (DOAJ a2e71cf5e9ea4514a7f1ab4095fc625f)",
+     "url": "https://doi.org/10.1186/s41257-024-00104-8",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "少林寺",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/shikoku",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "island",
+   "label": "Shikoku",
+   "geo": [
+    33.75,
+    133.5
+   ],
+   "tie": "The island of a pilgrimage of 1,400 kilometres to 88 temples.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1852487",
+     "url": "https://www.geonames.org/1852487"
+    },
+    {
+     "id": "source/shultz-2020-pilgrimaging-through-time",
+     "loc": "abstract (DOAJ 2a1bdfd90946469cad2ebb21001c9886)",
+     "url": "https://doi.org/10.21427/6kqe-0m64",
+     "line": "articles/doaj/buddhist-pilgrimage.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "四国",
+     "lang": "ja",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/shravasti",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Shravasti",
+   "geo": [
+    27.722423,
+    81.682871
+   ],
+   "tie": "The Sāvatthī of the Pali texts: the garden Jetavana, given by the merchant Anāthapiṇḍika, is the residence of the Buddha that they name most often.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "60067",
+     "url": "https://pleiades.stoa.org/places/60067"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-1",
+     "loc": "chapter VIII",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "Śrāvastī",
+     "lang": "sa-Latn",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/sikkim",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "region",
+   "label": "Sikkim",
+   "geo": [
+    27.75,
+    88.5
+   ],
+   "tie": "A land of the eastern Himalaya where the Nyingma and the Karma Kagyu schools have their monasteries.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1256312",
+     "url": "https://www.geonames.org/1256312"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter L",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/south-africa",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "country",
+   "label": "South Africa",
+   "geo": [
+    -29.0,
+    24.0
+   ],
+   "tie": "A largely Christian country where Buddhism is small; the lay movement Soka Gakkai International has many black members here.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "953987",
+     "url": "https://www.geonames.org/953987"
+    },
+    {
+     "id": "source/dessi-2020-soka-gakkai-international",
+     "loc": "abstract (DOAJ 377df9dcdcaf4ba8b59df870cb84dc7c)",
+     "url": "https://doi.org/10.3390/rel11110598",
+     "line": "articles/doaj/buddhism-africa.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/sri-pada",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "mountain",
+   "label": "Sri Pada (Adam's Peak)",
+   "geo": [
+    6.8088,
+    80.4972
+   ],
+   "tie": "A mountain with a mark that is venerated as the footprint of the Buddha.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1252292",
+     "url": "https://www.geonames.org/1252292"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "ශ්‍රී පාද",
+     "lang": "si",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/sukhothai",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "ancient-city",
+   "label": "Sukhothai",
+   "geo": [
+    17.01722,
+    99.70361
+   ],
+   "tie": "An inscription of about 1300 says that its people kept the rains retreat and the festival of kathina, with processions and readings.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "9855408",
+     "url": "https://www.geonames.org/9855408"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVII",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/swayambhunath",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Swayambhunath",
+   "geo": [
+    27.71534,
+    85.29032
+   ],
+   "tie": "A stupa near Kathmandu where lay people came together in 2014 for the rite of Saga Dawa.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "10276844",
+     "url": "https://www.geonames.org/10276844"
+    },
+    {
+     "id": "source/sorensen-2020-practicing-perfections",
+     "loc": "abstract (DOAJ 3d339062a85e42658318be397d3fcecf)",
+     "url": "https://doi.org/10.2218/himalaya.2019.7851",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "near",
+     "place/kathmandu",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/tashilhunpo",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Tashilhunpo",
+   "geo": [
+    29.26768,
+    88.86789
+   ],
+   "tie": "The monastery and seat of government of the Panchen Lamas.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "8556333",
+     "url": "https://www.geonames.org/8556333"
+    },
+    {
+     "id": "source/lyulina-2020-bronze-tripod-qing",
+     "loc": "abstract (DOAJ f8bda1a97af1483e83ee7025601ab73f)",
+     "url": "https://doi.org/10.22363/2312-8127-2020-12-4-315-323",
+     "line": "articles/doaj/dalai-lama.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/termez",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Termez",
+   "geo": [
+    37.26427,
+    67.192481
+   ],
+   "tie": "A city of the Kushan empire on the Oxus that became an important centre of Buddhism.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "971886",
+     "url": "https://pleiades.stoa.org/places/971886"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "place/tiantai-shan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "mountain",
+   "label": "Mount Tiantai",
+   "geo": [
+    29.5,
+    121.23333
+   ],
+   "tie": "The mountain in Zhejiang whose monastery gave the Tiantai school its name.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1792888",
+     "url": "https://www.geonames.org/1792888"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XLV",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/turfan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "oasis",
+   "label": "Turfan",
+   "geo": [
+    42.94769,
+    89.17886
+   ],
+   "tie": "One of the four centres of Buddhism in Central Asia that the Chinese monk Xuanzang names.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1529114",
+     "url": "https://www.geonames.org/1529114"
+    },
+    {
+     "id": "source/warikoo-2018-karakoram-himalayas-central",
+     "loc": "abstract (DOAJ aeec7b7fc836440e8940874a5704893f)",
+     "url": "https://doi.org/10.22363/2312-8127-2018-10-2-109-125",
+     "line": "articles/doaj/bamiyan.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/ulaanbaatar",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Ulaanbaatar",
+   "geo": [
+    47.90771,
+    106.88324
+   ],
+   "tie": "Its monastery Gandantegchinlen is one of the holy places of the Buryats outside their own land.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "2028462",
+     "url": "https://www.geonames.org/2028462"
+    },
+    {
+     "id": "source/gomboev-2020-wutaishan-shrines-subjects",
+     "loc": "abstract (DOAJ 160fad8d24044d98a52983511684a1e2)",
+     "url": "https://doi.org/10.22162/2619-0990-2020-48-2-385-404",
+     "line": "articles/doaj/buddhist-pilgrimage.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "place/vaishali",
+   "file": "datasets/places/pleiades-places.csv.gz",
+   "kind": "ancient-city",
+   "label": "Vaishali",
+   "geo": [
+    25.682066,
+    85.354435
+   ],
+   "tie": "The Vesālī of the Pali texts, whose people are said to have built the Gabled Hall for the Buddha in a wood north of the city.",
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "60097",
+     "url": "https://pleiades.stoa.org/places/60097"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-1",
+     "loc": "chapter VIII",
+     "url": "https://www.gutenberg.org/ebooks/15255"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "Vaiśālī",
+     "lang": "sa-Latn",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/wutai-shan",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "mountain",
+   "label": "Mount Wutai",
+   "geo": [
+    39.08262,
+    113.56261
+   ],
+   "tie": "A mountain with more than a hundred monasteries, to which pilgrims come from many countries.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1790956",
+     "url": "https://www.geonames.org/1790956"
+    },
+    {
+     "id": "source/wang-2023-buddhist-pilgrimage-mount",
+     "loc": "abstract (DOAJ face41efc05e4bc689cdac26d74d6edd)",
+     "url": "https://doi.org/10.3390/rel14121530",
+     "line": "articles/doaj/buddhist-monastic.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "五台山",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/xian",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Xi'an",
+   "geo": [
+    34.25833,
+    108.92861
+   ],
+   "tie": "The old Chang'an, where the rule for monks and nuns in four parts was turned into Chinese in the 5th century.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1790630",
+     "url": "https://www.geonames.org/1790630"
+    },
+    {
+     "id": "source/wang-2026-studies-translation-transmission",
+     "loc": "abstract (DOAJ 92f1d1bc24d744b4b511d97ea9cf4185)",
+     "url": "https://doi.org/10.3390/rel17101185",
+     "line": "articles/doaj/buddhist-manuscripts.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "西安",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/xishuangbanna",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "region",
+   "label": "Xishuangbanna",
+   "geo": [
+    22.00322,
+    100.80317
+   ],
+   "tie": "A part of Yunnan where the Bulang and other peoples keep Theravada Buddhism.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "9795645",
+     "url": "https://www.geonames.org/9795645"
+    },
+    {
+     "id": "source/yan-2026-constructing-collective-identity",
+     "loc": "abstract (DOAJ 53d35f410d7d4c21bea73600337dcbae)",
+     "url": "https://doi.org/10.3389/fsoc.2026.1775508",
+     "line": "articles/doaj/buddhism-thailand.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "西双版纳傣族自治州",
+     "lang": "zh",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/yangon",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "city",
+   "label": "Yangon",
+   "geo": [
+    16.80528,
+    96.15611
+   ],
+   "tie": "The city of the Shwedagon, a gilt pagoda to which pilgrims come from the whole Buddhist world.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "1298824",
+     "url": "https://www.geonames.org/1298824"
+    },
+    {
+     "id": "source/eliot-hinduism-and-buddhism-3",
+     "loc": "chapter XXXVI",
+     "url": "https://www.gutenberg.org/ebooks/16847"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "names": [
+    {
+     "t": "ရန်ကုန်",
+     "lang": "my",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "place/yungang",
+   "file": "datasets/places/geonames-buddhism.tsv",
+   "kind": "site",
+   "label": "Yungang",
+   "geo": [
+    40.12333,
+    113.07028
+   ],
+   "tie": "Caves that the ruling family of the Northern Wei had cut for Buddhist worship.",
+   "src": [
+    {
+     "id": "source/geonames",
+     "loc": "2033254",
+     "url": "https://www.geonames.org/2033254"
+    },
+    {
+     "id": "source/wang-2025-artistic-integration-localized",
+     "loc": "abstract (DOAJ 51b6d5994b99497aaea761820cc4c995)",
+     "url": "https://doi.org/10.3390/rel16121562",
+     "line": "articles/doaj/buddhist-art.jsonl"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 1,
+     "geo": 0
+    }
+   },
+   "rel": [
+    [
+     "related_to",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ]
+   ]
+  }
+ ]
+}
