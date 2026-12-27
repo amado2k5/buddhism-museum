@@ -4,7 +4,7 @@ import { firstPiece } from '#engine/site/faith/museum.ts';
 export default firstPiece({
   site: import.meta.dirname,
   sheet: ['fonts.css', 'colours.css', 'pages.css'],
-  firstFonts: [],
+  firstFonts: ['Noto Serif', 'Ysabeau'],
   themeColour: { dark: '#2B2308', light: '#E9D27C' },
   nav: [
     ["/all/passage/", "Texts"],
