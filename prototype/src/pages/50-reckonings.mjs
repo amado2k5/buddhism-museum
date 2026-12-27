@@ -1,4 +1,4 @@
-// Days and reckonings: a day under its names, today in several calendars, and one sound.
+// Days and reckonings: a day under its names, and today in several calendars.
 import { html, page, ph, knot, apart, strand, handed, src } from '../chrome.mjs';
 import { HOME, find, quoted, leads, names, ownPairs, LANG } from '../common.mjs';
 
@@ -8,7 +8,7 @@ const NUM = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight
 const CALS = { gregorian: 'Civil calendar (Gregorian)', buddhist: 'Calendar with the Buddhist year', japanese: 'Japanese calendar, with the year of the era', indian: 'Indian national calendar' };
 
 export default function (ctx) {
-  const V = find(ctx)('Vesak'), snd = ctx.content('sound');
+  const V = find(ctx)('Vesak');
   const n = Object.keys(V.names_own).length, count = NUM[n];
   const eastern = ['zh', 'ja', 'ko'].filter((l) => V.names_own[l]).map((l) => LANG[l]);
   const today = () => html`<div data-ui="calendars" data-as="dl" data-cals="${Object.keys(CALS).join(',')}" data-names="${JSON.stringify(CALS)}" data-say-none="this browser cannot work it out"><p>${ph('today in several calendars', 'the page works this out in your browser, and scripts are off')}</p></div>
@@ -21,10 +21,7 @@ export default function (ctx) {
     )}
 <h2 class="part">Today in several calendars</h2>${today()}
 <h2 class="part">Sound</h2>
-<figure class="sound" data-ui="sound"><audio controls preload="none" src="/pictures/${snd.file}"></audio><p data-sound-away hidden>The recording cannot be played here just now. The words below still say what it is.</p>
-<figcaption><b>${snd.title}</b> · ${snd.seconds} seconds · Recording: ${snd.by}, ${snd.licence}</figcaption></figure>
-<p>Nobody of the museum has listened to this recording. The monks are not named. No word says whether they agreed to be recorded.</p>
-<p>${ph('what is chanted, by whom and on what day', 'the file does not say')}</p>${src({ title: 'Wikimedia Commons', where: snd.source, licence: snd.licence, checked: false })}${leads}` });
+<p>The museum keeps no sound files. The <a href="/sounds/">sounds library</a> says where you can hear chanting.</p>${leads}` });
 
   const vesak = () => page({ path: '/reckonings/vesak/', title: 'Vesak', desc: `Vesak under its names in ${count} languages, and today in several calendars.`, crumb: CRUMB,
     body: html`<h1>Vesak</h1><p class="lede">A Buddhist festival with names in ${count} languages. It is not one day for all Buddhists.</p>${strand(
@@ -38,6 +35,6 @@ ${handed([['/reckonings/', 'All days and reckonings']])}${leads}` });
 
   for (const w of ['Vesākha', 'vaiśākha', 'Buddha Jayanti', 'Buddha Purnima', 'Visak Bochea', 'Buddha Day', 'South Asia', 'Southeast Asia', 'Tibet', 'Mongolia']) if (!V.statement.text.includes(w)) throw new Error(`not in the sentence: ${w}`);
   return { pages: { '/reckonings/': landing, '/reckonings/vesak/': vesak },
-    records: [{ url: '/reckonings/', title: 'Days and reckonings', kind: 'Part of the museum', desc: 'days, calendars and a sound', names: [] },
+    records: [{ url: '/reckonings/', title: 'Days and reckonings', kind: 'Part of the museum', desc: 'days and calendars', names: [] },
       { url: '/reckonings/vesak/', title: 'Vesak', kind: 'Day', desc: `names in ${count} languages`, own: ownPairs(V), names: [...Object.values(V.names_own), 'Vesākha', 'vaiśākha', 'Buddha Jayanti', 'Buddha Purnima', 'Visak Bochea', 'Buddha Day', 'Kanbutsue', 'Hana Matsuri', 'Flower Festival'] }] };
 }

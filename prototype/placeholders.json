@@ -420,11 +420,6 @@
   "why": "the page works this out in your browser, and scripts are off"
  },
  {
-  "page": "/reckonings/",
-  "what": "what is chanted, by whom and on what day",
-  "why": "the file does not say"
- },
- {
   "page": "/reckonings/vesak/",
   "what": "what the day recalls, as each tradition tells it, and from whom it was received",
   "why": "the sentence on file does not say"
@@ -488,6 +483,11 @@
   "page": "/shared/dunhuang/",
   "what": "the name in Pali",
   "why": "Wikidata has none"
+ },
+ {
+  "page": "/sounds/",
+  "what": "chant of other lands and schools, with the names of those who chant",
+  "why": "we have found no page to send you to yet"
  },
  {
   "page": "/thread/",

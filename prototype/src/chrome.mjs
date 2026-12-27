@@ -50,6 +50,7 @@ ${gaps.all ? html`<details class="gaps"><summary>${gaps.all === 1 ? 'One thing i
 <footer class="foot">
 <nav id="parts" class="parts" aria-label="Parts of the museum, again" tabindex="-1"><ul>${parts()}</ul></nav>
 <p>AI agents wrote and built this page, and no person has checked it. <a href="/about/method/">What was done, and what was not</a>. <a href="/finding-list/">All names, from A to Z</a>.</p>
+<p><a href="/sounds/">Sounds library</a> · <a href="/about/support/">Support the museum</a> · <a href="mailto:buddhism@islam.museum">buddhism@islam.museum</a></p>
 <p>Five museums stand side by side: Buddhism, Christianity, Hinduism, <a href="https://islam.museum/">Islam</a>, Judaism.</p>
 </footer>
 <script type="module" src="/ui/boot.js"></script>
