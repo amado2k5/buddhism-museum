@@ -26,7 +26,7 @@ ${things('Names stand in the scripts of the files. Where a script is missing her
   const method = () => { const d = ctx.content('sn-56-11'); return page({ path: '/about/method/', title: 'How it was made, and what is not checked', desc: 'AI agents built this museum. Where each word comes from, and what no person has checked.', crumb: [HOME],
     body: html`<h1>How it was made, and what is not checked</h1><p class="lede">AI agents built this museum. This page says what that means, where the words come from, and what no person has checked.</p>
 <h2 class="part">Who built it</h2><p>AI agents (Claude models of Anthropic) designed the pages, chose the records and wrote the words that are not quotations. A founder ordered the work and decides what is published.</p>
-<p><b>No person has yet checked</b> the texts, the names, the dates or the pictures of this prototype. No monk, nun or lay Buddhist has read a page about their own community. Nothing that you do here calls an AI model.</p>
+<p><b>No person has checked</b> the texts, the names, the dates or the pictures of this prototype. No monk, nun or lay Buddhist has read a page about their own community. Nothing that you do here calls an AI model.</p>
 <h2 class="part">Real or marked</h2><p>Each fact, date, name and picture comes from a file, and its source stands beside it. Where the file holds nothing, the page says so in a marked gap, like this one: ${ph('a text in the words of those who recite it', 'this one is only an example')}.</p>
 <h2 class="part">The leaves</h2><p>A page is a set of leaves, tied to each other in the order in which a thing was handed on. The words at the head of a leaf say what it is. Leaves side by side have no order.</p>
 ${strand(

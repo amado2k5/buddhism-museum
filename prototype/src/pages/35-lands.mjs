@@ -33,7 +33,7 @@ export default function (ctx) {
 ${x.r ? html`${ownLine(x.r)}${x.id === 'kushinagar' ? word('tradition', 'As our source tells it', html`<p>Kushinagar is held to be the place where the Buddha died.</p>${wikiSrc(x.r)}`) : ''}
 ${x.id === 'dunhuang' ? html`<p>The mark is the city. The Mogao caves lie outside it.</p>` : ''}${x.id === 'sanchi' ? quoted(x.r) : ''}${deg(x)}${wdSrc(x.r)}`
     : html`${written(x.p).length ? written(x.p).map((n) => html`<p>${t(n.nameAttested, n.nameLanguage)} <span class="gives">${LANG[n.nameLanguage]}</span></p>`) : html`<p>${ph('its name in its own script', 'our source gives Latin letters only')}</p>`}
-${x.id === 'bamiyan' ? html`<p>${ph('which record is the town', 'two entries fit, and a person must choose')}</p><p>A second record, “Buddhas of Bamyan”, gives a point close by. ${ph('the Buddhas of Bamiyan, and what was done to them', 'we have no source yet')}</p>` : ''}${deg(x)}${pleSrc(x.p)}`}</li>`;
+${x.id === 'bamiyan' ? html`<p>${ph('which record is the town', 'two entries fit, and we have not settled it yet')}</p><p>A second record, “Buddhas of Bamyan”, gives a point close by. ${ph('the Buddhas of Bamiyan, and what was done to them', 'we have no source yet')}</p>` : ''}${deg(x)}${pleSrc(x.p)}`}</li>`;
 
   const landing = () => page({ path: '/lands/', title: 'Where it lives', desc: 'Old sites on a map of Asia and in a list, and the places that are still missing.', crumb: [HOME],
     body: html`<h1>Where it lives</h1><p class="lede">${places.length} places, on a map and in a list. The map draws no borders and no arrows.</p>

@@ -34,7 +34,7 @@ source before a page says it.
 
 ## In the prototype
 
-- `/histories/myanmar/` is a frame. The sites of the United Nations human rights office and of the International Court of Justice refuse our client, so nothing could be
-  read, and the page says so. The founder can help here: see the report of STOP 1.
+- `/histories/myanmar/` is told from the judgment of the International Court of Justice of 19 November 2026, with its paragraphs. Longer testimony of Rohingya people, and the
+  words of monks and nuns who opposed the violence, are marked as missing.
 - `/persons/dharmachari-guruma/` states only what its one source states. Every further step is marked as missing.
 - `/giving/kammavacha/` shows an object's owners as far back as its record goes, and the gap before them.

@@ -1,6 +1,6 @@
 # Every placeholder in the prototype
 
-Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 107 places on 27 pages. Everything else on the pages has a source.
+Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 102 places on 27 pages. Everything else on the pages has a source.
 
 ## `/`
 
@@ -56,14 +56,9 @@ Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 107 places 
 
 | Missing | Why |
 |---|---|
-| the history of the Rohingya in the land | we have no source yet |
-| what a court has found or ordered, with the name of the court, the case and the paragraph | we have not been able to read the documents ourselves yet |
-| what the bodies that inquired have found, with the name of the body, the report and the paragraph | we have not been able to read the documents ourselves yet |
-| what they lived through, in their own words | we have no source yet |
+| what they lived through, told at length and in their own words | we have no testimony that anyone may use yet |
 | what they said and did, in their own words | we have no source yet |
-| who made them, when, and what the findings say about them | we have no source yet |
-| what followed, up to today | we have no source yet |
-| a reader who knows this history, and a Rohingya reader, before the page is opened | nobody has been asked yet |
+| what has happened since the judgment | we have no source yet |
 
 ## `/lands/`
 
@@ -74,7 +69,7 @@ Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 107 places 
 | Kyoto, and other places in Japan | we have no points for them yet |
 | places in Korea, Vietnam, Thailand, Cambodia, Laos, Myanmar, Mongolia and Tibet | we have no points for them yet |
 | places outside Asia | we have no points for them yet |
-| which record is the town | two entries fit, and a person must choose |
+| which record is the town | two entries fit, and we have not settled it yet |
 | the Buddhas of Bamiyan, and what was done to them | we have no source yet |
 | its name in its own script (2 times) | our source gives Latin letters only |
 | why each of these places belongs in this museum | our sources give little more than a name and a point |

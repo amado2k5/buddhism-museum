@@ -54,7 +54,7 @@ The visitor could then open the picture or stay with the words. **This choice is
 |---|---|---|
 | `relic` | above | **stands, in words:** `/giving/` |
 | `holy-figure` | above | **stands, in words:** `/giving/`; picture and choice planned |
-| `victims` | a note first, no picture of the dead or wounded, a link to go back | **the note stands:** `/histories/myanmar/`; the page behind it is an empty frame |
+| `victims` | a note first, no picture of the dead or wounded, a link to go back | `/histories/myanmar/` |
 | `human-remains` | words only; what is known, and who has been asked | **in part:** the rule and the open question on `/giving/` |
 | `sacred-not-shown` | the place stays, with who asked and why | **in part:** the rule on `/giving/`, and an open question there and on `/giving/kammavacha/`. Nobody has been asked. |
 | `disputed-object` | who claims it, since when, both sources | planned. No claim is on file. The palm leaf, the Kammavacha and a head of the Buddha have a marked gap on how they left. |
@@ -64,6 +64,6 @@ The visitor could then open the picture or stay with the words. **This choice is
 
 The marks were made from words only, so every picture is looked at before it is used.
 
-## Who still has to read this
+## What has not been checked
 
-No monk, nun or lay Buddhist has read a page about their own community. `/histories/myanmar/` also waits for a Rohingya reader, and for one who knows that history.
+No person has checked these pages, and every page says so at its foot.

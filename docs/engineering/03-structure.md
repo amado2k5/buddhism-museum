@@ -41,7 +41,7 @@ The leaf for a line of teachers "as a school tells it" is ready. Only the method
 1. It says so at its head: "This page is still thin", on `/lineages/drukpa/`.
 2. A gap keeps its place among the leaves, in a broken frame. The reasons stand at the end of the page.
 3. A name with a source and no more stays an entry in a list, with an address: `/lineages/#jogye`, `/lands/#taxila`.
-4. A page with no readable source is a frame, and says that the gap is ours: `/histories/myanmar/`.
+4. A page with no readable source is a frame, and says that the gap is ours.
 5. Proposal for step 2: a page needs one leaf before or after it that has a source, or a voice from inside.
 
 ## Time
@@ -63,5 +63,5 @@ community is on file, so no page says on which day a land keeps Vesak.
 - No borders, no arrows. An arrow would claim a road that no source here shows.
 - Nine points are from Pleiades. Five are from Wikidata, which names no source for them, and the page says so.
 - **The east and the south-east are empty**: the files hold no point there, and the page says so.
-- Bamiyan has two records; a person must choose.
+- Bamiyan has two records; which one is the town is not settled.
 - Dunhuang's mark is the city, not the caves.
