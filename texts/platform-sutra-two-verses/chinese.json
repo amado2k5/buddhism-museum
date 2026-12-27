@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "id": "chinese",
+ "lang": "lzh",
+ "dir": "ltr",
+ "edition": "六祖壇經; Project Gutenberg 23844",
+ "translator": null,
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/platform-sutra-chinese",
+ "url": "https://www.gutenberg.org/ebooks/23844",
+ "from": {
+  "file": "texts/passages/platform-sutra-two-verses.json",
+  "version": 0
+ },
+ "hash": "f80ce647d24f862cf983fa4bbfb82c1bc987c9e316531d501dc9fdbdc5b1517e",
+ "lines": [
+  [
+   "chapter 1, verse of Shenxiu",
+   "「身是菩提樹，心如明鏡臺，時時勤拂拭，勿使惹塵埃。」"
+  ],
+  [
+   "chapter 1, verse of Huineng",
+   "「菩提本無樹，明鏡亦非臺，本來無一物，何處惹塵埃。」"
+  ]
+ ]
+}

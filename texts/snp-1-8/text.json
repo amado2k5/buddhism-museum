@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "passage": "passage/snp-1-8",
+ "title": "Sutta Nipāta 1.8, the Mettasutta",
+ "system": "Pali: collection chapter.verse:segment, the numbers of SuttaCentral",
+ "versions": [
+  "pali",
+  "english-sujato"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "pali",
+    "english-sujato"
+   ],
+   "why": "The translation carries the segment numbers of the Pali text.",
+   "source": "source/sutta-nipata-sujato"
+  }
+ ]
+}

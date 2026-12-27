@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "english-van-manen",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Minor Tibetan Texts I, Asiatic Society, Calcutta 1919; Project Gutenberg 67451",
+ "translator": "Johan van Manen",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/van-manen-minor-tibetan-texts",
+ "url": "https://www.gutenberg.org/ebooks/67451",
+ "from": {
+  "file": "texts/passages/migtsema.json",
+  "version": 1
+ },
+ "hash": "d4733a428d694a1ecf5ecb45e40b32655222b629171184b6060cae40d141be81",
+ "lines": [
+  [
+   "line 1",
+   "To the unfathomable great treasury of love, the Down-Looking-One (Chenresi, Avalokiteshvara),"
+  ],
+  [
+   "line 2",
+   "To the immaculate Lord of knowledge, Sweet-voice (Jamyang, Mañjughosha),"
+  ],
+  [
+   "line 3",
+   "To the subduer of the hosts of devils without exception, the Master of Mysteries (Chanadorje, Vajrapāṇi),"
+  ],
+  [
+   "line 4",
+   "To that crown-jewel of Tibetan sages, Tsoṅ kʽa pa,"
+  ],
+  [
+   "line 5",
+   "To the feet of that (or: thee, o!) Famous Goodheart (Lozangtakpa, Sumatikīrti), we pray."
+  ]
+ ]
+}

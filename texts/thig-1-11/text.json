@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "passage": "passage/thig-1-11",
+ "title": "Therīgāthā 1.11, the verse of Muttā",
+ "system": "Pali: collection chapter.verse:segment, the numbers of SuttaCentral",
+ "versions": [
+  "pali",
+  "english-sujato",
+  "english-soma"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "pali",
+    "english-sujato",
+    "english-soma"
+   ],
+   "why": "The translations carry the segment numbers of the Pali text.",
+   "source": "source/therigatha-sujato"
+  }
+ ],
+ "notes": [
+  "The second English translation is by a nun."
+ ]
+}

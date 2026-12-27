@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "buddhism",
- "rev": "d7a0a7045f14a93d",
+ "rev": "9f686e7aafde6596",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,34 +11,34 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 342,
- "nodes": 191,
- "relationships": 257,
+ "records": 375,
+ "nodes": 212,
+ "relationships": 287,
  "used_percent": {
-  "nodes": 0.1,
-  "relationships": 0.06
+  "nodes": 0.11,
+  "relationships": 0.07
  },
  "labels": {
   "Object": 1,
-  "Passage": 1,
+  "Passage": 12,
   "Place": 104,
   "Tradition": 84,
-  "Work": 1
+  "Work": 11
  },
  "types": {
   "GREW_FROM": 3,
   "NEAR": 2,
   "PARTED_FROM": 2,
   "PART_OF": 76,
-  "PASSAGE_OF": 1,
+  "PASSAGE_OF": 11,
   "RECEIVED_FROM": 8,
-  "RELATED_TO": 165
+  "RELATED_TO": 185
  },
  "steps": [
   {
    "name": "traditions, texts and feasts",
-   "records": 86,
-   "loaded": 86,
+   "records": 107,
+   "loaded": 107,
    "left_out": 0
   },
   {
@@ -62,7 +62,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 150
+   "source": 162
   },
   "no_step": 1,
   "cut": 0,

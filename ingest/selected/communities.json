@@ -16,7 +16,7 @@
      "url": "https://www.gutenberg.org/ebooks/16847"
     }
    ],
-   "tie": "A fraternity of monks in Sri Lanka, founded after an embassy to Burma in 1802 because the older fraternity took only members of the highest caste. Its ordination comes from Burma, and it takes members of three castes.",
+   "tie": "A fraternity of monks in Sri Lanka, founded after an embassy to Burma in 1802 because the older fraternity took only members of the highest caste. Its ordination comes from Burma, and it takes members of the first three castes.",
    "rel": [
     [
      "part_of",
@@ -125,7 +125,7 @@
      "url": "https://www.gutenberg.org/ebooks/16847"
     }
    ],
-   "tie": "The Mahayana Buddhism of the Cham kings in today’s Vietnam, beside the worship of Śiva. An inscription of 875 records the great monastery of King Indravarman at Đồng Dương.",
+   "tie": "The Mahayana Buddhism of the Cham kings in today’s Vietnam, beside the worship of Śiva. An inscription of 875 records that King Indravarman built a temple and monastery at Đồng Dương.",
    "rel": [
     [
      "part_of",
@@ -307,17 +307,34 @@
      "id": "source/eliot-hinduism-and-buddhism-3",
      "loc": "chapter XL",
      "url": "https://www.gutenberg.org/ebooks/16847"
+    },
+    {
+     "id": "source/andhifani-2025-maritime-links-between",
+     "loc": "abstract (DOAJ b140ab7816b54fb9b2b187cfedb74eda)",
+     "url": "https://doi.org/10.3390/rel16060664",
+     "line": "articles/doaj/nalanda.jsonl"
     }
    ],
    "tie": "The Buddhism of a kingdom on Sumatra. The Chinese pilgrim Yijing, who stayed there in the 7th century, wrote that its city, near today’s Palembang, had more than a thousand monks.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
    "rel": [
     [
      "part_of",
-     "tradition/buddhism"
+     "tradition/buddhism",
+     {
+      "s": 0
+     }
     ],
     [
      "related_to",
-     "place/palembang"
+     "place/palembang",
+     {
+      "s": 0
+     }
     ]
    ]
   },
@@ -628,7 +645,7 @@
    "src": [
     {
      "id": "source/eliot-hinduism-and-buddhism-3",
-     "loc": "chapter XXXVII",
+     "loc": "chapters XXXVII and XXXVIII",
      "url": "https://www.gutenberg.org/ebooks/16847"
     },
     {
@@ -677,7 +694,7 @@
      "url": "https://doi.org/10.3390/rel14020273"
     }
    ],
-   "tie": "A Chan community founded in Taiwan in 1989 by the monk Sheng Yen (1930–2009). Its centre in New Taipei trains monks and nuns and has a college.",
+   "tie": "A Chan community founded in Taiwan in 1989 by the monk Sheng Yen (1930–2009). Its centre in New Taipei houses a university that trains its monastics.",
    "x": {
     "s": {
      "tie": 0
@@ -780,14 +797,13 @@
    "src": [
     {
      "id": "source/eliot-hinduism-and-buddhism-3",
-     "loc": "chapter LIII",
+     "loc": "chapters L and LIII",
      "url": "https://www.gutenberg.org/ebooks/16847"
     },
     {
      "id": "source/wikidata",
      "loc": "Q784270, revision 2127274635",
-     "url": "https://www.wikidata.org/w/index.php?title=Q784270&oldid=2127274635",
-     "line": "texts/samples/prototype-records.json"
+     "url": "https://www.wikidata.org/w/index.php?title=Q784270&oldid=2127274635"
     }
    ],
    "tie": "A branch of the Kagyu and the established school of Bhutan.",
@@ -890,7 +906,7 @@
    "src": [
     {
      "id": "source/eliot-hinduism-and-buddhism-3",
-     "loc": "chapter LIII",
+     "loc": "chapters L and LIII",
      "url": "https://www.gutenberg.org/ebooks/16847"
     },
     {
@@ -1058,8 +1074,7 @@
     {
      "id": "source/wikidata",
      "loc": "Q705029, revision 2550153390",
-     "url": "https://www.wikidata.org/w/index.php?title=Q705029&oldid=2550153390",
-     "line": "texts/samples/prototype-records.json"
+     "url": "https://www.wikidata.org/w/index.php?title=Q705029&oldid=2550153390"
     }
    ],
    "tie": "The largest Buddhist order of Korea, formed in 1962 after a dispute between married and celibate clergy. In 2023 it had more than 3,000 temples and about 12,000 monks and nuns, almost half of them women.",
@@ -1496,8 +1511,7 @@
     {
      "id": "source/wikidata",
      "loc": "Q6982199, revision 2574961662",
-     "url": "https://www.wikidata.org/w/index.php?title=Q6982199&oldid=2574961662",
-     "line": "texts/samples/prototype-records.json"
+     "url": "https://www.wikidata.org/w/index.php?title=Q6982199&oldid=2574961662"
     }
    ],
    "tie": "The Buddhism of B. R. Ambedkar and of the Dalits who followed him. On 14 October 1956 about half a million people of the Mahar community became Buddhists with him in Nagpur.",
@@ -1924,11 +1938,11 @@
     },
     {
      "id": "source/tang-2026-diverse-forms-early",
-     "loc": "page 7 of the pdf",
+     "loc": "pages 12 and 13 of the pdf",
      "url": "https://doi.org/10.3390/rel17060698"
     }
    ],
-   "tie": "An early school whose name comes from its teaching that everything exists. It flourished in Kashmir and Central Asia, and the monks of Kucha used its Vinaya.",
+   "tie": "An early school whose name comes from its teaching that everything exists. It flourished in Kashmir and Central Asia. At Kucha nuns were ordained in its line in the 4th century, in more than one way.",
    "x": {
     "s": {
      "tie": 0
@@ -2133,7 +2147,7 @@
      "url": "https://doi.org/10.3390/rel14010118"
     }
    ],
-   "tie": "“Precept mothers”: women in Sri Lanka who live as renouncers under the precepts, without the full ordination of a nun.",
+   "tie": "“Precept mothers”: an order of women in Sri Lanka who have left home life. It was begun as another way, before the order of fully ordained nuns was taken up again.",
    "rel": [
     [
      "part_of",
@@ -2164,8 +2178,7 @@
     {
      "id": "source/wikidata",
      "loc": "Q44275, revision 2422487233",
-     "url": "https://www.wikidata.org/w/index.php?title=Q44275&oldid=2422487233",
-     "line": "texts/samples/prototype-records.json"
+     "url": "https://www.wikidata.org/w/index.php?title=Q44275&oldid=2422487233"
     }
    ],
    "tie": "A fraternity of monks in Sri Lanka. It goes back to the monks from Siam who came with Upāli in the 1750s and restored the higher ordination; its two main monasteries, Malwatte and Asgiriya, are in Kandy.",
@@ -2500,7 +2513,7 @@
      "url": "https://www.eccc.gov.kh/sites/default/files/documents/E465_5_EN.PDF"
     }
    ],
-   "tie": "The Buddhism of the Khmer. Under Democratic Kampuchea (1975–1979) it was banned; a court of Cambodia and the United Nations found that monks of one district were made to leave the robe, and called it persecution on religious grounds.",
+   "tie": "The Buddhism of the Khmer. A court judged in 2018 what was done to Buddhists in one district under Democratic Kampuchea (1975–1979). It found that Buddhism was banned there and that hundreds of monks were made to leave the robe, and called this persecution on religious grounds.",
    "x": {
     "s": {
      "tie": 1
@@ -2910,7 +2923,7 @@
      "url": "https://www.gutenberg.org/ebooks/16847"
     }
    ],
-   "tie": "The Buddhism of Vietnam, where Thiền meditation and the Pure Land practice of reciting the Buddha’s name are found side by side.",
+   "tie": "The Buddhism of Vietnam, where most Buddhists follow Pure Land practice. The Thiền line of Trúc Lâm teaches meditation.",
    "x": {
     "s": {
      "tie": 0

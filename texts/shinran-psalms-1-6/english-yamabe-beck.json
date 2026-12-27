@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "id": "english-yamabe-beck",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Buddhist Psalms, translated from the Japanese of Shinran Shōnin (Wisdom of the East); Project Gutenberg 7015",
+ "translator": "S. Yamabe and L. Adams Beck",
+ "lic": "pd",
+ "terms": "Public domain in the USA (statement of Project Gutenberg)",
+ "source": "source/shinran-buddhist-psalms",
+ "url": "https://www.gutenberg.org/ebooks/7015",
+ "from": {
+  "file": "texts/passages/shinran-psalms-1-6.json",
+  "version": 0
+ },
+ "hash": "bf9a58d59da51d64176ea7f49cc87cd19a232beb804d613444c59b2d23690cae",
+ "lines": [
+  [
+   "psalm 1",
+   "Since He who is Infinite attained unto the Wisdom Supreme, the long, long ages of ten Kalpas have rolled away. The Light of His Dharma-Kaya is in this world eyes to the blind."
+  ],
+  [
+   "psalm 2",
+   "Seek refuge in the True Illumination! For the light of His Wisdom is infinite. In all the worlds there is nothing upon which His light shines not."
+  ],
+  [
+   "psalm 3",
+   "Take refuge in the Light universal. As the Light of His deliverance is boundless, he who is within it is freed from the lie of affirmation or denial."
+  ],
+  [
+   "psalm 4",
+   "Seek refuge in That which is beyond understanding, For His glory is all-embracing as the air. It shineth and pierceth all things, and there is nothing hid from the light thereof."
+  ],
+  [
+   "psalm 5",
+   "Take refuge in the ultimate Strength, for His pure radiance is above all things. He who perceiveth this Light is set free from the fetters of Karma."
+  ],
+  [
+   "psalm 6",
+   "Seek refuge in the World-Honoured. Since His glorious radiance is above all He is called the Buddha of Divine Light. And by Him is the darkness of the three worlds Enlightened."
+  ]
+ ]
+}
