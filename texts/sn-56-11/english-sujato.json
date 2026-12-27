@@ -10,7 +10,7 @@
  "source": "source/sn-56-11-sujato",
  "url": "https://github.com/suttacentral/bilara-data/blob/61ee51cf2564a5648ed64ce972e1a71a804542a8/translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json",
  "from": {
-  "file": "dhammacakkappavattana-sn-56-11.json",
+  "file": "texts/samples/dhammacakkappavattana-sn-56-11.json",
   "version": 1
  },
  "hash": "a847217374adab7384039be9010781838392c5189c281e3a6df3281af83d3d25",

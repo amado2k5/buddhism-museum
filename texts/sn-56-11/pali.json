@@ -10,7 +10,7 @@
  "source": "source/sn-56-11-pali",
  "url": "https://github.com/suttacentral/bilara-data/blob/61ee51cf2564a5648ed64ce972e1a71a804542a8/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json",
  "from": {
-  "file": "dhammacakkappavattana-sn-56-11.json",
+  "file": "texts/samples/dhammacakkappavattana-sn-56-11.json",
   "version": 0
  },
  "hash": "42d0b678f274b6cd1465b290d7dea095650c5e5a07dac347646c59c0ff90347f",
