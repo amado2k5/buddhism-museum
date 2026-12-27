@@ -1,0 +1,588 @@
+{
+ "about": "For prototypes only. Labels come from Wikidata, where anyone can edit; sentences come from Wikipedia. Both are leads: the museum's own records rest on better sources.",
+ "wikidata_licence": "CC0",
+ "records": [
+  {
+   "kind": "community",
+   "wikidata": "Q3655926",
+   "wikidata_revision": 2268658991,
+   "name_en": "Newar Buddhism",
+   "names_own": {},
+   "names_missing": [
+    "new",
+    "ne"
+   ],
+   "statement": {
+    "text": "Newar Buddhism is a form of Vajrayana Buddhism practiced by the Newar people of the Kathmandu Valley, Nepal. It has developed unique socio-religious elements, which include a non-monastic Buddhist society based on the Newar caste system and patrilineality.",
+    "source": "English Wikipedia, Newar Buddhism, revision 1374729782",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374729782",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Nepal"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q6982199",
+   "wikidata_revision": 2574961662,
+   "name_en": "Navayana",
+   "names_own": {
+    "mr": "नवयान",
+    "hi": "नवयान"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Navayāna (Devanagari: नवयान, IAST: Navayāna, meaning \"New Vehicle\"), otherwise known as Navayāna Buddhism, Neo-Buddhism, and Ambedkarite Buddhism, refers to a school of engaged Buddhism founded and developed by the Indian jurist, social reformer, and scholar B. R. Ambedkar. Its members describe the school as the \"application of Buddhist principles for the welfare of the many.\" Ambedkar was an Indian lawyer, politician, and scholar of Buddhism, and the Drafting Chairman of the Constitution of India.",
+    "source": "English Wikipedia, Navayana, revision 1368431620",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368431620",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [],
+   "warning": "Its followers and other Buddhists do not agree on parts of its teaching: give both sides, with sources."
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q44275",
+   "wikidata_revision": 2422487233,
+   "name_en": "Siam Nikaya",
+   "names_own": {
+    "si": "සියම් නිකාය"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "The Siam Nikaya is a monastic order within Sri Lankan Buddhism, founded by Upali Thera of Siam, on the initiatives taken by Weliwita Sri Saranankara Thera to revive Buddhism in Sri Lanka in the mid-18th century. At the beginning it was located predominantly around the city of Kandy but now has spread to the other parts of the country as well.",
+    "source": "English Wikipedia, Siam Nikaya, revision 1383423735",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383423735",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": []
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q912221",
+   "wikidata_revision": 2588402305,
+   "name_en": "Jōdo Shinshū",
+   "names_own": {
+    "ja": "浄土真宗"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Jōdo Shinshū (浄土真宗, \"The True Essence of the Pure Land Teaching\"), also known as Shin Buddhism or True Pure Land Buddhism, is a Japanese tradition of Pure Land Buddhism founded by Shinran (1173–1263). Other names for this tradition include Monto-shū (School of the followers) and Ikkō-shū (Single-minded school).",
+    "source": "English Wikipedia, Jōdo Shinshū, revision 1387519132",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387519132",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "Japan"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q705029",
+   "wikidata_revision": 2550153390,
+   "name_en": "Jogye Order",
+   "names_own": {
+    "ko": "대한불교조계종"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "The Jogye Order (Korean: 조계종), officially the Jogye Order of Korean Buddhism (대한불교조계종), is a sect of Korean Buddhism. It is the largest Buddhist sect in South Korea as of 2018.",
+    "source": "English Wikipedia, Jogye Order, revision 1374815313",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374815313",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": [
+    "South Korea"
+   ]
+  },
+  {
+   "kind": "community",
+   "wikidata": "Q784270",
+   "wikidata_revision": 2127274635,
+   "name_en": "Drukpa Lineage",
+   "names_own": {
+    "dz": "འབྲུག་པ་བཀའ་བརྒྱུད"
+   },
+   "names_missing": [
+    "bo"
+   ],
+   "statement": {
+    "text": "The Drukpa or Drukpa Kagyu (Dzongkha: འབྲུག་པ་བཀའ་བརྒྱུད) lineage, sometimes called Dugpa in older sources, is a branch of the Kagyu school of Tibetan Buddhism. The Kagyu school is one of the Sarma or \"New Translation\" schools of Tibetan Buddhism.",
+    "source": "English Wikipedia, Drukpa Kagyu, revision 1373663579",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373663579",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": []
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q3075581",
+   "wikidata_revision": 2582980612,
+   "name_en": "Ōtagaki Rengetsu",
+   "names_own": {
+    "ja": "大田垣蓮月"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Ōtagaki Rengetsu (大田垣 蓮月; 10 February 1791 – 10 December 1875) was a Buddhist nun who is widely regarded to have been one of the greatest Japanese poets of the 19th century. She was also a skilled potter and painter and expert calligrapher.",
+    "source": "English Wikipedia, Ōtagaki Rengetsu, revision 1392751034",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392751034",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1791-02-10T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1875-12-10T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Kyōto",
+     "stated_in": []
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Jinko-in Temple",
+     "stated_in": []
+    }
+   ],
+   "occupation": [
+    {
+     "value": "waka poet",
+     "stated_in": []
+    },
+    {
+     "value": "potter",
+     "stated_in": []
+    },
+    {
+     "value": "painter",
+     "stated_in": []
+    },
+    {
+     "value": "writer",
+     "stated_in": []
+    },
+    {
+     "value": "Buddhist nun",
+     "stated_in": []
+    },
+    {
+     "value": "nun",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q231690",
+   "wikidata_revision": 2584728783,
+   "name_en": "B. R. Ambedkar",
+   "names_own": {
+    "mr": "बाबासाहेब आंबेडकर",
+    "hi": "भीमराव आम्बेडकर"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Bhimrao Ramji Ambedkar (14 April 1891 – 6 December 1956) was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent Assembly of India and the first draft of Sir Benegal Narsing Rau. Ambedkar served as Law and Justice minister in the first cabinet of Jawaharlal Nehru.",
+    "source": "English Wikipedia, B. R. Ambedkar, revision 1392877078",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1392877078",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1891-04-14T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": [
+      "Integrated Authority File",
+      "BnF authorities",
+      "Encyclopædia Britannica Online",
+      "SNAC",
+      "Brockhaus Enzyklopädie"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1956-12-06T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": [
+      "Integrated Authority File",
+      "BnF authorities",
+      "Encyclopædia Britannica Online",
+      "SNAC",
+      "Brockhaus Enzyklopädie"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Bhim Janmabhoomi",
+     "stated_in": []
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Dr. Ambedkar National Memorial",
+     "stated_in": [
+      "https://thewire.in/culture/ambedkar-national-memorial-delhi-informal-guide",
+      "http://ddnews.gov.in/national/pm-modi-inaugurate-dr-ambedkar-national-memorial-delhi",
+      "http://delhitourism.gov.in/delhitourism/entertainment/ambedkar_national.jsp"
+     ]
+    }
+   ],
+   "occupation": [
+    {
+     "value": "economist",
+     "stated_in": [
+      "https://www.thestatesman.com/opinion/ambedkar-the-economist-57688.html",
+      "https://www.forwardpress.in/2015/12/ambedkar-an-empathetic-economist/",
+      "https://www.forwardpress.in/2017/06/ambedkars-enlightened-economics/"
+     ]
+    },
+    {
+     "value": "politician",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    },
+    {
+     "value": "constitutionalist",
+     "stated_in": []
+    },
+    {
+     "value": "barrister",
+     "stated_in": []
+    },
+    {
+     "value": "jurist",
+     "stated_in": [
+      "https://www.forwardpress.in/2017/07/ambedkar-a-jurist-with-no-equals/"
+     ]
+    },
+    {
+     "value": "sociologist",
+     "stated_in": []
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q46259",
+   "wikidata_revision": 2568947880,
+   "name_en": "Kim Il-yeop",
+   "names_own": {
+    "ko": "김일엽"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Kim Iryeop (Korean: 김일엽; Hanja: 金一葉; 28 April 1896 – 28 May 1971), also spelled Kim Iryŏp, was a South Korean writer, journalist, feminist activist, and Buddhist nun. Her given name was Kim Wonju (김원주; 金元周).",
+    "source": "English Wikipedia, Kim Iryeop, revision 1372712025",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372712025",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1896-04-28T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": [
+      "https://pantheon.world/profile/person/Kim_Iryeop"
+     ]
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1971-01-28T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": [
+      "Library of Congress Authorities",
+      "BnF authorities"
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "value": "Ryonggang County",
+     "stated_in": []
+    }
+   ],
+   "place_of_death": [
+    {
+     "value": "Sudeoksa",
+     "stated_in": []
+    }
+   ],
+   "occupation": [
+    {
+     "value": "poet",
+     "stated_in": []
+    },
+    {
+     "value": "journalist",
+     "stated_in": []
+    },
+    {
+     "value": "nun",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    },
+    {
+     "value": "activist",
+     "stated_in": []
+    },
+    {
+     "value": "autobiographer",
+     "stated_in": []
+    },
+    {
+     "value": "writer",
+     "stated_in": [
+      "Integrated Authority File"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "person",
+   "wikidata": "Q5269267",
+   "wikidata_revision": 2578759036,
+   "name_en": "Dharmachari Guruma",
+   "names_own": {},
+   "names_missing": [
+    "new",
+    "ne"
+   ],
+   "statement": {
+    "text": "Dharmachāri Gurumā (Nepali: धर्मचारी गुरुमाँ) (born Laxmi Nāni Tulādhar) (14 November 1898 – 7 January 1978) was a Nepalese anagarika who was an influential figure in the revival of Theravada Buddhism in Nepal. She was expelled from Kathmandu by the government for her religious activities.",
+    "source": "English Wikipedia, Dharmachari Guruma, revision 1346141833",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1346141833",
+    "licence": "CC BY-SA 4.0"
+   },
+   "born": [
+    {
+     "value": {
+      "time": "+1898-11-14T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    }
+   ],
+   "died": [
+    {
+     "value": {
+      "time": "+1978-01-07T00:00:00Z",
+      "precision": "day"
+     },
+     "stated_in": []
+    }
+   ],
+   "occupation": [
+    {
+     "value": "poet",
+     "stated_in": []
+    },
+    {
+     "value": "writer",
+     "stated_in": []
+    },
+    {
+     "value": "nun",
+     "stated_in": []
+    }
+   ],
+   "warning": "Expelled by the government of her time: quote a source for every step."
+  },
+  {
+   "kind": "festival",
+   "wikidata": "Q215700",
+   "wikidata_revision": 2549973455,
+   "name_en": "Vesak",
+   "names_own": {
+    "pi": "𑀯𑁂𑀲𑀸𑀔",
+    "si": "වෙසක්",
+    "th": "วันวิสาขบูชา",
+    "my": "ကဆုန်လပြည့် ဗုဒ္ဓနေ့",
+    "km": "បុណ្យវិសាខបូជា",
+    "lo": "ວິສາຂະ",
+    "zh": "卫塞节",
+    "ja": "ウェーサーカ祭",
+    "ko": "부처님 오신 날",
+    "vi": "Lễ Phật Đản",
+    "id": "Waisak"
+   },
+   "names_missing": [
+    "sa",
+    "ne"
+   ],
+   "statement": {
+    "text": "Vesak (Pali: Vesākha; Sanskrit: vaiśākha), also known as Buddha Jayanti, Buddha Purnima, Visak Bochea and Buddha Day, is a holiday traditionally observed by Buddhists in South Asia and Southeast Asia, as well as in Tibet and Mongolia. It is among the most important Buddhist festivals.",
+    "source": "English Wikipedia, Vesak, revision 1391481042",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391481042",
+    "licence": "CC BY-SA 4.0"
+   },
+   "countries": []
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q324394",
+   "wikidata_revision": 2578566497,
+   "name_en": "Sarnath",
+   "names_own": {
+    "hi": "सारनाथ",
+    "ne": "सारनाथ",
+    "zh": "鹿野苑"
+   },
+   "names_missing": [
+    "pi"
+   ],
+   "statement": {
+    "text": "Sarnath (also known as Deer Park, Sarangnath, Isipatana Deer Park, Rishipattana, Migadaya, or Mrigadava) is a town northeast of Varanasi, in Uttar Pradesh, India. It was here that the Buddha gave his first sermon after attaining enlightenment at Bodh Gaya.",
+    "source": "English Wikipedia, Sarnath, revision 1391131627",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391131627",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 25.381111111111,
+    "lon": 83.021388888889,
+    "precision": 0.00027777777777778,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   }
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q825673",
+   "wikidata_revision": 2560612022,
+   "name_en": "Kushinagar",
+   "names_own": {
+    "hi": "कुशीनगर",
+    "ne": "कुशीनगर",
+    "zh": "拘尸那揭羅"
+   },
+   "names_missing": [
+    "pi"
+   ],
+   "statement": {
+    "text": "Kushinagar (Pali: Kusinārā; Sanskrit: Kuśinagara) is a town in the Kushinagar district in Uttar Pradesh, India. It is a Buddhist pilgrimage site where Gautama Buddha is believed to have attained parinirvana.",
+    "source": "English Wikipedia, Kushinagar, revision 1391664838",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1391664838",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 26.740277777778,
+    "lon": 83.888888888889,
+    "precision": 0.00027777777777778,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   },
+   "warning": "The link with the Buddha's death is a tradition: say 'is held to be'."
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q9213",
+   "wikidata_revision": 2588685318,
+   "name_en": "Lumbini",
+   "names_own": {
+    "hi": "लुंबिनी",
+    "ne": "लुम्बिनी",
+    "zh": "藍毗尼",
+    "pi": "लुम्मिनी"
+   },
+   "names_missing": [],
+   "statement": {
+    "text": "Lumbini (pronounced [/lʊmˈbiːni/] , \"the lovely\" or \"beautiful garden\") is a Buddhist pilgrimage site in the Rupandehi District of Lumbini Province in Nepal. According to sacred texts and Buddhist commentaries, Queen Maya gave birth to Siddhartha Gautama, the Buddha, in Lumbini, c. 480 BCE. Lumbini is one of the four most sacred pilgrimage sites pivotal in the life of the Buddha.",
+    "source": "English Wikipedia, Lumbini, revision 1390074109",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1390074109",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 27.4814,
+    "lon": 83.275829,
+    "precision": 1e-06,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   },
+   "warning": "The link with the Buddha's birth is a tradition with early inscriptions: cite before stating."
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q181123",
+   "wikidata_revision": 2578306690,
+   "name_en": "Sanchi Stupa",
+   "names_own": {
+    "hi": "साँची का स्तूप",
+    "ne": "साँचीको स्तूप",
+    "zh": "桑吉"
+   },
+   "names_missing": [
+    "pi"
+   ],
+   "statement": {
+    "text": "Sanchi Stupa is a Buddhist complex, famous for its Great Stupa, on a hilltop at Sanchi Town in Raisen District of the State of Madhya Pradesh, India. It is located about 23 kilometres from Raisen town, the district headquarters and 46 kilometres (29 mi) northeast of Bhopal, capital of Madhya Pradesh.",
+    "source": "English Wikipedia, Sanchi Stupa, revision 1393236883",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393236883",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 23.47944444,
+    "lon": 77.73972222,
+    "precision": 1e-05,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   }
+  },
+  {
+   "kind": "place",
+   "wikidata": "Q319114",
+   "wikidata_revision": 2575884706,
+   "name_en": "Dunhuang",
+   "names_own": {
+    "hi": "दूनहुआंग",
+    "zh": "敦煌市"
+   },
+   "names_missing": [
+    "ne",
+    "pi"
+   ],
+   "statement": {
+    "text": "Dunhuang () is a county-level city in northwestern Gansu Province, Northwestern China. According to the 2010 Chinese census, the city has a population of 186,027, though 2019 estimates put the city's population at about 191,800.",
+    "source": "English Wikipedia, Dunhuang, revision 1393370036",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1393370036",
+    "licence": "CC BY-SA 4.0"
+   },
+   "coordinates": {
+    "lat": 40.14111111111111,
+    "lon": 94.66388888888889,
+    "precision": 0.0002777777777777778,
+    "stated_in": [],
+    "licence": "CC0 (Wikidata)"
+   },
+   "warning": "This is the city. The Mogao caves lie outside it: do not put the caves on this point."
+  }
+ ]
+}
