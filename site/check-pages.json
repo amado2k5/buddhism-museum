@@ -1,28 +1,30 @@
 {
- "about": "One address of every page family of the first piece, and the parts that a script fills.",
+ "about": "One address of every page family, and the parts that a script fills.",
  "families": {
   "home": "/",
-  "record": "/passage/sn-56-11/",
-  "timeline": "/time/",
-  "index": "/all/place/",
-  "letter": "/all/place/a/",
-  "kind": "/all/source/kind/gazetteer/",
-  "stories": "/stories/",
+  "passage": "/thread/sn-56-11/",
+  "tradition": "/lineages/jodo-shinshu/",
+  "place": "/lands/anuradhapura/",
+  "object": "/giving/perfection-of-wisdom-cleveland-1938-301/",
+  "record": "/work/samyutta-nikaya/",
+  "list-passage": "/thread/",
+  "list-tradition": "/lineages/",
+  "list-place": "/lands/",
+  "list-object": "/giving/",
+  "names": "/finding-list/",
+  "letter": "/finding-list/a/",
+  "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
   "search": "/search/"
  },
  "also": [
-  "/tradition/buddhism/",
-  "/tradition/newar-buddhism/",
-  "/tradition/jodo-shinshu/",
-  "/object/perfection-of-wisdom-cleveland-1938-301/",
   "/about/support/"
  ],
  "scripted": [
   {
    "fills": "search",
-   "page": "/search/#q=nikaya",
+   "page": "/search/#q=samyutta",
    "service": "search",
    "ready": "[data-answered]",
    "region": "#results",
