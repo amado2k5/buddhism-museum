@@ -628,6 +628,783 @@
    "lic": "read-only",
    "url": "https://doi.org/10.3390/heritage8090365",
    "publisher": "Heritage"
+  },
+  {
+   "id": "source/olcott-buddhist-catechism",
+   "kind": "book",
+   "label": "The Buddhist Catechism",
+   "desc": "Questions and answers by Henry Steel Olcott, approved for Buddhist schools by the Sinhalese monk H. Sumangala",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/30216",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/theravada"
+   ]
+  },
+  {
+   "id": "source/wongkitrungrueng-2022-path-resistance-temptation",
+   "kind": "article",
+   "label": "The Path of ‘No’ Resistance to Temptation: Lessons Learned from Active Buddhist Consumers in Thailand",
+   "desc": "Article by Apiradee Wongkitrungrueng, Panitharn Juntongjin, Religions, 2022",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel13080742",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/wachissara-siyam-nikaya",
+   "kind": "article",
+   "label": "The Siyam Nikaya of Ceylon",
+   "desc": "An article by the monk Kotagama Wachissara in the Vesak Annual of the Sri Lankaramaya, 1968",
+   "lic": "read-only",
+   "url": "https://res.cloudinary.com/di4urm47y/image/upload/v1472200379/articles/The-Siyam-Nikaya.pdf",
+   "publisher": "Sri Lankaramaya",
+   "inside": [
+    "tradition/siyam-nikaya"
+   ]
+  },
+  {
+   "id": "source/rautenbach-2026-schonthal-benjamin-courts",
+   "kind": "article",
+   "label": "Schonthal, Benjamin Courts, Constitutions and Karma: Buddhism, Law and the Practices of Legal Pluralism in Sri Lanka (Cambridge University Press 2026)",
+   "desc": "Article by Christa Rautenbach, Potchefstroom Electronic Law Journal, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.17159/1727-3781/2026/v29i0a27455",
+   "publisher": "Potchefstroom Electronic Law Journal"
+  },
+  {
+   "id": "source/chiu-2022-when-mahayana-meets",
+   "kind": "article",
+   "label": "When Mahāyāna Meets Theravāda: The Position of Chinese Bhikṣuṇīs in Contemporary Myanmar",
+   "desc": "Article by Tzu-Lung Chiu, Religions, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel13070662",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/lei-2023-recitation-buddho-thai",
+   "kind": "article",
+   "label": "Recitation of the “Buddho” in the Thai Forest Tradition and Nian-Fo in the Chinese Pure Land School: A Comparative Study",
+   "desc": "Article by Xiaoli Lei, Religions, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14081059",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/ajahn-mun-heart-released",
+   "kind": "document",
+   "label": "Ajahn Mun, words translated by Thanissaro Bhikkhu",
+   "desc": "A saying of the forest monk Ajahn Mun (1871–1949), as quoted in an article of Xiaoli Lei, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14081059",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/thai-forest-tradition"
+   ]
+  },
+  {
+   "id": "source/heikkila-horn-2010-santi-asoke-buddhism",
+   "kind": "article",
+   "label": "Santi Asoke Buddhism and the Occupation of Bangkok International Airport",
+   "desc": "Article by Marja-Leena Heikkilä-Horn, Advances in Southeast Asian Studies, 2010",
+   "lic": "read-only",
+   "url": "https://doi.org/10.14764/10.ASEAS-3.1-3",
+   "publisher": "Advances in Southeast Asian Studies"
+  },
+  {
+   "id": "source/phetchanpheng-2015-usage-des-textes",
+   "kind": "article",
+   "label": "L’usage des textes dans les monastères tai lue du Laos",
+   "desc": "Article by Souvanxay Phetchanpheng, Moussons, 2015",
+   "lic": "read-only",
+   "url": "https://doi.org/10.4000/moussons.3232",
+   "publisher": "Moussons"
+  },
+  {
+   "id": "source/eccc-002-02-summary",
+   "kind": "document",
+   "label": "Case 002/02, summary of judgement",
+   "desc": "Extraordinary Chambers in the Courts of Cambodia, 16 November 2018",
+   "lic": "read-only",
+   "url": "https://www.eccc.gov.kh/sites/default/files/documents/E465_5_EN.PDF",
+   "publisher": "Extraordinary Chambers in the Courts of Cambodia"
+  },
+  {
+   "id": "source/ma-2022-water-relational-being",
+   "kind": "article",
+   "label": "Water as a relational being in Xishuangbanna: presence, scarcity and management",
+   "desc": "Article by Zhen Ma, European Bulletin of Himalayan Research, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.4000/ebhr.504",
+   "publisher": "European Bulletin of Himalayan Research"
+  },
+  {
+   "id": "source/yan-2023-tea-tree-consecration",
+   "kind": "article",
+   "label": "Tea Tree Consecration Ceremony of Bulang Tradition under the Theravāda Buddhism in Laoman’e Village: An Empirical Study",
+   "desc": "Article by Wenen Yan, Journal of International Buddhist Studies, 2023",
+   "lic": "read-only",
+   "url": "https://so09.tci-thaijo.org/index.php/jibs/article/view/2302",
+   "publisher": "Journal of International Buddhist Studies"
+  },
+  {
+   "id": "source/hewage-2025-venerating-bodh-gaya",
+   "kind": "article",
+   "label": "Venerating Bodh Gaya: The Return of the Ceylonese to Buddhism’s Holiest Site",
+   "desc": "Article by Bhadrajee Hewage, Religions, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16091105",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/cui-2026-idolatry-anti-idolatry",
+   "kind": "article",
+   "label": "Idolatry or Anti-Idolatry: Pātracīvara Transmission in Chan Buddhism and Three Kinds of Cinematic Adaptation",
+   "desc": "Article by Tiantian Cui, Haipeng Liu, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17121443",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/zhang-2026-dialogue-between-japanese",
+   "kind": "article",
+   "label": "A Dialogue Between Japanese Buddhism and Chinese Buddhism—When D. T. Suzuki Met Yinguang",
+   "desc": "Article by Wenliang Zhang, Weipeng Ya, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17040405",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/ping-2023-new-exploration-dharma",
+   "kind": "article",
+   "label": "A New Exploration of the Dharma Lineage of Fazang (法藏): The Third Patriarch of the Huayan School",
+   "desc": "Article by Yanhong Ping, Religions, 2023",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel14091200",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/hamar-2024-syncretism-exegesis-integration",
+   "kind": "article",
+   "label": "Syncretism in Exegesis: The Integration of Confucian Texts in Chengguan’s Huayan Commentary",
+   "desc": "Article by Imre Hamar, Religions, 2024",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel15040400",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/chi-2025-biography-hagiography-story",
+   "kind": "article",
+   "label": "Biography or Hagiography: The Story of Sengya 僧崖 in the Continuing Biographies of Eminent Monks",
+   "desc": "Article by Limei Chi, Religions, 2025",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel16040508",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/fo-guang-shan-hsi-lai-interview",
+   "kind": "document",
+   "label": "A leading monastic of Hsi Lai Temple, interview",
+   "desc": "Words of a monastic of Fo Guang Shan, given in an article of Jens Reinke, 2018",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel9110338",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/fo-guang-shan"
+   ]
+  },
+  {
+   "id": "source/cheng-yen-tzu-chi",
+   "kind": "document",
+   "label": "Cheng Yen, on the path of Tzu Chi",
+   "desc": "A sentence of the nun Cheng Yen, founder of Tzu Chi (2002), as quoted by Teresa Zimmerman-Liu, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14020273",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/tzu-chi"
+   ]
+  },
+  {
+   "id": "source/dharma-drum-mountain-2013",
+   "kind": "document",
+   "label": "Dharma Drum Mountain, on its founding",
+   "desc": "A booklet of Dharma Drum Mountain (2013), as quoted by Teresa Zimmerman-Liu, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14020273",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/dharma-drum-mountain"
+   ]
+  },
+  {
+   "id": "source/chiu-2025-marginalization-localization-chinese",
+   "kind": "article",
+   "label": "From Marginalization to Localization: Chinese Mahāyāna Buddhism’s Adaptive Strategies in Theravāda Myanmar",
+   "desc": "Article by Tzu-Lung Chiu, Religions, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16111390",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/lin-2026-brief-discussion-chan",
+   "kind": "article",
+   "label": "A Brief Discussion on Chan–Pure Land Syncretism in Dunhuang: Centered on Dunhuang Literature",
+   "desc": "Article by Xiao Lin, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17070847",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/trubnikova-2024-country-japan-dainihonkoku",
+   "kind": "article",
+   "label": "The Country of Japan in Dainihonkoku Hokkekyō Genki",
+   "desc": "Article by N. N. Trubnikova, journal at yearbookjapan.ru, 2024",
+   "lic": "read-only",
+   "url": "https://doi.org/10.55105/2687-1440-2024-53-183-209",
+   "publisher": "journal at yearbookjapan.ru"
+  },
+  {
+   "id": "source/cobbold-religion-in-japan",
+   "kind": "book",
+   "label": "Religion in Japan",
+   "desc": "By George A. Cobbold, a visitor from England; its words on the schools are those of an outsider",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/28598",
+   "publisher": "Project Gutenberg"
+  },
+  {
+   "id": "source/umezu-2025-reflections-universal-empathy",
+   "kind": "article",
+   "label": "Reflections on Universal Empathy: The Relevance of Shinran’s Thought for Contemporary Society",
+   "desc": "Article by Amy L. Umezu, Religions, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16070924",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/suzuki-essays-in-zen-buddhism",
+   "kind": "book",
+   "label": "Essays in Zen Buddhism",
+   "desc": "By Daisetz Teitaro Suzuki, dedicated to his teacher Soyen Shaku of the Rinzai monastery Engakuji in Kamakura",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/71157",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/rinzai"
+   ]
+  },
+  {
+   "id": "source/nukariya-religion-of-the-samurai",
+   "kind": "book",
+   "label": "The Religion of the Samurai",
+   "desc": "By Kaiten Nukariya, professor at the college of the Sōtō school in Tokyo",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/5173",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/soto-zen"
+   ]
+  },
+  {
+   "id": "source/macomber-2022-milking-bodhi-tree",
+   "kind": "article",
+   "label": "Milking the Bodhi Tree: Mulberry for Disease Demons in Yōsai’s Record of Nourishing Life by Drinking Tea (Kissa yōjōki)",
+   "desc": "Article by Andrew Macomber, Religions, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel13060525",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/raud-2024-dogen-1200-1253",
+   "kind": "article",
+   "label": "Dōgen (1200–1253)",
+   "desc": "Article by Rein Raud, St Andrews Encyclopaedia of Theology, 2024",
+   "lic": "read-only",
+   "url": "https://www.saet.ac.uk/Buddhism/Dogen",
+   "publisher": "St Andrews Encyclopaedia of Theology"
+  },
+  {
+   "id": "source/lugavtsova-2021-obaku-monks-history",
+   "kind": "article",
+   "label": "“Ōbaku monks” in the history of the formation of the Ōbaku sect in Japan during the Edo period (1603-1868)",
+   "desc": "Article by A. P. Lugavtsova, journal at japanjournal.ru, 2021",
+   "lic": "read-only",
+   "url": "https://doi.org/10.24412/2500-2872-2021-2-127-139",
+   "publisher": "journal at japanjournal.ru"
+  },
+  {
+   "id": "source/jia-2025-beyond-borders-sects",
+   "kind": "article",
+   "label": "Beyond Borders and Sects: The Ōbaku Canon as a Cross-Sectarian and Transnational Project",
+   "desc": "Article by Guangzuo Jia, Religions, 2025",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel16101248",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/fujii-2023-meaning-practice-chanting",
+   "kind": "article",
+   "label": "The Meaning of the Practice of Chanting in Nichiren Buddhism",
+   "desc": "Article by Kyōkō Fujii, Távol-keleti Tanulmányok, 2023",
+   "lic": "read-only",
+   "url": "https://doi.org/10.38144/TKT.2023.2.1",
+   "publisher": "Távol-keleti Tanulmányok"
+  },
+  {
+   "id": "source/steed-2012-review-shugendo-now",
+   "kind": "article",
+   "label": "A Review of Shugendo Now",
+   "desc": "Article by Robert Steed, The ASIANetwork Exchange: A Journal for Asian Studies in the Liberal Arts, 2012",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.16995/ane.13",
+   "publisher": "The ASIANetwork Exchange: A Journal for Asian Studies in the Liberal Arts"
+  },
+  {
+   "id": "source/borup-2026-ritualising-waste-disposal",
+   "kind": "article",
+   "label": "Ritualising Waste, Disposal and Afterlife in Japanese Buddhism",
+   "desc": "Article by Jørn Borup, Worldwide Waste, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3197/whpww.63857928646686",
+   "publisher": "Worldwide Waste"
+  },
+  {
+   "id": "source/ikeda-sgi-2024",
+   "kind": "document",
+   "label": "Daisaku Ikeda, on life and the environment",
+   "desc": "A sentence of Daisaku Ikeda (1928–2023), published by Soka Gakkai International, as quoted in an article of 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16121483",
+   "publisher": "see the article",
+   "inside": [
+    "tradition/soka-gakkai"
+   ]
+  },
+  {
+   "id": "source/seitov-2025-role-ikeda-daisaku",
+   "kind": "article",
+   "label": "The role of Ikeda Daisaku in the activities of the Buddhist neo-religious society Soka Gakkai",
+   "desc": "Article by R. M. Seitov, E. E. Voytishek, journal at japanjournal.ru, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.55105/2500-2872-2024-4-106-118",
+   "publisher": "journal at japanjournal.ru"
+  },
+  {
+   "id": "source/yoo-2025-growth-korea-soka",
+   "kind": "article",
+   "label": "The Growth of Korea Soka Gakkai International (KSGI) and Its Civic Engagement in the Socio-Historical Context",
+   "desc": "Article by Kwang Suk Yoo, Religions, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16020133",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/seitov-2026-religious-entrepreneurship-charismatic",
+   "kind": "article",
+   "label": "Religious entrepreneurship and charismatic leadership of the founders of Japan's neo-Buddhist movements",
+   "desc": "Article by R. M. Seitov, A. V. Zinchenko, journal at japanjournal.ru, 2026",
+   "lic": "read-only",
+   "url": "https://doi.org/10.55105/2500-2872-2026-3-55-71",
+   "publisher": "journal at japanjournal.ru"
+  },
+  {
+   "id": "source/park-2023-postulant-education-within",
+   "kind": "article",
+   "label": "Postulant Education within the Jogye Order of Korean Buddhism: A Critical Examination of Its Past, Its Present, and the Issues Facing Its Future",
+   "desc": "Article by Cheonghwan Park, Kyungrae Kim, Religions, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14030357",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/sotaesan-equal-rights",
+   "kind": "document",
+   "label": "Sot’aesan, teaching of equal rights for men and women",
+   "desc": "Words of the founder of Won Buddhism (1891–1943), as quoted by Sung Ha Yun, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14050637",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/won-buddhism"
+   ]
+  },
+  {
+   "id": "source/park-2020-funerary-rites-won",
+   "kind": "article",
+   "label": "The Funerary Rites of Won Buddhism in Korea",
+   "desc": "Article by Kwangsoo Park, Religions, 2020",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel11070324",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/nguyen-2024-invented-chan-lineage",
+   "kind": "article",
+   "label": "(Re-)invented Chan Lineage, Unique Vietnamese Meditation School, or Both? Thích Thanh Từ’s “Revived” Trúc Lâm Tradition of Thiền Tông",
+   "desc": "Article by Trang T. D. Nguyen, Religions, 2024",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel15030352",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/plum-village-life-story",
+   "kind": "document",
+   "label": "The Life Story of Thich Nhat Hanh",
+   "desc": "Page of the Plum Village community, as quoted in an article of 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.31261/rias.18020",
+   "publisher": "Plum Village",
+   "inside": [
+    "tradition/plum-village"
+   ]
+  },
+  {
+   "id": "source/gidoin-2013-pagode-lieu-memoire",
+   "kind": "article",
+   "label": "La pagode : lieu de mémoire d'un boudhisme vietnamien transnational en France",
+   "desc": "Article by Jérôme Gidoin, Carnets de Géographes, 2013",
+   "lic": "read-only",
+   "url": "https://doi.org/10.4000/cdg.837",
+   "publisher": "Carnets de Géographes"
+  },
+  {
+   "id": "source/min-2024-constructing-local-religious",
+   "kind": "article",
+   "label": "Constructing Local Religious Landscapes: Spatiotemporal Evolution of Tibetan Buddhist Temples in the Tibetan–Yi Corridor",
+   "desc": "Article by Tianyi Min, Tong Zhang, Religions, 2024",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel15121477",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/jigme-lingpa-mindfulness",
+   "kind": "scripture",
+   "label": "Jigme Lingpa, advice on mindfulness",
+   "desc": "A sentence of the Nyingma master Jigme Lingpa (1730–1798), translated by Marc-Henri Deroche and Michael R. Sheehy, 2022",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel13070573",
+   "publisher": "Religions",
+   "inside": [
+    "tradition/nyingma"
+   ]
+  },
+  {
+   "id": "source/deroche-2022-distinctive-mindfulness-dzogchen",
+   "kind": "article",
+   "label": "The Distinctive Mindfulness of Dzogchen: Jigme Lingpa’s Advice on Meta-Awareness and Nondual Meditation",
+   "desc": "Article by Marc-Henri Deroche, Michael R. Sheehy, Religions, 2022",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel13070573",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/krajewska-2026-meditation-aspiration-kagyu",
+   "kind": "article",
+   "label": "Meditation and Aspiration at Kagyu Monlam Chenmo in Bodh Gaya",
+   "desc": "Article by Malwina Krajewska, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17080911",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/halkias-2025-other-emptiness-work",
+   "kind": "article",
+   "label": "Other-Emptiness in the Work of an Unknown Mystic Illuminating the Path to Freedom by Jamyang Sarma Sherab Özer",
+   "desc": "Article by Georgios Halkias, Tsering Drukgyel, Religions, 2025",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel16040435",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/helman-wazny-2024-tibetan-bound-books",
+   "kind": "article",
+   "label": "Tibetan Bound Books from the Drangsong Collection in Upper Mustang, Nepal",
+   "desc": "Article by Agnieszka Helman-Ważny, Manuscript and Text Cultures, 2024",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.56004/v3.1ahw",
+   "publisher": "Manuscript and Text Cultures"
+  },
+  {
+   "id": "source/schmid-1967-shamanistic-practice-northern",
+   "kind": "article",
+   "label": "Shamanistic practice in Northern Nepal",
+   "desc": "Article by Toni Schmid, Scripta Instituti Donneriani Aboensis, 1967",
+   "lic": "read-only",
+   "url": "https://doi.org/10.30674/scripta.67024",
+   "publisher": "Scripta Instituti Donneriani Aboensis"
+  },
+  {
+   "id": "source/williams-oerberg-2021-multiple-buddhisms-ladakh",
+   "kind": "article",
+   "label": "Multiple Buddhisms in Ladakh: Strategic Secularities and Missionaries Fighting Decline",
+   "desc": "Article by Elizabeth Williams-Oerberg, Brooke Schedneck, Ann Gleig, Religions, 2021",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel12110932",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/sacherer-2026-rolwaling-history-little",
+   "kind": "article",
+   "label": "Rolwaling: the history of a little- known beyul",
+   "desc": "Article by Janice Sacherer, European Bulletin of Himalayan Research, 2026",
+   "lic": "read-only",
+   "url": "https://doi.org/10.4000/169jb",
+   "publisher": "European Bulletin of Himalayan Research"
+  },
+  {
+   "id": "source/rodionov-2024-mongolia-14th-dalai",
+   "kind": "article",
+   "label": "Mongolia and 14th Dalai Lama in Late 20th and 21st Centuries",
+   "desc": "Article by V. A. Rodionov, O. Khatanbold, journal at nauka-dialog.ru, 2024",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.24224/2227-1295-2024-13-10-481-496",
+   "publisher": "journal at nauka-dialog.ru"
+  },
+  {
+   "id": "source/dondukov-2021-buddhism-urbanism-post",
+   "kind": "article",
+   "label": "Buddhism and Urbanism in Post-Soviet Buryatia",
+   "desc": "Article by Bato Dondukov, Oyuna Dorzhigushaeva, Galina Dondukova, Colloquia Humanistica, 2021",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.11649/ch.2411",
+   "publisher": "Colloquia Humanistica"
+  },
+  {
+   "id": "source/ostrovskaya-2024-monks-blogs-three",
+   "kind": "article",
+   "label": "Monks, Blogs and Three Media Cases: Russian-Speaking Buddhist Communities in the Era of Social Media",
+   "desc": "Article by Elena Ostrovskaya, Timur Badmatsyrenov, Religions, 2024",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel15101186",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/ochirova-2026-buddhism-sociocultural-space",
+   "kind": "article",
+   "label": "Buddhism in the sociocultural space of Kalmykia: current status and trends",
+   "desc": "Article by N. G. Ochirova, journal at maikopvest.elpub.ru, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.47370/2078-1024-2025-17-4-54-66",
+   "publisher": "journal at maikopvest.elpub.ru"
+  },
+  {
+   "id": "source/otroshenko-2016-sangha-politics-people",
+   "kind": "article",
+   "label": "The sangha and the politics of People’s Republic of Tuva",
+   "desc": "Article by Ivanna V. Otroshenko, journal at nit.tuva.asia, 2016",
+   "lic": "read-only",
+   "url": "https://nit.tuva.asia/nit/article/view/462",
+   "publisher": "journal at nit.tuva.asia"
+  },
+  {
+   "id": "source/kim-2024-constructing-buddha-life",
+   "kind": "article",
+   "label": "Constructing the Buddha’s Life in Early Buddhist Monastic Arrangements at Nagarjunakonda",
+   "desc": "Article by Young-Jae Kim, Religions, 2024",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel15050559",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/tang-2026-diverse-forms-early",
+   "kind": "article",
+   "label": "Diverse Forms of Early Kucha Bhikṣuṇī Vinaya and Its Influence on the Transmission to China: Focusing on Prefaces to Chinese Vinaya Texts Before the Comprehensive Vinayas",
+   "desc": "Article by Zihan Tang, Wei Li, Qiuyue Zhang, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17060698",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/wang-2019-living-vinaya-united",
+   "kind": "article",
+   "label": "Living Vinaya in the United States: Emerging Female Monastic Sanghas in the West",
+   "desc": "Article by Ching-ning Wang, Religions, 2019",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel10040248",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/jun-2025-jamal-garhi-monastery",
+   "kind": "article",
+   "label": "The Jamāl Gaṛhī Monastery in Gandhāra: An Examination of Buddhist Sectarian Identity Through Textual and Archaeological Evidence",
+   "desc": "Article by Wang Jun, Michael Cavayero, Religions, 2025",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel16070853",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/ambedkar-buddha-and-his-dhamma",
+   "kind": "book",
+   "label": "The Buddha and His Dhamma",
+   "desc": "By B. R. Ambedkar; Writings and Speeches, volume 11",
+   "lic": "read-only",
+   "url": "https://www.mea.gov.in/images/CPV/Volume11.pdf",
+   "publisher": "Dr. Ambedkar Foundation",
+   "inside": [
+    "tradition/navayana"
+   ]
+  },
+  {
+   "id": "source/casalini-2025-pathways-nirvana-aquatic",
+   "kind": "article",
+   "label": "Pathways to Nirvāṇa: Aquatic Imagery and Visual Metaphors in Gandhāra",
+   "desc": "Article by Casalini, Alice, Annali di Ca’ Foscari: Serie Orientale, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.30687/AnnOr/2385-3042/2025/03/006",
+   "publisher": "Annali di Ca’ Foscari: Serie Orientale"
+  },
+  {
+   "id": "source/hamar-2026-avatamsaka-meditation-khotan",
+   "kind": "article",
+   "label": "Avataṃsaka Meditation in Khotan: Samādhi, Visualization, and the Cult of Buddha Images",
+   "desc": "Article by Imre Hamar, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17020135",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/tuersun-2025-old-uyghur-fragments",
+   "kind": "article",
+   "label": "On Old Uyghur Fragments of the Lotus Sutra in the Berlin Turfan Collection",
+   "desc": "Article by Ayixiemuguli Tuersun, Religions, 2025",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel16070899",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/silva-2023-umandawa-buddhist-transformation",
+   "kind": "article",
+   "label": "Umandawa: Buddhist Transformation in Modern Sri Lanka",
+   "desc": "Article by Gihani De Silva, Religions, 2023",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel14010118",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/salgado-2026-kolonnawe-kusuma-kusuma",
+   "kind": "article",
+   "label": "Kolonnawē Kusuma/Kusuma Devendra (1929–2021)",
+   "desc": "Article by Nirmala Salgado, St Andrews Encyclopaedia of Theology, 2026",
+   "lic": "read-only",
+   "url": "https://www.saet.ac.uk/Buddhism/Kusuma",
+   "publisher": "St Andrews Encyclopaedia of Theology"
+  },
+  {
+   "id": "source/beliatte-2025-empowering-thai-nuns",
+   "kind": "article",
+   "label": "Empowering Thai Nuns Towards Sustainable Development",
+   "desc": "Article by Metteyya Beliatte, Yaoping Liu, Chompoo Gotiram and others, Journal of International Buddhist Studies, 2025",
+   "lic": "read-only",
+   "url": "https://doi.org/10.5281/zenodo.15765805",
+   "publisher": "Journal of International Buddhist Studies"
+  },
+  {
+   "id": "source/schneider-2022-revolution-red-robes",
+   "kind": "article",
+   "label": "A Revolution in Red Robes: Tibetan Nuns Obtaining the Doctoral Degree in Buddhist Studies (Geshema)",
+   "desc": "Article by Nicola Schneider, Religions, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel13090838",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/price-wallace-2022-fragility-restoring-full",
+   "kind": "article",
+   "label": "The Fragility of Restoring Full Ordination for Tibetan Tsunmas (Nuns)",
+   "desc": "Article by Darcie M. Price-Wallace, Religions, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel13100877",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/liiders-2013-triratna-budistlik-kogukond",
+   "kind": "article",
+   "label": "Triratna Budistlik Kogukond: juhtumiuuring budistlikust kogudusest Eestis",
+   "desc": "Article by Lauri Liiders, Mäetagused, 2013",
+   "lic": "read-only",
+   "url": "https://doi.org/10.7592/MT2013.53.liiders",
+   "publisher": "Mäetagused"
+  },
+  {
+   "id": "source/mcara-2022-buddhism-aotearoa-new",
+   "kind": "article",
+   "label": "Buddhism in Aotearoa New Zealand: Multiple Sources and Diverse Forms",
+   "desc": "Article by Sally McAra, Mark R. Mullins, Journal of Global Buddhism, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.26034/lu.jgb.2022.1996",
+   "publisher": "Journal of Global Buddhism"
+  },
+  {
+   "id": "source/bubna-litic-2015-emergence-secular-insight",
+   "kind": "article",
+   "label": "The Emergence of Secular Insight Practice in Australia",
+   "desc": "Article by David Bubna-Litic, Winton Higgins, Journal of Global Buddhism, 2015",
+   "lic": "read-only",
+   "url": "https://www.globalbuddhism.org/jgb/index.php/jgb/article/view/79",
+   "publisher": "Journal of Global Buddhism"
+  },
+  {
+   "id": "source/novianto-2026-ethical-reorientation-spirituality",
+   "kind": "article",
+   "label": "The Ethical Reorientation of Spirituality in the Modern Era: Ronald Purser’s Critique of McMindfulness from the Perspective of Abū Ḥāmid al-Ghazālī’s Tazkiyat al-Nafs",
+   "desc": "Article by Fauzan Akbar Novianto, Slamet Heri Winarno, Jurnal Yaqzhan: Analisis Filsafat, Agama dan Kemanusiaan, 2026",
+   "lic": "read-only",
+   "url": "https://doi.org/10.24235/jy.v12i2.24906",
+   "publisher": "Jurnal Yaqzhan: Analisis Filsafat, Agama dan Kemanusiaan"
+  },
+  {
+   "id": "source/shinran-buddhist-psalms",
+   "kind": "scripture",
+   "label": "Buddhist Psalms, translated from the Japanese of Shinran Shōnin",
+   "desc": "By S. Yamabe and L. Adams Beck",
+   "lic": "pd",
+   "url": "https://www.gutenberg.org/ebooks/7015",
+   "publisher": "Project Gutenberg",
+   "inside": [
+    "tradition/jodo-shinshu"
+   ]
+  },
+  {
+   "id": "source/mattice-2022-shinran-global-philosopher",
+   "kind": "article",
+   "label": "Shinran as Global Philosopher",
+   "desc": "Article by Sarah Mattice, Religions, 2022",
+   "lic": "read-only",
+   "url": "https://doi.org/10.3390/rel13020105",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/platform-sutra-heng",
+   "kind": "scripture",
+   "label": "The Platform Sutra, translation of 2004",
+   "desc": "A sentence of the sixth patriarch Huineng, in the translation that an article of 2026 cites as Fa-Hai 2004",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17121443",
+   "publisher": "see the article",
+   "inside": [
+    "tradition/chan"
+   ]
+  },
+  {
+   "id": "source/keyworth-2026-vasubandhu-320-400",
+   "kind": "article",
+   "label": "Vasubandhu 世親 (ca. 320–400 CE) as a Putative Pure Land Patriarch in Chinese and Japanese Buddhism",
+   "desc": "Article by George A. Keyworth, Religions, 2026",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17010117",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/yinguang-to-suzuki",
+   "kind": "document",
+   "label": "Yinguang, words to D. T. Suzuki",
+   "desc": "Words of the Pure Land master Yinguang, as Suzuki wrote them down and an article of 2026 gives them in English",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel17040405",
+   "publisher": "see the article",
+   "inside": [
+    "tradition/chinese-pure-land"
+   ]
   }
  ]
 }

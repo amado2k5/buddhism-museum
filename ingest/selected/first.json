@@ -27,7 +27,34 @@
      "id": "source/wikidata",
      "loc": "Q3655926, revision 2268658991",
      "url": "https://www.wikidata.org/w/index.php?title=Q3655926&oldid=2268658991"
+    },
+    {
+     "id": "source/lewis-2026-role-art-buddhist",
+     "loc": "page 1 of the pdf",
+     "url": "https://doi.org/10.3390/rel17111281"
     }
+   ],
+   "tie": "The Buddhism of the Newars in the Kathmandu Valley, the only living Buddhist tradition whose texts are in Sanskrit.",
+   "x": {
+    "s": {
+     "tie": 1
+    }
+   },
+   "rel": [
+    [
+     "part_of",
+     "tradition/buddhism",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "place/kathmandu",
+     {
+      "s": 1
+     }
+    ]
    ]
   },
   {
@@ -38,7 +65,8 @@
    "names": [
     {
      "t": "浄土真宗",
-     "lang": "ja"
+     "lang": "ja",
+     "s": 0
     }
    ],
    "src": [
@@ -46,7 +74,48 @@
      "id": "source/wikidata",
      "loc": "Q912221, revision 2588402305",
      "url": "https://www.wikidata.org/w/index.php?title=Q912221&oldid=2588402305"
+    },
+    {
+     "id": "source/shinran-buddhist-psalms",
+     "loc": "psalm 214",
+     "url": "https://www.gutenberg.org/ebooks/7015"
+    },
+    {
+     "id": "source/keyworth-2026-vasubandhu-320-400",
+     "loc": "page 3 of the pdf",
+     "url": "https://doi.org/10.3390/rel17010117"
     }
+   ],
+   "tie": "The True Pure Land school, which looks back to Shinran (1173–1263), a pupil of Hōnen. It counts seven masters in its line, from Nāgārjuna in India to Hōnen in Japan.",
+   "x": {
+    "s": {
+     "tie": 2
+    }
+   },
+   "said": [
+    {
+     "k": "taught",
+     "by": "tradition/jodo-shinshu",
+     "t": "“Since the day when Hōnen Shōnin appeared in the world, and set forth the single Ark of the Divine Promise, hath the Doctrine of the Pure Land gloriously shone upon the hearts of all men in the land of Nihon.”",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "part_of",
+     "tradition/japanese-buddhism",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "received_from",
+     "tradition/jodo-shu",
+     {
+      "s": 1,
+      "basis": "told"
+     }
+    ]
    ]
   },
   {

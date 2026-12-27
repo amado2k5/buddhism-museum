@@ -1,0 +1,113 @@
+{
+ "about": "The quotations of the records. tools/ingest/quotes-cut.py cuts them out of the harvest and compares.",
+ "quotes": [
+  {
+   "record": "tradition/theravada",
+   "file": "texts/gutenberg/gutenberg-books.zip!pg30216.txt",
+   "from": "one who not only professes belief in the Buddha",
+   "to": "practises His precepts in daily life."
+  },
+  {
+   "record": "tradition/siyam-nikaya",
+   "file": "docs/leads-2026-12-27/siyam-nikaya-wachissara-1968.pdf",
+   "from": "As the Siamese monks established",
+   "to": "Siyam Nikaya in Ceylon.",
+   "page": 3
+  },
+  {
+   "record": "tradition/thai-forest-tradition",
+   "file": "articles/open/thai-forest-tradition/eb864f826b5a.pdf",
+   "from": "So as long as we are devoting",
+   "to": "can’t serve us well.",
+   "page": 2
+  },
+  {
+   "record": "tradition/chan",
+   "file": "articles/open/chan-buddhism/31e67206bd22.pdf",
+   "from": "The Buddha lives within your",
+   "to": "outside yourself",
+   "page": 9
+  },
+  {
+   "record": "tradition/chinese-pure-land",
+   "file": "articles/open/chan-buddhism/2bc71104d3c0.pdf",
+   "from": "To attain Buddhahood, one must",
+   "to": "essence of Buddhism",
+   "page": 7
+  },
+  {
+   "record": "tradition/fo-guang-shan",
+   "file": "articles/open/chinese-buddhism/2e4edd96de2f.pdf",
+   "from": "What is different is that in Taiwan",
+   "to": "here it is mixed.",
+   "page": 9
+  },
+  {
+   "record": "tradition/tzu-chi",
+   "file": "articles/open/buddhism-taiwan/3de77d35d36d.pdf",
+   "from": "To enter the world of Tzu Chi",
+   "to": "Path of the Bodhisattvas",
+   "page": 7
+  },
+  {
+   "record": "tradition/dharma-drum-mountain",
+   "file": "articles/open/buddhism-taiwan/3de77d35d36d.pdf",
+   "from": "realizing the vow he made",
+   "to": "teachings of the Buddha",
+   "page": 4
+  },
+  {
+   "record": "tradition/rinzai",
+   "file": "texts/gutenberg/gutenberg-books.zip!pg71157.txt",
+   "from": "Zen in its essence is the art",
+   "to": "bondage to freedom."
+  },
+  {
+   "record": "tradition/soto-zen",
+   "file": "texts/gutenberg/gutenberg-books.zip!pg5173.txt",
+   "from": "The first establishment of Zen in its purest form",
+   "to": "Jo Yo Dai Shi."
+  },
+  {
+   "record": "tradition/soka-gakkai",
+   "file": "articles/open/soka-gakkai/cc12c76cc1c7.pdf",
+   "from": "Without life, there can be",
+   "to": "the environment shapes life",
+   "page": 2
+  },
+  {
+   "record": "tradition/won-buddhism",
+   "file": "articles/open/japanese-buddhism/0292fc716b17.pdf",
+   "from": "equal rights for men and women” as one",
+   "to": "equal rights for men and women",
+   "page": 1
+  },
+  {
+   "record": "tradition/plum-village",
+   "file": "articles/open/thich-nhat-hanh/4a4828aa3963.pdf",
+   "from": "Plum Village has grown from",
+   "to": "most active Buddhist monastery",
+   "page": 4
+  },
+  {
+   "record": "tradition/nyingma",
+   "file": "articles/open/nyingma/52b6e799262e.pdf",
+   "from": "Mindfulness that is equivalent",
+   "to": "hundred diseases.",
+   "page": 1
+  },
+  {
+   "record": "tradition/navayana",
+   "file": "official/ambedkar-writings-and-speeches-11.pdf",
+   "from": "The purpose of Dhamma is to reconstruct",
+   "to": "the world.",
+   "page": 341
+  },
+  {
+   "record": "tradition/jodo-shinshu",
+   "file": "texts/gutenberg/gutenberg-books.zip!pg7015.txt",
+   "from": "Since the day when Hōnen Shōnin appeared",
+   "to": "land of Nihon."
+  }
+ ]
+}
