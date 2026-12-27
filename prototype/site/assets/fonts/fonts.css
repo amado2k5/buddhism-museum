@@ -1,0 +1,152 @@
+@font-face {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserif-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2015, U+2018-201E, U+2020-2022, U+2026, U+2030, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserif-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+02B9-02BF, U+0300-036F, U+1E00-1EFF, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserif-italic-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2015, U+2018-201E, U+2020-2022, U+2026, U+2030, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserif-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+02B9-02BF, U+0300-036F, U+1E00-1EFF, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Ysabeau";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("ysabeau-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2015, U+2018-201E, U+2020-2022, U+2026, U+2030, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2190-2193, U+2212;
+}
+
+@font-face {
+  font-family: "Ysabeau";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("ysabeau-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+02B9-02BF, U+0300-036F, U+1E00-1EFF, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Ysabeau";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("ysabeau-italic-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2010-2015, U+2018-201E, U+2020-2022, U+2026, U+2030, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2190-2193, U+2212;
+}
+
+@font-face {
+  font-family: "Ysabeau";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("ysabeau-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+02B9-02BF, U+0300-036F, U+1E00-1EFF, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Noto Serif Sinhala";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserifsinhala.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+0964-0965, U+0D80-0DFF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: "Noto Serif Myanmar";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("notoserifmyanmar.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+1000-109F, U+200C-200D, U+25CC, U+A9E0-A9FF, U+AA60-AA7F;
+}
+
+@font-face {
+  font-family: "Noto Serif Myanmar";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("notoserifmyanmar-bold.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+1000-109F, U+200C-200D, U+25CC, U+A9E0-A9FF, U+AA60-AA7F;
+}
+
+@font-face {
+  font-family: "Noto Serif Thai";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserifthai.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+0E00-0E7F, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: "Noto Serif Lao";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoseriflao.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+0E80-0EFF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: "Noto Serif Khmer";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoserifkhmer.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+1780-17FF, U+19E0-19FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: "Noto Serif Tibetan";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notoseriftibetan.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+0F00-0FFF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: "Noto Sans Mongolian";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("notosansmongolian.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+1800-18AF, U+200C-200D, U+202F, U+25CC;
+}
+
+@font-face {
+  font-family: "Noto Sans Tai Tham";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("notosanstaitham.woff2") format("woff2");
+  unicode-range: U+0020, U+00A0, U+1A20-1AAF, U+200C-200D;
+}

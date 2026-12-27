@@ -1,0 +1,407 @@
+{
+ "about": "Sixteen records of four museums, chosen by a program. Titles and other words are the museums' own. […] marks a cut: the names of private givers and dealers whose death the records do not give. No picture of them was looked at, except for Cleveland 1945.172.",
+ "licences": {
+  "Cleveland Museum of Art": "CC0 1.0",
+  "The Metropolitan Museum of Art": "the museum marks the record as public domain",
+  "Art Institute of Chicago": "the record is marked as public domain",
+  "The Walters Art Museum": "CC0 1.0 for the data; no mark for the single object"
+ },
+ "objects": [
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "38110",
+   "accession": "1987.412.4a–c",
+   "object_name": "Reliquary with contents",
+   "date_text": "ca. 1st–3rd century",
+   "culture_place": {
+    "Culture": "Pakistan (ancient region of Gandhara)"
+   },
+   "medium": "Schist with objects of copper, bronze, gold, and crystal objects",
+   "dimensions": "H. (incl. lid) 4 1/2 (11.4 cm) ; W.  6 7/8 in. (17.5 cm) \n",
+   "credit_line": "Gift of […], 1987",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/38110",
+   "flags": [
+    "relic"
+   ],
+   "scout_note": "Reliquary with contents: whether a bodily relic is among them is not stated in the fields copied."
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "130641",
+   "accession": "2006.185",
+   "title": "Stupa Reliquary",
+   "object_name": "Sculpture",
+   "date_text": "Kushan period, about 2nd century",
+   "culture_place": "Gandhara",
+   "medium": "Phyllite",
+   "dimensions": "30.5 × 19.7 × 19.1 cm (12 × 7 3/4 × 7 1/2 in.)",
+   "credit_line": "Gift of Marilynn B. Alsdorf",
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/130641",
+   "flags": [
+    "relic"
+   ],
+   "scout_note": "A stupa reliquary: serves as the stupa model."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "124171",
+   "accession": "1945.172",
+   "title": "Kammavacha: Buddhist Ordination Text",
+   "object_name": "Manuscript",
+   "date_text": "1800s",
+   "culture_place": [
+    "Myanmar (Burma)"
+   ],
+   "medium": "Cover: lacquer, gilding, and glass appliqué on wood; leaves: lacquer and gilding on cloth",
+   "dimensions": "Text stack: 13 x 57.2 x 4.8 cm (5 1/8 x 22 1/2 x 1 7/8 in.); Cover: 13 x 57.2 x 0.9 cm (5 1/8 x 22 1/2 x 3/8 in.); Each leaf: 12.8 x 56.1 cm (5 1/16 x 22 1/16 in.)",
+   "credit_line": "Edward L. Whittemore Fund",
+   "provenance": [
+    {
+     "description": "Grace M. Beaven [1889–1982], Cleveland Heights, OH, sold to the Cleveland Museum of Art",
+     "date": "?–1945"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1945–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1945.172",
+   "scout_note": "Ordination text (manuscript)."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "160211",
+   "accession": "1998.123",
+   "title": "Buddhist Ritual Bell",
+   "object_name": "Metalwork",
+   "date_text": "1300s",
+   "culture_place": [
+    "Korea, Goryeo dynasty (918–1392)"
+   ],
+   "medium": "bronze; with incised designs",
+   "dimensions": "Overall: 17.8 x 6.6 cm (7 x 2 5/8 in.)",
+   "credit_line": "Gift of […]",
+   "provenance": [
+    {
+     "description": "[…], Tokyo, Japan, given to the Cleveland Museum of Art",
+     "date": "?–1998"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1998–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1998.123"
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "284355",
+   "accession": "2016.38",
+   "title": "Five-pronged Vajra Bell (Gokorei)",
+   "object_name": "Metalwork",
+   "date_text": "early 1300s",
+   "culture_place": [
+    "Japan, Kamakura period (1185–1333)"
+   ],
+   "medium": "gilt bronze",
+   "dimensions": "height: 16.7 cm (6 9/16 in.); Diameter: 7.5 cm (2 15/16 in.)",
+   "credit_line": "Lillian M. Kern Memorial Fund",
+   "provenance": [
+    {
+     "description": "(Mika Gallery, New York, NY, sold to the Cleveland Museum of Art)",
+     "date": "?–2016"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH,",
+     "date": "2016–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/2016.38",
+   "scout_note": "Ritual implement (vajra bell), an esoteric ritual object."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "102503",
+   "accession": "1921.1145.a",
+   "title": "Buddhist Priest Robe (Kesa)",
+   "object_name": "Garment",
+   "date_text": "1800s",
+   "culture_place": [
+    "Japan, Edo period (1615-1868) or Meiji period (1868-1912), 19th century"
+   ],
+   "medium": "silk, brocaded; metal thread",
+   "dimensions": "Overall: 116.8 x 203.2 cm (46 x 80 in.)",
+   "credit_line": "Gift of Mrs. Lyman H. Treadway",
+   "provenance": [
+    {
+     "description": "Mrs. Lyman [Annie Wickham] Treadway [1868–1951], Cleveland, OH, given to the Cleveland Museum of Art",
+     "date": "?–1921"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1921–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1921.1145.a",
+   "scout_note": "Priest's robe."
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "catalogue_id": "42056",
+   "accession": "02.18.622",
+   "title": "清乾隆 青玉鉢|Alms bowl for a Buddhist monk",
+   "object_name": "Alms bowl",
+   "culture_place": {
+    "Culture": "China",
+    "Period": "Qing dynasty (1644–1911), Qianlong period (1736–95)"
+   },
+   "medium": "Jade (nephrite)",
+   "dimensions": "H. 2 11/16 in. (6.9 cm); Diam. 5 5/8 in. (14.3 cm)",
+   "credit_line": "Gift of […], 1902",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/42056",
+   "scout_note": "Alms bowl."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "156878",
+   "accession": "1992.88",
+   "title": "Volume of Tibetan Buddhist Canon (Kanjur):  Chapter 8 of the Maha prajna paramita sutra",
+   "object_name": "Print",
+   "date_text": "1700s",
+   "culture_place": [
+    "China, Qing dynasty (1644-1911), Kangxi reign (1661-1722)"
+   ],
+   "medium": "vermillion block print on paper",
+   "credit_line": "Gift of […]",
+   "provenance": [
+    {
+     "description": "[…], given to the Cleveland Museum of Art",
+     "date": "?–1992"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1992–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1992.88",
+   "scout_note": "Printed sutra (block print). Pictures not looked at."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "141937",
+   "accession": "1965.476",
+   "title": "Bodhisattva",
+   "object_name": "Sculpture",
+   "date_text": "late 100s CE",
+   "culture_place": [
+    "Pakistan, Gandhara, Kushan period"
+   ],
+   "medium": "schist",
+   "dimensions": "Overall: 132.4 cm (52 1/8 in.)",
+   "credit_line": "Purchase from the J. H. Wade Fund",
+   "provenance": [
+    {
+     "description": "([…], sold to the Cleveland Museum of Art)",
+     "date": "?–1965"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1965–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1965.476",
+   "flags": [
+    "holy-figure"
+   ]
+  },
+  {
+   "museum": "Art Institute of Chicago",
+   "catalogue_id": "130668",
+   "accession": "2019.738",
+   "title": "Buddha Standing with Hand in the Gesture of Reassurance (Abhayamudra)",
+   "object_name": "Sculpture",
+   "date_text": "Kandyan period (1480–1815), 18th century",
+   "culture_place": "Sri Lanka",
+   "medium": "Gilt bronze",
+   "dimensions": "23.9 × 6.4 × 3.9 cm (9 3/8 × 2 1/2 × 1 1/2 in.)",
+   "credit_line": "Gift of Marilynn B. Alsdorf",
+   "provenance": "James W. Alsdorf (1913–1990) and Marilynn B. Alsdorf (1925–2019), Winnetka and Chicago, IL, by Feb. 8, 1983 [on long-term loan to the Art Institute of Chicago, Feb. 8, 1983]; by descent to Marilynn B. Alsdorf, Chicago, 1990 [signed a promised gift agreement for the work, 2010]; given to the Art Institute of Chicago, 2019.",
+   "public_domain": true,
+   "object_url": "https://api.artic.edu/api/v1/artworks/130668",
+   "flags": [
+    "holy-figure"
+   ]
+  },
+  {
+   "museum": "The Walters Art Museum",
+   "catalogue_id": "11772",
+   "accession": "54.2799",
+   "title": "Seated Buddha in \"\"Maravijaya\"\"",
+   "object_name": "sculpture (visual works)",
+   "date_text": "1st half 15th century (Ayutthaya)",
+   "culture_place": "Thai",
+   "medium": "hollow cast leaded bronze",
+   "dimensions": "at knees: 20 1/16 x 8 7/8 in. (51 x 22.5 cm)",
+   "credit_line": " Walters Art Museum, 1992, by bequest.",
+   "provenance": "Thailand; […], Monkton, 1948 or before, [presented to the Breezewood Foundation, December 1960, inv. no. 736]; Walters Art Museum, 1992, by bequest.",
+   "object_url": "https://purl.thewalters.org/art/54.2799",
+   "flags": [
+    "holy-figure"
+   ]
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "105881",
+   "accession": "1923.97",
+   "title": "Head of Buddha",
+   "object_name": "Sculpture",
+   "date_text": "c. 570",
+   "culture_place": [
+    "China, Hebei province, northern Xiangtangshan caves, South cave, Northern Qi dynasty (550-577)"
+   ],
+   "medium": "limestone",
+   "dimensions": "Overall: 62.2 x 54.6 cm (24 1/2 x 21 1/2 in.)",
+   "credit_line": "Gift of C. T. Loo",
+   "provenance": [
+    {
+     "description": "C.T. Loo 盧芹齋 [1880–1957], Paris, France, and New York, NY, given to the Cleveland Museum of Art",
+     "date": "?–1923"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1923–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1923.97",
+   "flags": [
+    "holy-figure"
+   ],
+   "needs_provenance_check": true,
+   "scout_note": "A head; the culture field names the Xiangtangshan caves. The fields copied do not call it disputed; a person should check its provenance (needs_provenance_check is the scout's flag, not a finding)."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "153665",
+   "accession": "1987.188",
+   "title": "Seated Sakyamuni Buddha",
+   "object_name": "Sculpture",
+   "date_text": "500s–600s",
+   "culture_place": [
+    "Korea, Three Kingdoms period (57 BCE–668 CE)"
+   ],
+   "medium": "stone",
+   "dimensions": "Overall: 11.4 x 7.6 x 7 cm (4 1/2 x 3 x 2 3/4 in.)",
+   "credit_line": "John L. Severance Fund",
+   "provenance": [
+    {
+     "description": "(Gatodo Gallery Co., Ltd, Tokyo, Japan, sold to the Cleveland Museum of Art)",
+     "date": "?–1987"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1987–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1987.188",
+   "flags": [
+    "holy-figure"
+   ]
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "100492",
+   "accession": "1919.913",
+   "title": "Kannon",
+   "object_name": "Sculpture",
+   "date_text": "early 1200s",
+   "culture_place": [
+    "Japan, Kamakura period (1185–1333)"
+   ],
+   "medium": "wood with lacquer and gold leaf",
+   "dimensions": "with base: 69.2 x 27.7 x 29 cm (27 1/4 x 10 7/8 x 11 7/16 in.); without base: 59.1 x 18.8 x 28 cm (23 1/4 x 7 3/8 x 11 in.)",
+   "credit_line": "Gift of […]",
+   "provenance": [
+    {
+     "description": "([…])",
+     "date": null
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1919.913",
+   "flags": [
+    "holy-figure"
+   ]
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "119786",
+   "accession": "1940.610",
+   "title": "Maitreya with bodhisattvas, Gelug-pa lamas, and Amitabha",
+   "object_name": "Embroidery",
+   "date_text": "1700s",
+   "culture_place": [
+    "Tibet"
+   ],
+   "medium": "Silk and metallic threads: embroidery",
+   "dimensions": "Average: 52.4 x 46.4 cm (20 5/8 x 18 1/4 in.)",
+   "credit_line": "Bequest of James Parmelee",
+   "provenance": [
+    {
+     "description": "James Parmelee [1855–1931], Cleveland, OH and Washington, DC, bequest to the Cleveland Museum of Art",
+     "date": "?–1940"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1940–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1940.610",
+   "flags": [
+    "holy-figure"
+   ],
+   "scout_note": "The title names bodhisattvas, Gelug-pa lamas (teachers) and a Buddha."
+  },
+  {
+   "museum": "Cleveland Museum of Art",
+   "catalogue_id": "132306",
+   "accession": "1954.789",
+   "title": "Tantric Form of Avalokiteshvara with Consort",
+   "object_name": "Sculpture",
+   "date_text": "1500s–1600s",
+   "culture_place": [
+    "Nepal"
+   ],
+   "medium": "wood",
+   "dimensions": "Overall: 45.7 x 25.4 x 12.1 cm (18 x 10 x 4 3/4 in.)",
+   "credit_line": "Edward L. Whittemore Fund",
+   "provenance": [
+    {
+     "description": "([…], London, England, sold to the Cleveland Museum of Art)",
+     "date": "?–1954"
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "date": "1954–"
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1954.789",
+   "flags": [
+    "holy-figure"
+   ],
+   "scout_note": "Title says 'Tantric ... with Consort': scope.md rule 5 raises 'sacred-not-shown'; a design decision is needed."
+  }
+ ]
+}

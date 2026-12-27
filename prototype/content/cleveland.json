@@ -1,0 +1,140 @@
+{
+ "about": "Four records of the Cleveland Museum of Art, copied from its open data (CC0). References to books and pictures are left out.",
+ "records": {
+  "1938.301": {
+   "accession_number": "1938.301",
+   "title": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+   "creation_date": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)",
+   "culture": [
+    "Eastern India, Bihar, Vikramashila Monastery. Paintings: Nepal, Kathmandu"
+   ],
+   "technique": "Covers: Gum tempera, colors, and paper on wood; pages: gum tempera and ink on palm leaves",
+   "measurements": "Covers overall: 6.5 x 57 x 1.5 cm (2 9/16 x 22 7/16 x 9/16 in.)",
+   "creditline": "Purchase from the J. H. Wade Fund",
+   "provenance": [
+    {
+     "description": "(Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+     "citations": [],
+     "footnotes": [],
+     "date": "?–1938",
+     "sortorder": 1
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "citations": [],
+     "footnotes": [],
+     "date": "1938–",
+     "sortorder": 2
+    }
+   ],
+   "description": "The colophon at the end of the manuscript indicates that a monk from Nepal named Aryashrimittra traveled to a monastic university in India, where he commissioned this copy of a sacred Buddhist philosophical text. He then brought it with him back to Nepal, where Nepalese artists added paintings of Buddhist goddesses and bodhisattvas. The movement of monks and manuscripts between India and Nepal was the primary mechanism for the transmission of Buddhism to the Himalayas. This manuscript was an object of worship, once venerated alongside sacred Buddhist images. Devotional materials applied during ritual worship remain on the top of the book cover.",
+   "did_you_know": "Books of the <em>Perfection of Wisdom </em>were worshiped as sacred objects and personified as the Goddess of Wisdom, Prajnaparamita, the mother of all Buddhas.",
+   "url": "https://clevelandart.org/art/1938.301",
+   "share_license_status": "CC0",
+   "updated_at": "2026-05-29 06:05:43.170000"
+  },
+  "1938.301.4.a": {
+   "accession_number": "1938.301.4.a",
+   "title": "Text, folio 4 (recto), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+   "creation_date": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)",
+   "culture": [
+    "Eastern India, Bihar, Vikramashila Monastery. Painting: Nepal, Kathmandu"
+   ],
+   "technique": "Gum tempera and ink on palm leaf",
+   "measurements": "Leaf: 5.4 x 56.2 cm (2 1/8 x 22 1/8 in.)",
+   "creditline": "Purchase from the J. H. Wade Fund",
+   "provenance": [
+    {
+     "description": "(Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+     "citations": [],
+     "footnotes": [],
+     "date": "?–1938",
+     "sortorder": 1
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "citations": [],
+     "footnotes": [],
+     "date": "1938–",
+     "sortorder": 2
+    }
+   ],
+   "description": "This manuscript, consisting of 188 double-sided folios, was calligraphed by a scribe at a monastery in northeastern India, commissioned by a monk from Nepal.",
+   "did_you_know": "The text is written using lamp black ink made from mixing carbon, gum Arabic, and water<em>. </em>",
+   "url": "https://clevelandart.org/art/1938.301.4.a",
+   "share_license_status": "CC0",
+   "updated_at": "2026-05-29 06:05:44.769000"
+  },
+  "1938.301.188.a": {
+   "accession_number": "1938.301.188.a",
+   "title": "Colophon, folio 188 (recto), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+   "creation_date": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)",
+   "culture": [
+    "Eastern India, Bihar, Vikramashila Monastery. Painting: Nepal, Kathmandu"
+   ],
+   "technique": "gum tempera and ink on palm leaves",
+   "measurements": "Leaf: 5.4 x 56.2 cm (2 1/8 x 22 1/8 in.)",
+   "creditline": "Purchase from the J. H. Wade Fund",
+   "inscriptions": [
+    {
+     "inscription": "deyadharmo yaṃ pravaramahāyānayāyinaḥ śrīmannepāladeśīyabhikṣuāryaśrīmittrasya yad=atra puṇyan=ta; ○ d=bhavatv=ācāryopādhyāyamātāpitṛpūrvaṅgamaṅ=kṛtvā sakalasattvarāśer=anuttarajñānaphalāvāptaya iti || || ○ [siddham] samvat* ā la ña aśvaniśuklāṣṭamyāṃ | śrīvikramaśīlamahāvihāre ||",
+     "inscription_translation": "This is a religious donation of Āryaśrīmittra, an eminent follower of the Mahāyāna, a monk coming from Nepal. What here is the merit, may that be for the gain of the fruit of supreme wisdom by the whole multitude of beings, having placed first the teacher, preceptor, mother, and father. In the year 239 [Newar Era], on the 8th [tithi] in the bright fortnight of Āśvina, at the great monastery of Vikramaśīla.",
+     "inscription_remark": null,
+     "sortorder": null
+    }
+   ],
+   "provenance": [
+    {
+     "description": "(Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+     "citations": [],
+     "footnotes": [],
+     "date": "?–1938",
+     "sortorder": 1
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "citations": [],
+     "footnotes": [],
+     "date": "1938–",
+     "sortorder": 2
+    }
+   ],
+   "description": "This manuscript was commissioned by a Nepalese monk named Aryashrimittra in the year 239 of the Nepalese lunisolar calendar. This date corresponds specifically to 1119. Monks and laypeople alike became patrons of books in order to accrue religious merit, or <em>punya</em>, for themselves, their families, and their teachers. Doing so not only showed the patron’s piety and status, but also assisted them in the cycle of reincarnation by excising bad karma. Commissioning books was also favorable because doing so disseminated the Buddha’s teachings, as books are portable, unlike large stone monuments.",
+   "url": "https://clevelandart.org/art/1938.301.188.a",
+   "share_license_status": "CC0",
+   "updated_at": "2026-05-29 09:10:26.913000"
+  },
+  "1945.172": {
+   "accession_number": "1945.172",
+   "title": "Kammavacha: Buddhist Ordination Text",
+   "creation_date": "1800s",
+   "culture": [
+    "Myanmar (Burma)"
+   ],
+   "technique": "Cover: lacquer, gilding, and glass appliqué on wood; leaves: lacquer and gilding on cloth",
+   "measurements": "Text stack: 13 x 57.2 x 4.8 cm (5 1/8 x 22 1/2 x 1 7/8 in.); Cover: 13 x 57.2 x 0.9 cm (5 1/8 x 22 1/2 x 3/8 in.); Each leaf: 12.8 x 56.1 cm (5 1/16 x 22 1/16 in.)",
+   "creditline": "Edward L. Whittemore Fund",
+   "provenance": [
+    {
+     "description": "Grace M. Beaven [1889–1982], Cleveland Heights, OH, sold to the Cleveland Museum of Art",
+     "citations": [],
+     "footnotes": null,
+     "date": "?–1945",
+     "sortorder": 1
+    },
+    {
+     "description": "The Cleveland Museum of Art, Cleveland, OH",
+     "citations": [],
+     "footnotes": null,
+     "date": "1945–",
+     "sortorder": 2
+    }
+   ],
+   "description": "In premodern Burma, lay people commissioned lavishly ornamented manuscripts for ceremonial occasions, when officiants would read aloud from the text. Written in black lacquer, the text is in the language of Pali written in a Burmese script. It contains ordination rites and procedures for monastic ceremonies.<br> <br>The second to last page is covered with intricately drawn, winged celestial beings (<em>nats</em>) in gestures of praise. They fly amid intertwining vegetation—denoting bounty—that grows from serpentine forms that refer to rain clouds. Lionlike forms inhabit the space with them. The top and bottom covers are equally ornamented with jeweled floral patterning.",
+   "did_you_know": "The Pali text of this manuscript is written in Burmese square script, which is also known as \"tamarind seed script.\"",
+   "url": "https://clevelandart.org/art/1945.172",
+   "share_license_status": "CC0",
+   "updated_at": "2026-11-26 12:50:16.714000"
+  }
+ }
+}

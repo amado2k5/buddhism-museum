@@ -1,0 +1,295 @@
+/* Handed On: a museum of Buddhism. Step 1 prototype.
+   A page is a set of long leaves tied by two cords: received from (above), the thing itself, passed to (below).
+   Colour: a ground of dyed yellow, pale leaves on it, ink. Values are the same as site/design.json. */
+:root {
+  color-scheme: light dark;
+  --ground: #E9D27C; --ground2: #DCC46A; --leaf: #FCF6DA; --ink: #1F1B0C; --ink2: #463F20; --rule: #645A2C; --soft: #C4AC55;
+  --link: #5E4B00; --visited: #5B3A50; --accent: #5E4B00; --on-accent: #FFFFFF; --focus: #123F9E; --mark: #FFFFFF;
+  --read: "Noto Serif", "Iowan Old Style", Georgia, serif;
+  --ui: "Ysabeau", "Gill Sans", "Optima", system-ui, sans-serif;
+  --han: "Songti TC", "Noto Serif TC", "Noto Serif CJK TC", "PMingLiU", "Source Han Serif TC", serif;
+  --base: 1.1rem; --measure: 56ch;
+  --s-1: calc(var(--base) * 0.87); --s1: calc(var(--base) * 1.15); --s2: calc(var(--base) * 1.3225); --s3: calc(var(--base) * 1.521); --s4: calc(var(--base) * 2.011); --s5: calc(var(--base) * 2.66);
+  --r-control: 5px; --r-panel: 9px; --r-figure: 4px;
+  --rail: 15.5rem; --edge: clamp(1rem, 4vw, 3.5rem); --thread: 1.6rem;
+}
+:root[data-theme="dark"] {
+  --ground: #2B2308; --ground2: #3A3010; --leaf: #473B17; --ink: #F6EFD8; --ink2: #D6CBA6; --rule: #A4965F; --soft: #5E5125;
+  --link: #F0A04B; --visited: #E9B3C6; --accent: #F0A04B; --on-accent: #2B2308; --focus: #A9C8FF; --mark: #5E4A12;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #2B2308; --ground2: #3A3010; --leaf: #473B17; --ink: #F6EFD8; --ink2: #D6CBA6; --rule: #A4965F; --soft: #5E5125;
+  --link: #F0A04B; --visited: #E9B3C6; --accent: #F0A04B; --on-accent: #2B2308; --focus: #A9C8FF; --mark: #5E4A12;
+  }
+}
+@media (min-width: 58rem) { :root { --base: 1.28125rem; } }
+@media (min-width: 1600px) { html { font-size: 108%; } }
+@media (min-width: 1920px) { html { font-size: 122%; } }
+@media (min-width: 2560px) { html { font-size: 160%; } }
+@media (min-width: 3840px) { html { font-size: 245%; } }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: var(--base)/1.6 var(--ui); overflow-wrap: break-word; font-variant-numeric: lining-nums; }
+img, svg { max-width: 100%; height: auto; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { font-family: var(--ui); font-weight: 600; margin: 0; line-height: 1.2; text-wrap: balance; }
+h1, h1:lang(pi) { font-size: clamp(1.6rem, 7.3vw, var(--s5)); line-height: 1.25; }
+h2 { font-size: var(--s3); margin-bottom: 0.5rem; }
+h3 { font-size: var(--s1); margin-bottom: 0.2rem; }
+p, ul, ol, dl { margin: 0 0 1rem; }
+p, li { max-width: var(--measure); }
+[hidden] { display: none !important; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 0.5rem; top: -6rem; padding: 0.5rem 1rem; background: var(--ink); color: var(--ground); z-index: 9; }
+.skip:focus { top: 0.5rem; }
+
+/* ---- scripts ---- */
+:lang(si) { font-family: "Noto Serif Sinhala", "Sinhala Sangam MN", serif; }
+:lang(my) { font-family: "Noto Serif Myanmar", "Myanmar Sangam MN", serif; line-height: 2.1; }
+:lang(th) { font-family: "Noto Serif Thai", "Thonburi", serif; }
+:lang(lo) { font-family: "Noto Serif Lao", serif; }
+:lang(km) { font-family: "Noto Serif Khmer", serif; line-height: 2; }
+:lang(bo), :lang(dz) { font-family: "Noto Serif Tibetan", "Kailasa", serif; line-height: 2.1; }
+:lang(mn-Mong) { font-family: "Noto Sans Mongolian", serif; writing-mode: vertical-lr; }
+:lang(lzh), :lang(zh) { font-family: var(--han); }
+:lang(ja) { font-family: "Hiragino Mincho ProN", "Noto Serif JP", "Yu Mincho", serif; }
+:lang(ko) { font-family: "AppleMyungjo", "Noto Serif KR", "Batang", serif; }
+:lang(hi), :lang(mr), :lang(ne), :lang(new) { font-family: "Kohinoor Devanagari", "Noto Serif Devanagari", serif; }
+[lang$="-Latn"] { font-family: var(--read); line-height: 1.75; }
+.upright { writing-mode: vertical-rl; text-orientation: mixed; line-height: 1.9; max-width: none; }
+
+/* ---- the rail: the museum's name and its parts stand at the left; on a phone they stand on top ---- */
+.rail { font-family: var(--ui); line-height: 1.3; padding: 1rem var(--edge) 0.5rem; }
+.rail .name { color: var(--ink); text-decoration: none; display: block; }
+.rail .name b { font: 700 var(--s3)/1.15 var(--ui); display: block; }
+.rail .name span { color: var(--ink2); font-size: var(--s-1); }
+.rail nav ul { list-style: none; margin: 0.4rem calc(-1 * var(--edge)) 0; padding: 0 var(--edge); display: flex; gap: 0 1.3rem; overflow-x: auto; }
+.rail nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink); text-decoration: none; white-space: nowrap; font-size: 1.12rem; }
+.rail nav a:hover { text-decoration: underline; }
+.rail nav a[aria-current] { font-weight: 700; }
+.rail nav a[aria-current] { background: var(--leaf); }
+.rail .find { display: flex; gap: 0.3rem; margin: 0.3rem 0 0.4rem; }
+input[type="search"], input[type="text"] { font: 400 1rem var(--ui); color: var(--ink); background: transparent; border: 0; border-bottom: 2px solid var(--ink); min-height: 2.75rem; padding: 0.3rem 0.1rem; min-width: 0; flex: 1; border-radius: 0; }
+input::placeholder { color: var(--ink2); opacity: 1; }
+.btn, button { font: 600 1rem var(--ui); color: var(--ink); background: var(--ground2); border: 1.5px solid var(--rule); border-radius: var(--r-control); min-height: 2.75rem; padding: 0.3rem 0.9rem; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.btn:visited { color: var(--ink); }
+.btn:hover, button:hover { border-color: var(--ink); }
+.rail .theme { background: transparent; border-color: transparent; font-weight: 400; padding-inline: 0; }
+@media (max-width: 57.99rem) { .rail { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink); } }
+@media (min-width: 58rem) {
+  body { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); }
+  .rail { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 2rem 1.4rem 1.4rem 1.8rem; display: flex; flex-direction: column; }
+  .rail nav ul { display: block; margin: 1.6rem 0 1rem; padding: 0; overflow: visible; }
+  .rail .find { flex-wrap: wrap; margin-top: 0.6rem; }
+  .rail .find label { flex: 1 1 100%; font-size: var(--s-1); color: var(--ink2); }
+  .rail nav a { padding-inline: 0.5rem; margin-inline-start: -0.5rem; }
+  .rail .theme { margin-top: auto; align-self: start; }
+  .rail .find input { flex: 1 1 100%; }
+  main, .foot { grid-column: 2; }
+  main { padding-left: 1.4rem; }
+  .foot { padding-left: 1.4rem; }
+}
+
+/* ---- the leaves ---- */
+main { padding: 1.2rem var(--edge) 3rem; min-width: 0; }
+@media (min-width: 58rem) { main { padding-top: 2.2rem; padding-left: 1rem; } }
+.crumb { font: var(--s-1) var(--ui); color: var(--ink2); margin: 0 0 1rem; }
+.crumb a { color: var(--ink2); }
+.strand { --gap: 1.7rem; display: grid; gap: var(--gap); }
+.knot { position: relative; background: var(--leaf); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+.leaf { padding: 0.5rem 1.1rem 1.1rem; min-width: 0; }
+.leaf > :last-child { margin-bottom: 0; }
+.rel { font: 400 var(--s-1)/1.4 var(--ui); color: var(--ink2); margin: 0; padding: 0.9rem 1.1rem 0; max-width: none; }
+.rel b { color: var(--ink); font-weight: 700; }
+/* the two cords that tie a leaf to the one above it */
+.strand > * + .knot::before, .strand > * + .fork > .knot::before { content: ""; position: absolute; top: calc(-1 * var(--gap)); height: var(--gap); left: 1.4rem; width: 0.8rem; border-inline: 2px solid var(--ink); }
+.apart { display: grid; gap: 1rem; margin-bottom: 1.6rem; }
+@media (min-width: 64rem) { .apart { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fork { display: grid; gap: var(--gap); align-items: stretch; }
+.knot[data-rel="here"] > .rel { background: var(--ink); color: var(--ground); padding-bottom: 0.7rem; align-self: start; }
+.word[data-kind="record"] blockquote { font-size: 0.92em; line-height: 1.55; }
+.knot[data-rel="here"] > .rel b { color: var(--ground); }
+.knot[data-rel="here"] > .leaf { padding-top: 1rem; }
+.knot[data-rel="gap"] { background: none; border: 1.5px dashed var(--rule); }
+.knot[data-rel="told"] { background: none; border: 5px double var(--ink); }
+.knot[data-rel="translation"] { background: var(--ground2); }
+@media (min-width: 64rem) {
+  .strand > .knot { grid-template-columns: 12rem minmax(0, 1fr); grid-template-rows: auto; }
+  .fork .said { font-size: var(--s3); }
+  .fork .said:lang(lzh) { font-size: 2rem; }
+  .fork .said:lang(bo) { font-size: var(--s2); }
+  .strand > .knot > .rel { padding-block: 1.1rem; border-right: 1.5px solid var(--ground); }
+  .strand > .knot > .leaf { padding: 1rem 1.6rem 1.2rem; }
+  .strand > .knot[data-rel="here"] > .leaf { padding-top: 1rem; }
+  .fork[data-n="3"] { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1.25fr); gap: 1rem; }
+}
+.hand { list-style: none; padding: 0; margin: 0; }
+.hand li { padding: 0.15rem 0; }
+
+/* ---- the first screen: one text, and where its line parts ---- */
+.open h1 { font-size: clamp(1.9rem, 5vw, var(--s5)); margin-bottom: 0.4rem; }
+.lede { font-size: var(--s2); line-height: 1.55; max-width: 44ch; }
+:where(.said, .seg p, .own, blockquote) { font-family: var(--read); } /* weight nought: the face of a script always wins */
+.said { font-size: clamp(1.35rem, 3.4vw, var(--s4)); line-height: 1.55; margin: 0 0 0.4rem; max-width: 26em; }
+.said:lang(bo) { line-height: 2; }
+.said:lang(lzh) { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+.said.upright { height: 8.5em; }
+.gives { font: var(--s-1)/1.45 var(--ui); color: var(--ink2); margin: 0 0 0.3rem; max-width: 68ch; }
+.gives b { color: var(--ink); }
+
+/* ---- who says it: a word and a mark on the thread's side ---- */
+.word { max-width: var(--measure); margin: 0 0 1.3rem; padding: 0; }
+.word > .who { font: var(--s-1)/1.4 var(--ui); color: var(--ink2); margin: 0 0 0.2rem; display: flex; flex-wrap: wrap; gap: 0 0.5em; align-items: center; }
+.word > .who b { color: var(--ink); }
+.word > .who b { font: italic 600 1.05em var(--read); }
+.word > :last-child { margin-bottom: 0; }
+blockquote { margin: 0 0 0.6rem; }
+.src { display: block; font: normal var(--s-1)/1.45 var(--ui); color: var(--ink2); max-width: 70ch; }
+.src::before { content: "Taken from: "; }
+.ph { color: var(--ink2); font-size: 0.92em; }
+.ph-w { font-weight: 700; border-bottom: 2px dotted var(--rule); }
+.gaps { font: var(--s-1)/1.5 var(--ui); color: var(--ink2); margin: 2.4rem 0 0; }
+.gaps summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; }
+.gaps summary::before { content: "+"; font-weight: 700; width: 1.2em; }
+.gaps[open] summary::before { content: "–"; }
+.note { font: var(--s-1)/1.5 var(--ui); color: var(--ink2); max-width: 70ch; }
+
+/* ---- the reader: the versions one under the other, each on its own node ---- */
+.seg { padding: 0.55rem 0; display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: 0 0.6rem; }
+.seg > a { font: var(--s-1)/1.4 var(--ui); color: var(--ink2); text-decoration: none; min-height: 1.75rem; padding-top: 0.45em; }
+.seg > a:hover { text-decoration: underline; }
+.seg p { margin: 0; max-width: 36em; }
+.seg .en { color: var(--ink2); }
+.seg[data-on] { background: var(--mark); box-shadow: -0.5rem 0 0 var(--mark), 0.5rem 0 0 var(--mark); }
+.tate { overflow-x: auto; border-block: 1.5px solid var(--rule); padding: 1rem 0; }
+.tate .upright { height: 27rem; max-height: 75vh; margin: 0 0 0 auto; font-size: var(--s3); }
+.tate .upright p { margin: 0 0 0 0.9em; max-width: none; }
+.across { display: inline-flex; gap: 0.5rem; align-items: center; min-height: 2.75rem; font-family: var(--ui); cursor: pointer; }
+.across input, .picks input { accent-color: var(--accent); width: 1.1rem; height: 1.1rem; }
+.knot:has(.across input:checked) .upright { writing-mode: horizontal-tb; height: auto; max-height: none; }
+.knot:has(.across input:checked) .upright p { margin: 0 0 0.6em; }
+.picks { border: 0; padding: 0; margin: 0 0 1.6rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; font-family: var(--ui); }
+.picks legend { padding: 0; font-weight: 600; }
+.picks label { display: inline-flex; gap: 0.5rem; align-items: center; min-height: 2.75rem; cursor: pointer; }
+.picks .live { flex-basis: 100%; margin: 0; font-size: var(--s-1); color: var(--ink2); }
+
+/* ---- lists, tables, facts, pictures ---- */
+.roll { list-style: none; padding: 0; margin: 0; }
+.roll > li { padding: 0.9rem 0; max-width: none; border-top: 1px solid var(--soft); }
+.own { display: block; font-size: var(--s3); line-height: 1.6; }
+.own:lang(bo), .own:lang(dz) { line-height: 2; }
+dl.facts { display: grid; grid-template-columns: minmax(6.5rem, max-content) minmax(0, 1fr); gap: 0.3rem 1.4rem; }
+dl.facts dt { font: var(--s-1)/2 var(--ui); color: var(--ink2); }
+dl.facts dd { margin: 0; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.93em; }
+caption { text-align: left; font: var(--s-1) var(--ui); color: var(--ink2); padding-bottom: 0.5rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.6rem 1.2rem 0.6rem 0; border-top: 1px solid var(--soft); }
+thead th { font: 600 var(--s-1) var(--ui); border-top: 0; border-bottom: 1.5px solid var(--ink); }
+figure { margin: 0 0 1.4rem; }
+figure img { display: block; border-radius: var(--r-figure); }
+figcaption { font: var(--s-1)/1.45 var(--ui); color: var(--ink2); padding-top: 0.45rem; max-width: 70ch; }
+figcaption b { color: var(--ink); }
+details.care, .warn { background: var(--ground2); border-radius: var(--r-panel); padding: 0.6rem 1.1rem; margin: 0 0 1.5rem; max-width: 70ch; }
+details.care summary { font: 600 1rem var(--ui); min-height: 2.75rem; display: flex; align-items: center; cursor: pointer; }
+.warn { background: var(--ink); color: var(--ground); border-radius: 0; padding: 1rem 1.3rem; }
+.warn a { color: inherit; font-weight: 600; }
+.warn b { display: block; }
+
+/* ---- the lands ---- */
+.lands .frame { border-block: 1.5px solid var(--ink); overflow: hidden; }
+.lands svg { display: block; width: 100%; }
+.lands .land { fill: var(--leaf); }
+.lands .pl circle { fill: var(--ground); stroke: var(--ink); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.lands .pl text { font: 600 13px var(--ui); fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 4px; }
+.lands a:focus-visible circle { fill: var(--ink); stroke: var(--focus); }
+.lands .tools { display: flex; gap: 0.4rem; padding: 0.6rem 0; flex-wrap: wrap; }
+.sound { background: var(--ground2); border-radius: var(--r-panel); padding: 1rem 1.2rem; }
+.sound audio { width: 100%; }
+.results { list-style: none; padding: 0; }
+.results li { padding: 0.6rem 0; border-top: 1px solid var(--soft); max-width: none; }
+.results .k { font: var(--s-1) var(--ui); color: var(--ink2); display: block; }
+.foot { font: var(--s-1)/1.55 var(--ui); color: var(--ink2); padding: 1.6rem var(--edge) 2.4rem; }
+.parts ul { list-style: none; margin: 0 0 1.4rem; padding: 0; border-top: 2px solid var(--ink); }
+.parts li { max-width: none; border-bottom: 1px solid var(--soft); }
+.parts a { display: flex; align-items: center; min-height: 3rem; font-size: 1.12rem; text-decoration: none; }
+.parts a[aria-current] { font-weight: 700; background: var(--leaf); padding-inline: 0.6rem; }
+.jump { margin: 0; display: flex; gap: 0.2rem; }
+.jump a { color: var(--ink); min-height: 2.75rem; min-width: 2.75rem; padding: 0 0.6rem; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+@media (min-width: 58rem) { .jump, .parts { display: none; } }
+@media (max-width: 57.99rem) { .rail nav, .rail .find, .rail .theme { display: none; } }
+.foot a { color: var(--ink); }
+.foot p { max-width: 80ch; margin-bottom: 0.4rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media print { .rail nav, .rail .find, .theme, .picks, .across, .tools { display: none; } body { display: block; background: #fff; color: #000; } .rail { position: static; height: auto; } }
+
+/* ---- added for lineages, persons ---- */
+.names .gives, dl.facts .gives { display: block; }
+.names > li:first-child { border-top: 0; padding-top: 0; }
+.knot h2 { margin-bottom: 0.2rem; }
+.hand .ph, .roll .ph { line-height: 1.7; }
+
+/* room between a source line or a thread and what follows it */
+.src + p, .src + .word, .src + .note, .src + .gives, .src + h2 { margin-top: 0.9rem; }
+.strand + p, .strand + ul { margin-top: 1.8rem; }
+.hand + .note { margin-top: 1.4rem; }
+h1 + .warn { margin-top: 0.9rem; }
+.strand + h2 { margin-top: 2.4rem; }
+.own + .word, .own + .gives { margin-top: 0.5rem; }
+
+/* ---- added for lands ---- */
+.part { margin-top: 2.4rem; }
+.lands .frame { overflow-x: auto; }
+.lands .frame svg { min-width: 54rem; }
+.lands .still { transform: scale(calc(1 / var(--zoom, 1))); transform-origin: 0 0; }
+.lands .pl text { font-size: 15px; font-weight: 600; }
+.lands .pl line { stroke: var(--ink); stroke-width: 1; }
+.lands .pl circle { stroke-width: 2.2; }
+.lands .pl[data-on] circle { fill: var(--ink); }
+.lands .pl[data-on] text { text-decoration: underline; }
+.lands .roll > li[data-on] { background: var(--mark); box-shadow: -0.5rem 0 0 var(--mark), 0.5rem 0 0 var(--mark); }
+@media (min-width: 72rem) { .lands .frame svg { min-width: 0; } }
+
+/* ---- added for giving, shared and the finding list: a table that is a list of entries on a phone ---- */
+.things { margin: 0 0 1.5rem; }
+.things .lab { display: none; }
+.things th[scope="row"] { font-weight: 400; width: 40%; }
+.things .gives { display: block; }
+.things td p { margin-bottom: 0.4rem; }
+.things :is(th, td) { overflow-wrap: anywhere; }
+
+/* ---- added for reckonings ---- */
+dl.cals { display: grid; gap: 0.5rem; }
+.cals .cal { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 0 1.2rem; }
+.cals .cal-name { font: var(--s-1)/1.6 var(--ui); color: var(--ink2); }
+.cals .cal-date { margin: 0; }
+@media (max-width: 40rem) { .cals .cal { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---- added for search and the finding list ---- */
+.search-msg { font: 600 1rem/1.5 var(--ui); }
+.search-hint { font: var(--s-1)/1.5 var(--ui); color: var(--ink2); }
+.search-hits { padding-left: 1.4rem; }
+.search-hits li { padding: 0.3rem 0; max-width: none; }
+.search-hits p { font: var(--s-1)/1.45 var(--ui); color: var(--ink2); margin: 0; }
+.search-kind { font: var(--s-1) var(--ui); color: var(--ink2); }
+
+/* ---- added for phones ---- */
+@media (max-width: 40rem) {
+  dl.facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  dl.facts dd { margin-bottom: 0.7rem; }
+  .things, .things caption, .things tbody, .things tr, .things th, .things td { display: block; }
+  .things thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .things tr { border-top: 1px solid var(--soft); padding: 0.9rem 0; }
+  .things th[scope="row"], .things td { width: auto; border: 0; padding: 0 0 0.4rem; }
+  .things td:empty { display: none; }
+  .things .lab { display: block; font: var(--s-1)/1.5 var(--ui); color: var(--ink2); }
+}
+
+/* the browser draws the ring on a button inside its player; the player itself shows it too */
+audio:focus, audio:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+h1, h2, h3 { overflow-wrap: break-word; }

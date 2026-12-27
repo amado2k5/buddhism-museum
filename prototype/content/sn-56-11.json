@@ -1,0 +1,704 @@
+{
+ "title": "Dhammacakkappavattana Sutta, SN 56.11, with parallels",
+ "reference_system": "Pali: collection chapter.discourse:segment. Chinese: Saṃyuktāgama SA 379, Taishō 99, fascicle 15. Tibetan: Tōhoku 337, Derge Kangyur, volume 72, folio.line",
+ "care_flags": [],
+ "warnings": [
+  "The Chinese and Tibetan are parallels and not translations of the Pali: never align them line by line. SuttaCentral lists SN 56.12, Toh 337, T 110 and SA 379 as parallels of each other, and SN 56.11 as a looser one of these.",
+  "The Chinese is punctuated by modern editors. There is no open English translation of the two parallels here."
+ ],
+ "versions": [
+  {
+   "lang": "pi",
+   "script": "Latn",
+   "dir": "ltr",
+   "edition": "Mahāsaṅgīti edition, SuttaCentral bilara-data",
+   "translator": null,
+   "licence": "The ancient text is in the public domain; the repository states CC0 for translations and says nothing separate about this edition of the Pali",
+   "source_url": "https://github.com/suttacentral/bilara-data/blob/61ee51cf2564a5648ed64ce972e1a71a804542a8/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json",
+   "lines": [
+    [
+     "sn56.11:0.1",
+     "Saṁyutta Nikāya 56.11"
+    ],
+    [
+     "sn56.11:0.2",
+     "2. Dhammacakkappavattanavagga"
+    ],
+    [
+     "sn56.11:0.3",
+     "Dhammacakkappavattanasutta"
+    ],
+    [
+     "sn56.11:1.1",
+     "Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye."
+    ],
+    [
+     "sn56.11:1.2",
+     "Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi:"
+    ],
+    [
+     "sn56.11:2.1",
+     "“Dveme, bhikkhave, antā pabbajitena na sevitabbā."
+    ],
+    [
+     "sn56.11:2.2",
+     "Katame dve?"
+    ],
+    [
+     "sn56.11:2.3",
+     "Yo cāyaṁ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, yo cāyaṁ attakilamathānuyogo dukkho anariyo anatthasaṁhito."
+    ],
+    [
+     "sn56.11:2.4",
+     "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+    ],
+    [
+     "sn56.11:3.1",
+     "Katamā ca sā, bhikkhave, majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati?"
+    ],
+    [
+     "sn56.11:3.2",
+     "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ—"
+    ],
+    [
+     "sn56.11:3.3",
+     "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi."
+    ],
+    [
+     "sn56.11:3.4",
+     "Ayaṁ kho sā, bhikkhave, majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati."
+    ],
+    [
+     "sn56.11:4.1",
+     "Idaṁ kho pana, bhikkhave, dukkhaṁ ariyasaccaṁ—"
+    ],
+    [
+     "sn56.11:4.2",
+     "jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, maraṇampi dukkhaṁ, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṁ na labhati tampi dukkhaṁ—saṅkhittena pañcupādānakkhandhā dukkhā."
+    ],
+    [
+     "sn56.11:4.3",
+     "Idaṁ kho pana, bhikkhave, dukkhasamudayaṁ ariyasaccaṁ—"
+    ],
+    [
+     "sn56.11:4.4",
+     "yāyaṁ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī, seyyathidaṁ—"
+    ],
+    [
+     "sn56.11:4.5",
+     "kāmataṇhā, bhavataṇhā, vibhavataṇhā."
+    ],
+    [
+     "sn56.11:4.6",
+     "Idaṁ kho pana, bhikkhave, dukkhanirodhaṁ ariyasaccaṁ—"
+    ],
+    [
+     "sn56.11:4.7",
+     "yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo."
+    ],
+    [
+     "sn56.11:4.8",
+     "Idaṁ kho pana, bhikkhave, dukkhanirodhagāminī paṭipadā ariyasaccaṁ—"
+    ],
+    [
+     "sn56.11:4.9",
+     "ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ—"
+    ],
+    [
+     "sn56.11:4.10",
+     "sammādiṭṭhi …pe… sammāsamādhi."
+    ],
+    [
+     "sn56.11:5.1",
+     "‘Idaṁ dukkhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:5.2",
+     "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññeyyan’ti me, bhikkhave, pubbe …pe… udapādi."
+    ],
+    [
+     "sn56.11:5.3",
+     "‘Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññātan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:6.1",
+     "‘Idaṁ dukkhasamudayaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:6.2",
+     "‘Taṁ kho panidaṁ dukkhasamudayaṁ ariyasaccaṁ pahātabban’ti me, bhikkhave, pubbe …pe… udapādi."
+    ],
+    [
+     "sn56.11:6.3",
+     "‘Taṁ kho panidaṁ dukkhasamudayaṁ ariyasaccaṁ pahīnan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:7.1",
+     "‘Idaṁ dukkhanirodhaṁ ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:7.2",
+     "‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ sacchikātabban’ti me, bhikkhave, pubbe …pe… udapādi."
+    ],
+    [
+     "sn56.11:7.3",
+     "‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ sacchikatan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:8.1",
+     "‘Idaṁ dukkhanirodhagāminī paṭipadā ariyasaccan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:8.2",
+     "‘Taṁ kho panidaṁ dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvetabban’ti me, bhikkhave, pubbe …pe… udapādi."
+    ],
+    [
+     "sn56.11:8.3",
+     "‘Taṁ kho panidaṁ dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvitan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi."
+    ],
+    [
+     "sn56.11:9.1",
+     "Yāvakīvañca me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ na suvisuddhaṁ ahosi, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+    ],
+    [
+     "sn56.11:10.1",
+     "Yato ca kho me, bhikkhave, imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ yathābhūtaṁ ñāṇadassanaṁ suvisuddhaṁ ahosi, athāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ."
+    ],
+    [
+     "sn56.11:10.2",
+     "Ñāṇañca pana me dassanaṁ udapādi:"
+    ],
+    [
+     "sn56.11:10.3",
+     "‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti."
+    ],
+    [
+     "sn56.11:10.4",
+     "Idamavoca bhagavā."
+    ],
+    [
+     "sn56.11:10.5",
+     "Attamanā pañcavaggiyā bhikkhū bhagavato bhāsitaṁ abhinandunti."
+    ],
+    [
+     "sn56.11:11.1",
+     "Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne āyasmato koṇḍaññassa virajaṁ vītamalaṁ dhammacakkhuṁ udapādi:"
+    ],
+    [
+     "sn56.11:11.2",
+     "“yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhamman”ti."
+    ],
+    [
+     "sn56.11:12.1",
+     "Pavattite ca pana bhagavatā dhammacakke bhummā devā saddamanussāvesuṁ:"
+    ],
+    [
+     "sn56.11:12.2",
+     "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+    ],
+    [
+     "sn56.11:12.3",
+     "Bhummānaṁ devānaṁ saddaṁ sutvā cātumahārājikā devā saddamanussāvesuṁ:"
+    ],
+    [
+     "sn56.11:12.4",
+     "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ, appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+    ],
+    [
+     "sn56.11:12.5",
+     "Cātumahārājikānaṁ devānaṁ saddaṁ sutvā tāvatiṁsā devā …pe…"
+    ],
+    [
+     "sn56.11:12.6",
+     "yāmā devā …pe…"
+    ],
+    [
+     "sn56.11:12.7",
+     "tusitā devā …pe…"
+    ],
+    [
+     "sn56.11:12.8",
+     "nimmānaratī devā …pe…"
+    ],
+    [
+     "sn56.11:12.9",
+     "paranimmitavasavattī devā …pe…"
+    ],
+    [
+     "sn56.11:12.10",
+     "brahmakāyikā devā saddamanussāvesuṁ:"
+    ],
+    [
+     "sn56.11:12.11",
+     "“etaṁ bhagavatā bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmin”ti."
+    ],
+    [
+     "sn56.11:13.1",
+     "Itiha tena khaṇena tena layena tena muhuttena yāva brahmalokā saddo abbhuggacchi."
+    ],
+    [
+     "sn56.11:13.2",
+     "Ayañca dasasahassilokadhātu saṅkampi sampakampi sampavedhi, appamāṇo ca uḷāro obhāso loke pāturahosi atikkamma devānaṁ devānubhāvanti."
+    ],
+    [
+     "sn56.11:14.1",
+     "Atha kho bhagavā imaṁ udānaṁ udānesi:"
+    ],
+    [
+     "sn56.11:14.2",
+     "“aññāsi vata bho, koṇḍañño, aññāsi vata bho, koṇḍañño”ti."
+    ],
+    [
+     "sn56.11:14.3",
+     "Iti hidaṁ āyasmato koṇḍaññassa “aññāsikoṇḍañño” tveva nāmaṁ ahosīti."
+    ],
+    [
+     "sn56.11:14.4",
+     "Paṭhamaṁ."
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "script": "Latn",
+   "dir": "ltr",
+   "edition": "Linked Discourses, SuttaCentral",
+   "translator": "Bhikkhu Sujato",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://github.com/suttacentral/bilara-data/blob/61ee51cf2564a5648ed64ce972e1a71a804542a8/translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json",
+   "lines": [
+    [
+     "sn56.11:0.1",
+     "Linked Discourses 56.11"
+    ],
+    [
+     "sn56.11:0.2",
+     "2. Rolling Forth the Wheel of Dhamma"
+    ],
+    [
+     "sn56.11:0.3",
+     "Rolling Forth the Wheel of Dhamma"
+    ],
+    [
+     "sn56.11:1.1",
+     "At one time the Buddha was staying near Varanasi in the deer park at Isipatana."
+    ],
+    [
+     "sn56.11:1.2",
+     "There the Buddha addressed the group of five mendicants:"
+    ],
+    [
+     "sn56.11:2.1",
+     "“Mendicants, these two extremes should not be cultivated by one gone forth."
+    ],
+    [
+     "sn56.11:2.2",
+     "What two?"
+    ],
+    [
+     "sn56.11:2.3",
+     "Indulgence in sensual pleasures, which is low, crude, ordinary, ignoble, and pointless. And indulgence in self-mortification, which is painful, ignoble, and pointless."
+    ],
+    [
+     "sn56.11:2.4",
+     "Avoiding these two extremes, the Realized One understood the middle way of practice, which gives vision and knowledge, and leads to peace, direct knowledge, awakening, and extinguishment."
+    ],
+    [
+     "sn56.11:3.1",
+     "And what is that middle way of practice?"
+    ],
+    [
+     "sn56.11:3.2",
+     "It is simply this noble eightfold path, that is:"
+    ],
+    [
+     "sn56.11:3.3",
+     "right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+    ],
+    [
+     "sn56.11:3.4",
+     "This is that middle way of practice, which gives vision and knowledge, and leads to peace, direct knowledge, awakening, and extinguishment."
+    ],
+    [
+     "sn56.11:4.1",
+     "Now this is the noble truth of suffering."
+    ],
+    [
+     "sn56.11:4.2",
+     "Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering."
+    ],
+    [
+     "sn56.11:4.3",
+     "Now this is the noble truth of the origin of suffering."
+    ],
+    [
+     "sn56.11:4.4",
+     "It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is,"
+    ],
+    [
+     "sn56.11:4.5",
+     "craving for sensual pleasures, craving for continued existence, and craving for nonexistence."
+    ],
+    [
+     "sn56.11:4.6",
+     "Now this is the noble truth of the cessation of suffering."
+    ],
+    [
+     "sn56.11:4.7",
+     "It’s the fading away and cessation of that very same craving no residue left behind; giving it away, letting it go, releasing it, and not clinging to it."
+    ],
+    [
+     "sn56.11:4.8",
+     "Now this is the noble truth of the practice that leads to the cessation of suffering."
+    ],
+    [
+     "sn56.11:4.9",
+     "It is simply this noble eightfold path, that is:"
+    ],
+    [
+     "sn56.11:4.10",
+     "right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+    ],
+    [
+     "sn56.11:5.1",
+     "‘This is the noble truth of suffering.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another."
+    ],
+    [
+     "sn56.11:5.2",
+     "‘This noble truth of suffering should be completely understood.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:5.3",
+     "‘This noble truth of suffering has been completely understood.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:6.1",
+     "‘This is the noble truth of the origin of suffering.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:6.2",
+     "‘This noble truth of the origin of suffering should be given up.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:6.3",
+     "‘This noble truth of the origin of suffering has been given up.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:7.1",
+     "‘This is the noble truth of the cessation of suffering.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:7.2",
+     "‘This noble truth of the cessation of suffering should be realized.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:7.3",
+     "‘This noble truth of the cessation of suffering has been realized.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:8.1",
+     "‘This is the noble truth of the practice that leads to the cessation of suffering.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:8.2",
+     "‘This noble truth of the practice that leads to the cessation of suffering should be developed.’ Such was the vision that arose in me …"
+    ],
+    [
+     "sn56.11:8.3",
+     "‘This noble truth of the practice that leads to the cessation of suffering has been developed.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another."
+    ],
+    [
+     "sn56.11:9.1",
+     "As long as my true knowledge and vision about these four noble truths was not fully purified in these three rounds and twelve aspects, I didn’t announce my supreme perfect awakening in this world with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans."
+    ],
+    [
+     "sn56.11:10.1",
+     "But when my true knowledge and vision about these four noble truths was fully purified in these three rounds and twelve aspects, I announced my supreme perfect awakening in this world with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans."
+    ],
+    [
+     "sn56.11:10.2",
+     "Knowledge and vision arose in me:"
+    ],
+    [
+     "sn56.11:10.3",
+     "‘My freedom is unshakable; this is my last rebirth; now there’ll be no more future lives.’”"
+    ],
+    [
+     "sn56.11:10.4",
+     "That is what the Buddha said."
+    ],
+    [
+     "sn56.11:10.5",
+     "Satisfied, the group of five mendicants approved what the Buddha said."
+    ],
+    [
+     "sn56.11:11.1",
+     "And while this discourse was being spoken, the stainless, immaculate vision of the Dhamma arose in Venerable Koṇḍañña:"
+    ],
+    [
+     "sn56.11:11.2",
+     "“Everything that is liable to arise is liable to cease.”"
+    ],
+    [
+     "sn56.11:12.1",
+     "And when the Buddha rolled forth the Wheel of Dhamma, the earth gods raised the cry:"
+    ],
+    [
+     "sn56.11:12.2",
+     "“Near Varanasi, in the deer park at Isipatana, the Buddha has rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world.”"
+    ],
+    [
+     "sn56.11:12.3",
+     "Hearing the cry of the earth gods, the gods of the four great kings …"
+    ],
+    [
+     "sn56.11:12.5",
+     "the gods of the thirty-three …"
+    ],
+    [
+     "sn56.11:12.6",
+     "the gods of Yama …"
+    ],
+    [
+     "sn56.11:12.7",
+     "the joyful gods …"
+    ],
+    [
+     "sn56.11:12.8",
+     "the gods who love to create …"
+    ],
+    [
+     "sn56.11:12.9",
+     "the gods who control what is created by others …"
+    ],
+    [
+     "sn56.11:12.10",
+     "the gods of the Divinity’s host raised the cry:"
+    ],
+    [
+     "sn56.11:12.11",
+     "“Near Varanasi, in the deer park at Isipatana, the Buddha has rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world.”"
+    ],
+    [
+     "sn56.11:13.1",
+     "And so at that moment, that second, that hour, the cry soared up to the realm of divinity."
+    ],
+    [
+     "sn56.11:13.2",
+     "And this ten-thousandfold galaxy shook and rocked and trembled. And an immeasurable, magnificent light appeared in the world, surpassing the glory of the gods."
+    ],
+    [
+     "sn56.11:14.1",
+     "Then the Buddha expressed this heartfelt sentiment:"
+    ],
+    [
+     "sn56.11:14.2",
+     "“Koṇḍañña has really understood! Koṇḍañña has really understood!”"
+    ],
+    [
+     "sn56.11:14.3",
+     "And that’s how Venerable Koṇḍañña came to be known as “Koṇḍañña Who Understood”."
+    ]
+   ]
+  },
+  {
+   "lang": "lzh",
+   "script": "Hant",
+   "dir": "ltr or vertical",
+   "edition": "雜阿含經 (Saṃyuktāgama) 379, Chinese Wikisource, revision 2010765",
+   "translator": "Guṇabhadra, 5th century, into Chinese",
+   "licence": "CC BY-SA 4.0 (Wikisource); the work itself is in the public domain",
+   "source_url": "https://zh.wikisource.org/w/index.php?oldid=2010765",
+   "lines": [
+    [
+     "SA 379, paragraph 1",
+     "如是我聞："
+    ],
+    [
+     "SA 379, paragraph 2",
+     "一時，佛住波羅㮈鹿野苑中仙人住處。"
+    ],
+    [
+     "SA 379, paragraph 3",
+     "爾時，世尊告五比丘：「此苦聖諦，本所未曾聞法，當正思惟。時，生眼、智、明、覺，此苦集、此苦滅、此苦滅道跡聖諦，本所未曾聞法，當正思惟。時，生、眼、智、明、覺。"
+    ],
+    [
+     "SA 379, paragraph 4",
+     "「復次，苦聖諦智當復知，本所未聞法，當正思惟。時，生眼、智、明、覺，苦集聖諦已知當斷，本所未曾聞法，當正思惟。時，生眼、智、明、覺。"
+    ],
+    [
+     "SA 379, paragraph 5",
+     "「復次，苦集滅，此苦滅聖諦已知當知作證，本所未聞法，當正思惟。時，生眼、智、明、覺，復以此苦滅道跡聖諦已知當修，本所未曾聞法，當正思惟。時，生眼、智、明、覺。"
+    ],
+    [
+     "SA 379, paragraph 6",
+     "「復次，比丘！此苦聖諦已知，知已出，所未聞法，當正思惟。時，生眼、智、明、覺；復次，此苦集聖諦已知，已斷出，所未聞法，當正思惟。時，生眼、智、明、覺。"
+    ],
+    [
+     "SA 379, paragraph 7",
+     "「復次，苦滅聖諦已知、已作證出，所未聞法，當正思惟。時，生眼、智、明、覺；復次，苦滅道跡聖諦已知、已修出，所未曾聞法，當正思惟。時，生眼、智、明、覺。"
+    ],
+    [
+     "SA 379, paragraph 8",
+     "「諸比丘！我於此四聖諦三轉十二行不生眼、智、明、覺者，我終不得於諸天、魔、梵、沙門、婆羅門聞法眾中，為解脫、為出、為離，亦不自證得阿耨多羅三藐三菩提。我已於四聖諦三轉十二行生眼、智、明、覺，故於諸天、魔、梵、沙門、婆羅門聞法眾中，得出、得脫，自證得成阿耨多羅三藐三菩提。」"
+    ],
+    [
+     "SA 379, paragraph 9",
+     "爾時，世尊說是法時，尊者憍陳如及八萬諸天遠塵離垢，得法眼淨。"
+    ],
+    [
+     "SA 379, paragraph 10",
+     "爾時，世尊告尊者憍陳如：「知法未？」"
+    ],
+    [
+     "SA 379, paragraph 11",
+     "憍陳如白佛：「已知。世尊！」"
+    ],
+    [
+     "SA 379, paragraph 12",
+     "復告尊者憍陳如：「知法未？」"
+    ],
+    [
+     "SA 379, paragraph 13",
+     "拘隣白佛：「已知。善逝！」"
+    ],
+    [
+     "SA 379, paragraph 14",
+     "尊者拘隣已知法故，是故名阿若拘隣。"
+    ],
+    [
+     "SA 379, paragraph 15",
+     "尊者阿若拘隣知法已，地神舉聲唱言：「諸仁者！世尊於波羅㮈國仙人住處鹿野苑中三轉十二行法輪，諸沙門、婆羅門、諸天、魔、梵所未曾轉，多所饒益，多所安樂，哀愍世間，以義饒益，利安天人，增益諸天眾，減損阿修羅眾。」"
+    ],
+    [
+     "SA 379, paragraph 16",
+     "地神唱已，聞虛空神天、四天王天、三十三天、炎魔天、兜率陀天、化樂天、他化自在天展轉傳唱，須臾之間，聞于梵天身。梵天乘聲唱言：「諸仁者，世尊於波羅㮈國仙人住處鹿野苑中三轉十二行法輪，諸沙門、婆羅門、諸天、魔、梵，及世間聞法未所曾轉，多所饒益，多所安樂，以義饒益諸天世人，增益諸天眾，減損阿修羅眾。」世尊於波羅㮈國仙人住處鹿野苑中轉法輪，是故此經名轉法輪經。"
+    ],
+    [
+     "SA 379, paragraph 17",
+     "佛說此經已，諸比丘聞佛所說，歡喜奉行。"
+    ]
+   ]
+  },
+  {
+   "lang": "bo",
+   "script": "Tibt",
+   "dir": "ltr",
+   "edition": "Derge Kangyur, digital text of Esukhia, volume 72",
+   "translator": null,
+   "licence": "Public domain (stated in the repository)",
+   "source_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/",
+   "lines": [
+    [
+     "275a.6",
+     "༄༅། །རྒྱ་གར་སྐད་དུ། དྷརྨ་ཙཀྲ་སཱུ་ཏྲ། བོད་སྐད་དུ། ཆོས་ཀྱི་འཁོར་ལོའི་མདོ། ཐམས་ཅད་མཁྱེན་པ་ལ་ཕྱག་འཚལ་ལོ། །འདི་སྐད་བདག་"
+    ],
+    [
+     "275a.7",
+     "གིས་ཐོས་པའི་དུས་གཅིག་ན། སངས་རྒྱས་བཅོམ་ལྡན་འདས་བཱ་རཱ་ཎ་སཱི་དྲང་སྲོང་སྨྲ་བའི་རི་དགས་ཀྱི་ནགས་ན་བཞུགས་ཏེ། དེ་ནས་བཅོམ་ལྡན་འདས་ཀྱིས་ལྔ་སྡེའི་དགེ་སློང་རྣམས་ལ་བཀའ་སྩལ་པ། དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ། འདི་ནི་"
+    ],
+    [
+     "275b.1",
+     "སྡུག་བསྔལ་འཕགས་པའི་བདེན་པའོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ། འདི་ནི་སྡུག་བསྔལ་ལོ། །འདི་ནི་སྡུག་བསྔལ་ཀུན་འབྱུང་བའོ། །འདི་"
+    ],
+    [
+     "275b.2",
+     "ནི་སྡུག་བསྔལ་འགོག་པའོ། །འདི་ནི་སྡུག་བསྔལ་འགོག་པར་འགྲོ་བའི་ལམ་མོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་འཕགས་པའི་"
+    ],
+    [
+     "275b.3",
+     "བདེན་པ་དེ་ངས་མངོན་པར་ཤེས་པས་ཡོངས་སུ་ཤེས་པར་བྱའོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་ཀུན་འབྱུང་བ་འཕགས་པའི་བདེན་པ་"
+    ],
+    [
+     "275b.4",
+     "དེ་ངས་མངོན་པར་ཤེས་པས་སྤང་བར་བྱའོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་འགོག་པ་ཤེས་པ་འཕགས་པའི་བདེན་པ་དེ་ངས་མངོན་པར་"
+    ],
+    [
+     "275b.5",
+     "ཤེས་པས་མངོན་སུམ་དུ་བྱའོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་འགོག་པར་འགྲོ་བའི་ལམ་འཕགས་པའི་བདེན་པ་དེ་ངས་མངོན་པར་ཤེས་པས་"
+    ],
+    [
+     "275b.6",
+     "བསྒོམ་པར་བྱའོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་འཕགས་པའི་བདེན་པ་དེ་ངས་མངོན་པར་ཤེས་པས་ཡོངས་སུ་ཤེས་སོ་ཞེས་"
+    ],
+    [
+     "275b.7",
+     "ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་ཀུན་འབྱུང་བ་འཕགས་པའི་བདེན་པ་དེ་ངས་མངོན་པར་ཤེས་པས་སྤངས་སོ་ཞེས་ཚུལ་བཞིན་"
+    ],
+    [
+     "276a.1",
+     "ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་འགོག་པ་ཤེས་པའི་འཕགས་པའི་བདེན་པ་དེ་ངས་མངོན་པར་ཤེས་པས་མངོན་སུམ་དུ་བྱས་"
+    ],
+    [
+     "276a.2",
+     "སོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་སྔོན་མ་ཐོས་པའི་ཆོས་རྣམས་ལ་སྡུག་བསྔལ་འགོག་པར་འགྲོ་བའི་ལམ་འཕགས་པའི་བདེན་པ་དེ་ངས་མངོན་པར་ཤེས་པས་བསྒོམས་"
+    ],
+    [
+     "276a.3",
+     "སོ་ཞེས་ཚུལ་བཞིན་ཡིད་ལ་བྱེད་པ་ན་མིག་སྐྱེས་སོ། །ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་སོ། །དགེ་སློང་དག་ང་ཇི་སྲིད་དུ་འཕགས་པའི་བདེན་པ་བཞི་པོ་འདི་རྣམས་ལ་དེ་ལྟར་ལན་གསུམ་དུ་བཟླས་ཏེ་རྣམ་པ་བཅུ་གཉིས་སུ་བསྐོར་བའི་མིག་མ་སྐྱེས།"
+    ],
+    [
+     "276a.4",
+     "ཤེས་པ་མ་ཡིན་རིག་པ་མ་ཡིན་བློ་མ་ཡིན་རྟོགས་པ་མ་སྐྱེས་པ་དེ་སྲིད་དུ། ང་ལྷ་དང་བཅས་པའི་འཇིག་རྟེན་བདུད་དང་བཅས་ཚངས་པ་དང་བཅས་དགེ་སྦྱོང་དང་བྲམ་ཟེར་བཅས་པའི་སྐྱེ་དགུ་དང་། ལྷ་དང་མིར་བཅས་པ་འདི་ལས་གྲོལ་བ་དང་ངེས་པར་བྱུང་བ་དང་"
+    ],
+    [
+     "276a.5",
+     "མི་ལྡན་པ་དང་། རབ་ཏུ་གྲོལ་བ་དང་ཕྱིན་ཅི་ལོག་དང་བྲལ་བའི་སེམས་ཀྱིས་མང་དུ་གནས་པར་མ་གྱུར་ཅིང་། དགེ་སློང་དག་ངས་བླ་ན་མེད་པ་ཡང་དག་པར་རྫོགས་པའི་བྱང་ཆུབ་མངོན་པར་རྫོགས་པར་སངས་རྒྱས་སོ་ཞེས་བྱ་བར་མ་ཤེས་སོ། །དགེ་སློང་དག་ངས་"
+    ],
+    [
+     "276a.6",
+     "གང་ནས་འཕགས་པའི་བདེན་པ་བཞི་པོ་འདི་རྣམས་ལ་དེ་ལྟར་ལན་གསུམ་དུ་བཟླས་ཏེ། རྣམ་པ་བཅུ་གཉིས་སུ་བསྐོར་བའི་མིག་སྐྱེས་ཤིང་ཤེས་པ་དང་རིག་པ་དང་བློ་དང་རྟོགས་པ་སྐྱེས་པ་དེ་ནས་ང་ལྷ་དང་བཅས་པའི་འཇིག་རྟེན་བདུད་དང་བཅས་ཚངས་པ་དང་"
+    ],
+    [
+     "276a.7",
+     "བཅས་དགེ་སྦྱོང་དང་བྲམ་ཟེར་བཅས་པའི་སྐྱེ་དགུ་དང་། ལྷ་དང་མིར་བཅས་པ་འདི་ལས་གྲོལ་བ་དང་ངེས་པར་འབྱུང་བ་དང་མི་ལྡན་པ་དང་། རབ་ཏུ་གྲོལ་བ་དང་ཕྱིན་ཅི་ལོག་དང་བྲལ་བའི་སེམས་ཀྱིས་མང་དུ་གནས་པར་གྱུར་ཅིང་། དགེ་སློང་དག་ངས་དེ་ནས་བླ་"
+    ],
+    [
+     "276b.1",
+     "ན་མེད་པ་ཡང་དག་པར་རྫོགས་པའི་བྱང་ཆུབ་མངོན་པར་རྫོགས་པར་སངས་རྒྱས་སོ་ཞེས་བྱ་བར་ཤེས་སོ། །ཆོས་ཀྱི་རྣམ་གྲངས་དེ་བཀའ་སྩལ་པ་ན། ཚེ་དང་ལྡན་པ་ཀཽ་ཎྜི་ནྱ་དང་། ལྷ་བརྒྱད་ཁྲི་ཆོས་རྣམས་ལ་ཆོས་ཀྱི་མིག་རྡུལ་མེད་ཅིང་དྲི་མ་དང་བྲལ་བ་སྐྱེས་"
+    ],
+    [
+     "276b.2",
+     "སོ། །དེ་ནས་བཅོམ་ལྡན་འདས་ཀྱིས་ཚེ་དང་ལྡན་པ་ཀཽ་ཎྜི་ནྱ་ལ་བཀའ་སྩལ་པ། ཀཽ་ཎྜི་ནྱ་ཁྱོད་ཀྱིས་ཆོས་ཀུན་ཤེས་སམ། བཅོམ་ལྡན་འདས་ཀུན་འཚལ་ལགས་སོ། །ཀཽ་ཎྜི་ནྱ་ཁྱོད་ཀྱིས་ཀུན་ཤེས་སམ་ཀུན་ཤེས་སམ། བདེ་བར་གཤེགས་པ་ཀུན་འཚལ་ལགས་སོ། །"
+    ],
+    [
+     "276b.3",
+     "ཀུན་འཚལ་ལགས་སོ། །ཚེ་དང་ལྡན་པ་ཀཽ་ཎྜི་ནྱས་ཆོས་ཀུན་ཤེས་པས་དེའི་ཕྱིར་ཚེ་དང་ལྡན་པ་ཀཽཎྜི་ནྱ་ཀུན་ཤེས་ཀཽཎྜི་ནྱ་ཞེས་ཚིག་བླ་དགས་སུ་བཏགས་སོ། །ཚེ་དང་ལྡན་པ་ཀཽ་ཎྜི་ནྱས་ཆོས་ཀུན་ཤེས་སོ་ཞེས་ས་བླའི་གནོད་སྦྱིན་རྣམས་སྒྲ་སྒྲོགས་པར་བྱེད་དེ། གྲོགས་པོ་དག་བཅོམ་"
+    ],
+    [
+     "276b.4",
+     "ལྡན་འདས་ཀྱིས་བཱ་རཱ་ཎ་སཱིར་དྲང་སྲོང་སྨྲ་བའི་རི་དགས་ཀྱི་ནགས་སུ་ལན་གསུམ་དུ་བཟླས་ཏེ་རྣམ་པ་བཅུ་གཉིས་སུ་ཆོས་ཀྱི་འཁོར་ལོ་ཆོས་དང་ལྡན་པ་དགེ་སྦྱོང་ངམ་བྲམ་ཟེའམ། ལྷའམ་བདུད་དམ་ཚངས་པའམ་སུས་ཀྱང་འཇིག་རྟེན་དུ་ཆོས་དང་འཐུན་པར་མ་བསྐོར་བ།"
+    ],
+    [
+     "276b.5",
+     "སྐྱེ་བོ་མང་པོ་ལ་ཕན་པ་དང་། སྐྱེ་བོ་མང་པོ་ལ་བདེ་བ་དང་། འཇིག་རྟེན་ལ་སྙིང་བརྩེ་བ་དང་། ལྷ་དང་མི་རྣམས་ཀྱི་དོན་དང་ཕན་པ་དང་བདེ་བའི་ཕྱིར་བསྐོར་བས་ལྷའི་རིས་མངོན་པར་འཕེལ་ཞིང་ལྷ་མ་ཡིན་གྱི་རིས་ཡོངས་སུ་ཉམས་སོ་ཞེས་དབྱངས་བསྒྲགས་སོ། །ས་བླའི་"
+    ],
+    [
+     "276b.6",
+     "གནོད་སྦྱིན་རྣམས་ཀྱིས་སྒྲ་ཐོས་ནས་ནམ་མཁའ་ལ་རྒྱུ་བའི་གནོད་སྦྱིན་དང་རྒྱལ་ཆེན་བཞི་པོའི་རིས་དང་སུམ་ཅུ་རྩ་གསུམ་པའི་ལྷ་རྣམས་དང་། འཐབ་བྲལ་དང་། དགའ་ལྡན་དང་། འཕྲུལ་དགའ་དང་། གཞན་འཕྲུལ་དབང་བྱེད་ཀྱི་ལྷ་རྣམས་ནས། སྐད་ཅིག་དེ་དང་ཐང་"
+    ],
+    [
+     "276b.7",
+     "ཅིག་དེ་དང་ཡུད་ཙམ་དེ་དང་སྐད་ཅིག་དང་ཐང་ཅིག་དང་ཡུད་ཙམ་དེ་ལ་ཚངས་པའི་འཇིག་རྟེན་གྱི་བར་དུ་སྒྲ་བསྒྲགས་སོ། །ཚངས་རིས་ཀྱི་ལྷ་རྣམས་ཀྱིས་ཀྱང་སྒྲ་སྒྲོགས་པར་བྱེད་དེ། གྲོགས་པོ་དག་བཅོམ་ལྡན་འདས་ཀྱིས་བཱ་རཱ་ཎ་སཱིར་དྲང་སྲོང་སྨྲ་བའི་རི་དགས་ཀྱི་ནགས་"
+    ],
+    [
+     "277a.1",
+     "སུ་ལན་གསུམ་དུ་བཟླས་ཏེ་རྣམ་པ་བཅུ་གཉིས་ཀྱི་ཆོས་ཀྱི་འཁོར་ལོ་ཆོས་དང་ལྡན་པ་དགེ་སྦྱོང་ངམ་བྲམ་ཟེ་འམ་ལྷ་འམ་བདུད་དམ་ཚངས་པའམ་སུས་ཀྱང་འཇིག་རྟེན་དུ་ཆོས་དང་འཐུན་པར་འགའ་ཡང་མ་བསྐོར་བ། སྐྱེ་བོ་མང་པོ་ལ་ཕན་པ་དང་། སྐྱེ་བོ་"
+    ],
+    [
+     "277a.2",
+     "མང་པོ་ལ་བདེ་བ་དང་། འཇིག་རྟེན་ལ་སྙིང་བརྩེ་བ་དང་། ལྷ་དང་མི་རྣམས་ཀྱི་དོན་དང་ཕན་པ་དང་བདེ་བའི་ཕྱིར་བསྐོར་བས་ལྷའི་རིས་མངོན་པར་འཕེལ་ཞིང་ལྷ་མ་ཡིན་གྱི་རིས་ཡོངས་སུ་ཉམས་སོ་ཞེས་དབྱངས་བསྒྲགས་སོ། །བཅོམ་ལྡན་འདས་ཀྱིས་བཱ་རཱ་ཎ་སཱིར་དྲང་སྲོང་"
+    ],
+    [
+     "277a.3",
+     "སྨྲ་བའི་རི་དགས་ཀྱི་ནགས་སུ་ལན་གསུམ་དུ་བཟླས་ཏེ། རྣམ་པ་བཅུ་གཉིས་སུ་ཆོས་ཀྱི་འཁོར་ལོ་ཆོས་དང་ལྡན་པ་བསྐོར་བས། དེའི་ཕྱིར་ཆོས་ཀྱི་རྣམ་གྲངས་འདི་ལ་ཆོས་ཀྱི་འཁོར་ལོ་བསྐོར་བ་ཞེས་ཚིག་བླ་དགས་སུ་བཏགས་སོ། །ཆོས་ཀྱི་"
+    ],
+    [
+     "277a.4",
+     "འཁོར་ལོའི་མདོ་རྫོགས་སོ།།"
+    ]
+   ]
+  }
+ ]
+}

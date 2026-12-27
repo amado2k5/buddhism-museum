@@ -1,0 +1,346 @@
+{
+ "about": "Pleiades records with a point that the scout marked for Buddhism. The descriptions of Pleiades are left out on purpose.",
+ "licence": "CC BY 3.0",
+ "source_url": "https://pleiades.stoa.org/downloads",
+ "places": [
+  {
+   "sought": "Taxila",
+   "pleiades_id": "60083",
+   "title": "Taxila",
+   "uri": "https://pleiades.stoa.org/places/60083",
+   "latitude": 33.745685,
+   "longitude": 72.815207,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "names": [
+    {
+     "nameAttested": "Τάξιλα",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Taxila",
+     "timePeriods": "HRL",
+     "title": "Taxila"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "la",
+     "nameTransliterated": "Taxilae",
+     "timePeriods": "RL",
+     "title": "Taxilae"
+    }
+   ]
+  },
+  {
+   "sought": "Mathura",
+   "pleiades_id": "59931",
+   "title": "Methora",
+   "uri": "https://pleiades.stoa.org/places/59931",
+   "latitude": 27.483527,
+   "longitude": 77.678846,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "names": [
+    {
+     "nameAttested": "Methora",
+     "nameLanguage": "la",
+     "nameTransliterated": "Methora",
+     "timePeriods": "HR",
+     "title": "Methora"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Modoura",
+     "timePeriods": "R",
+     "title": "Modoura"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Methorgum",
+     "timePeriods": "R",
+     "title": "Methorgum"
+    },
+    {
+     "nameAttested": "Methorcum",
+     "nameLanguage": "la",
+     "nameTransliterated": "Methorcum",
+     "timePeriods": "R",
+     "title": "Methorcum"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "hi",
+     "nameTransliterated": "Mathurā, Mathura",
+     "timePeriods": "M",
+     "title": "Mathurā"
+    }
+   ]
+  },
+  {
+   "sought": "Kanchipuram",
+   "pleiades_id": "839190400",
+   "title": "Kanchipuram",
+   "uri": "https://pleiades.stoa.org/places/839190400",
+   "latitude": 12.836393,
+   "longitude": 79.7053304,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, settlement-modern",
+   "names": [
+    {
+     "nameAttested": "காஞ்சிபுரம்",
+     "nameLanguage": "ta",
+     "nameTransliterated": "Kanchipuram, Kāñcipuram",
+     "timePeriods": "T",
+     "title": "Kanchipuram"
+    }
+   ]
+  },
+  {
+   "sought": "Madurai",
+   "pleiades_id": "50138",
+   "title": "Modoura",
+   "uri": "https://pleiades.stoa.org/places/50138",
+   "latitude": 9.90839,
+   "longitude": 78.122503,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Modoura",
+     "timePeriods": "R",
+     "title": "Modoura"
+    }
+   ]
+  },
+  {
+   "sought": "Ujjain",
+   "pleiades_id": "59972",
+   "title": "Ozene",
+   "uri": "https://pleiades.stoa.org/places/59972",
+   "latitude": 23.177194,
+   "longitude": 75.782933,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "names": [
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Ozene",
+     "timePeriods": "R",
+     "title": "Ozene"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Ozoamis",
+     "timePeriods": "R",
+     "title": "Ozoamis"
+    }
+   ]
+  },
+  {
+   "sought": "Pataliputra",
+   "pleiades_id": "59978",
+   "title": "Palibothra",
+   "uri": "https://pleiades.stoa.org/places/59978",
+   "latitude": 25.614443,
+   "longitude": 85.13502,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "names": [
+    {
+     "nameAttested": "Παλίβοθρα",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Palibothra",
+     "timePeriods": "HRL",
+     "title": "Palibothra"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Palimbothra",
+     "timePeriods": "H",
+     "title": "Palimbothra"
+    },
+    {
+     "nameAttested": "Palibotra",
+     "nameLanguage": "la",
+     "nameTransliterated": "Palibotra",
+     "timePeriods": "L",
+     "title": "Palibotra"
+    }
+   ]
+  },
+  {
+   "sought": "Bodh Gaya",
+   "pleiades_id": "963537714",
+   "title": "Bodhgaya",
+   "uri": "https://pleiades.stoa.org/places/963537714",
+   "latitude": 24.6991876409,
+   "longitude": 84.987942031,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement",
+   "names": [
+    {
+     "nameAttested": "बोधगया",
+     "nameLanguage": "hi",
+     "nameTransliterated": "Buddh Gaya, Bōdh Gayā, Buddhi Gaya, Bodhgaya",
+     "timePeriods": "M",
+     "title": "Buddh Gaya"
+    }
+   ]
+  },
+  {
+   "sought": "Anuradhapura",
+   "pleiades_id": "49863",
+   "title": "Anurādhapura",
+   "uri": "https://pleiades.stoa.org/places/49863",
+   "latitude": 8.32444,
+   "longitude": 80.4127603,
+   "locationPrecision": "precise",
+   "featureTypes": "settlement, settlement-modern",
+   "names": [
+    {
+     "nameAttested": "᾽Ανουρόγραμμον Βασίλεον",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Anourogrammon Basileion",
+     "timePeriods": "R",
+     "title": "Anourogrammon Basileion"
+    },
+    {
+     "nameAttested": "Palaesimundum",
+     "nameLanguage": "la",
+     "nameTransliterated": "Palaesimundum",
+     "timePeriods": "R",
+     "title": "Palaesimundum"
+    },
+    {
+     "nameAttested": "Anurādhapura",
+     "nameLanguage": "en",
+     "nameTransliterated": "Anurādhapura, Anuradhapura",
+     "timePeriods": "TT",
+     "title": "Anurādhapura"
+    },
+    {
+     "nameAttested": "අනුරාධපුරය",
+     "nameLanguage": "si",
+     "nameTransliterated": "Anurādhapura, Anuradhapura",
+     "timePeriods": "T",
+     "title": "Anurādhapura"
+    },
+    {
+     "nameAttested": "அனுராதபுரம்",
+     "nameLanguage": "ta",
+     "nameTransliterated": "Aṉurātapuram",
+     "timePeriods": "T",
+     "title": "Aṉurātapuram"
+    }
+   ]
+  },
+  {
+   "sought": "Bamiyan",
+   "pleiades_id": "60476",
+   "title": "Cartana/Karnasa/Tetrogonis",
+   "uri": "https://pleiades.stoa.org/places/60476",
+   "latitude": 34.8223804,
+   "longitude": 67.8368338,
+   "locationPrecision": "precise",
+   "featureTypes": "unlocated, settlement, settlement-modern",
+   "names": [
+    {
+     "nameAttested": "Cartana",
+     "nameLanguage": "la",
+     "nameTransliterated": "Cartana",
+     "timePeriods": "R",
+     "title": "Cartana"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Karnasa",
+     "timePeriods": "R",
+     "title": "Karnasa"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Tetrogonis",
+     "timePeriods": "R",
+     "title": "Tetrogonis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "grc",
+     "nameTransliterated": "Tetragōnis, Tetragonis, Tetrogonis",
+     "timePeriods": "H",
+     "title": "Tetragōnis"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "fa",
+     "nameTransliterated": "Šahr-e Ġolġole, Shar-i-Gholghola, Shahr-e Gholghole",
+     "timePeriods": "M",
+     "title": "Šahr-e Ġolġole"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Sahr-e Golġole",
+     "timePeriods": "M",
+     "title": "Sahr-e Golġole"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "ka",
+     "nameTransliterated": "Cartana",
+     "timePeriods": "HR",
+     "title": "Cartana"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Bāmiyān",
+     "timePeriods": "1IMSL",
+     "title": "Bāmiyān"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "fa",
+     "nameTransliterated": "Bāmyān, Bamyan, Bamiyan, Bamian",
+     "timePeriods": "1HRLSKIMLM",
+     "title": "Bāmyān"
+    },
+    {
+     "nameAttested": "",
+     "nameLanguage": "",
+     "nameTransliterated": "Bamyan",
+     "timePeriods": "",
+     "title": "Bamyan"
+    }
+   ],
+   "scout_note": "60476 (Cartana/Karnasa/Tetrogonis) carries the attested name Bamiyan and is unlocated-type in part: a person checks which record to use; 122728089 is the monument of the Buddhas"
+  },
+  {
+   "sought": "Bamiyan",
+   "pleiades_id": "122728089",
+   "title": "Buddhas of Bamyan",
+   "uri": "https://pleiades.stoa.org/places/122728089",
+   "latitude": 34.831944,
+   "longitude": 67.826667,
+   "locationPrecision": "precise",
+   "featureTypes": "monument",
+   "names": [
+    {
+     "nameAttested": "Buddhas of Bamiyan",
+     "nameLanguage": "en",
+     "nameTransliterated": "Buddhas of Bamiyan",
+     "timePeriods": "T",
+     "title": "Buddhas of Bamiyan"
+    }
+   ],
+   "scout_note": "60476 (Cartana/Karnasa/Tetrogonis) carries the attested name Bamiyan and is unlocated-type in part: a person checks which record to use; 122728089 is the monument of the Buddhas"
+  }
+ ]
+}
