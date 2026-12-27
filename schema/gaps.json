@@ -1,5 +1,745 @@
 {
- "about": "The subjects that the museum must hold: the list is still to be written.",
+ "about": "The subjects that the museum must hold. \"wanted\" is the must-have list of the ground work, word for word: subjects to look for, and no claim of the museum. A row gets the ids of its records in \"has\", or a reason in \"left\".",
  "subjects": [],
- "left": []
+ "left": [],
+ "wanted": [
+  {
+   "id": "family/theravada",
+   "under": "Families",
+   "name": "Theravada"
+  },
+  {
+   "id": "family/theravada/sri-lanka-siyam-amarapura-and-ramanna-fraternities",
+   "under": "Theravada",
+   "name": "Sri Lanka: Siyam, Amarapura and Ramanna fraternities"
+  },
+  {
+   "id": "family/theravada/myanmar-and-its-nikayas",
+   "under": "Theravada",
+   "name": "Myanmar and its nikayas"
+  },
+  {
+   "id": "family/theravada/thailand-maha-nikaya-and-thammayut-the-forest",
+   "under": "Theravada",
+   "name": "Thailand: Maha Nikaya and Thammayut, the forest tradition"
+  },
+  {
+   "id": "family/theravada/laos",
+   "under": "Theravada",
+   "name": "Laos"
+  },
+  {
+   "id": "family/theravada/cambodia-its-destruction-and-return",
+   "under": "Theravada",
+   "name": "Cambodia, its destruction and return"
+  },
+  {
+   "id": "family/theravada/dai-of-yunnan",
+   "under": "Theravada",
+   "name": "Dai of Yunnan"
+  },
+  {
+   "id": "family/theravada/chittagong-and-the-barua",
+   "under": "Theravada",
+   "name": "Chittagong and the Barua"
+  },
+  {
+   "id": "family/theravada/khmer-krom-of-vietnam",
+   "under": "Theravada",
+   "name": "Khmer Krom of Vietnam"
+  },
+  {
+   "id": "family/chinese-traditions",
+   "under": "Families",
+   "name": "Chinese traditions"
+  },
+  {
+   "id": "family/chinese-traditions/chan",
+   "under": "Chinese traditions",
+   "name": "Chan"
+  },
+  {
+   "id": "family/chinese-traditions/pure-land",
+   "under": "Chinese traditions",
+   "name": "Pure Land"
+  },
+  {
+   "id": "family/chinese-traditions/tiantai",
+   "under": "Chinese traditions",
+   "name": "Tiantai"
+  },
+  {
+   "id": "family/chinese-traditions/huayan",
+   "under": "Chinese traditions",
+   "name": "Huayan"
+  },
+  {
+   "id": "family/chinese-traditions/vinaya",
+   "under": "Chinese traditions",
+   "name": "Vinaya"
+  },
+  {
+   "id": "family/chinese-traditions/the-modern-orders-of-taiwan-tzu-chi",
+   "under": "Chinese traditions",
+   "name": "the modern orders of Taiwan (Tzu Chi, Fo Guang Shan, Dharma Drum)"
+  },
+  {
+   "id": "family/chinese-traditions/hong-kong-and-the-overseas-chinese",
+   "under": "Chinese traditions",
+   "name": "Hong Kong and the overseas Chinese"
+  },
+  {
+   "id": "family/japanese-traditions",
+   "under": "Families",
+   "name": "Japanese traditions"
+  },
+  {
+   "id": "family/japanese-traditions/tendai",
+   "under": "Japanese traditions",
+   "name": "Tendai"
+  },
+  {
+   "id": "family/japanese-traditions/shingon",
+   "under": "Japanese traditions",
+   "name": "Shingon"
+  },
+  {
+   "id": "family/japanese-traditions/jodo-and-jodo-shin",
+   "under": "Japanese traditions",
+   "name": "Jodo and Jodo Shin"
+  },
+  {
+   "id": "family/japanese-traditions/rinzai-soto-and-obaku-zen",
+   "under": "Japanese traditions",
+   "name": "Rinzai, Soto and Obaku Zen"
+  },
+  {
+   "id": "family/japanese-traditions/nichiren-schools",
+   "under": "Japanese traditions",
+   "name": "Nichiren schools"
+  },
+  {
+   "id": "family/japanese-traditions/shugendo-as-neighbour",
+   "under": "Japanese traditions",
+   "name": "Shugendo as neighbour"
+  },
+  {
+   "id": "family/japanese-traditions/lay-movements-soka-gakkai-rissho-kosei-kai",
+   "under": "Japanese traditions",
+   "name": "lay movements: Soka Gakkai, Rissho Kosei-kai and others, in their own words and their critics'"
+  },
+  {
+   "id": "family/korean-traditions",
+   "under": "Families",
+   "name": "Korean traditions"
+  },
+  {
+   "id": "family/korean-traditions/jogye-and-taego-orders",
+   "under": "Korean traditions",
+   "name": "Jogye and Taego orders"
+  },
+  {
+   "id": "family/korean-traditions/won-buddhism-membership-described-in-its-own",
+   "under": "Korean traditions",
+   "name": "Won Buddhism (membership described in its own words)"
+  },
+  {
+   "id": "family/vietnamese-traditions",
+   "under": "Families",
+   "name": "Vietnamese traditions"
+  },
+  {
+   "id": "family/vietnamese-traditions/thien-and-pure-land",
+   "under": "Vietnamese traditions",
+   "name": "Thien and Pure Land"
+  },
+  {
+   "id": "family/vietnamese-traditions/plum-village-and-engaged-buddhism",
+   "under": "Vietnamese traditions",
+   "name": "Plum Village and Engaged Buddhism"
+  },
+  {
+   "id": "family/vietnamese-traditions/hoa-hao-membership-disputed",
+   "under": "Vietnamese traditions",
+   "name": "Hoa Hao (membership disputed)"
+  },
+  {
+   "id": "family/tibetan-traditions",
+   "under": "Families",
+   "name": "Tibetan traditions"
+  },
+  {
+   "id": "family/tibetan-traditions/nyingma",
+   "under": "Tibetan traditions",
+   "name": "Nyingma"
+  },
+  {
+   "id": "family/tibetan-traditions/kagyu",
+   "under": "Tibetan traditions",
+   "name": "Kagyu"
+  },
+  {
+   "id": "family/tibetan-traditions/sakya",
+   "under": "Tibetan traditions",
+   "name": "Sakya"
+  },
+  {
+   "id": "family/tibetan-traditions/gelug",
+   "under": "Tibetan traditions",
+   "name": "Gelug"
+  },
+  {
+   "id": "family/tibetan-traditions/jonang",
+   "under": "Tibetan traditions",
+   "name": "Jonang"
+  },
+  {
+   "id": "family/tibetan-traditions/bon-its-own-account-of-itself-and",
+   "under": "Tibetan traditions",
+   "name": "Bon (its own account of itself, and the Buddhist one)"
+  },
+  {
+   "id": "family/tibetan-traditions/rime",
+   "under": "Tibetan traditions",
+   "name": "Rime"
+  },
+  {
+   "id": "family/the-himalaya-and-mongolia",
+   "under": "Families",
+   "name": "The Himalaya and Mongolia"
+  },
+  {
+   "id": "family/the-himalaya-and-mongolia/bhutan",
+   "under": "The Himalaya and Mongolia",
+   "name": "Bhutan"
+  },
+  {
+   "id": "family/the-himalaya-and-mongolia/ladakh-sikkim-spiti",
+   "under": "The Himalaya and Mongolia",
+   "name": "Ladakh, Sikkim, Spiti"
+  },
+  {
+   "id": "family/the-himalaya-and-mongolia/sherpa-and-tamang",
+   "under": "The Himalaya and Mongolia",
+   "name": "Sherpa and Tamang"
+  },
+  {
+   "id": "family/the-himalaya-and-mongolia/mongolia-its-destruction-and-return",
+   "under": "The Himalaya and Mongolia",
+   "name": "Mongolia, its destruction and return"
+  },
+  {
+   "id": "family/the-himalaya-and-mongolia/buryatia-kalmykia-tuva",
+   "under": "The Himalaya and Mongolia",
+   "name": "Buryatia, Kalmykia, Tuva"
+  },
+  {
+   "id": "family/newar-buddhism",
+   "under": "Families",
+   "name": "Newar Buddhism",
+   "has": [
+    "tradition/newar-buddhism"
+   ]
+  },
+  {
+   "id": "family/newar-buddhism/the-sanskrit-tradition-of-the-kathmandu-valley",
+   "under": "Newar Buddhism",
+   "name": "the Sanskrit tradition of the Kathmandu valley, its vihara and its priests"
+  },
+  {
+   "id": "family/india-old-and-new",
+   "under": "Families",
+   "name": "India, old and new"
+  },
+  {
+   "id": "family/india-old-and-new/the-early-schools-sthavira-mahasanghika-sarvastivada-dharmaguptaka",
+   "under": "India, old and new",
+   "name": "the early schools (Sthavira, Mahasanghika, Sarvastivada, Dharmaguptaka and others)"
+  },
+  {
+   "id": "family/india-old-and-new/nalanda-vikramashila",
+   "under": "India, old and new",
+   "name": "Nalanda, Vikramashila"
+  },
+  {
+   "id": "family/india-old-and-new/ambedkar-and-the-navayana",
+   "under": "India, old and new",
+   "name": "Ambedkar and the Navayana"
+  },
+  {
+   "id": "family/india-old-and-new/indian-theravada-revival",
+   "under": "India, old and new",
+   "name": "Indian Theravada revival"
+  },
+  {
+   "id": "family/lands-where-it-was-and-is-no",
+   "under": "Families",
+   "name": "Lands where it was and is no more"
+  },
+  {
+   "id": "family/lands-where-it-was-and-is-no/gandhara-and-bactria",
+   "under": "Lands where it was and is no more",
+   "name": "Gandhara and Bactria"
+  },
+  {
+   "id": "family/lands-where-it-was-and-is-no/khotan-kucha-turfan-dunhuang",
+   "under": "Lands where it was and is no more",
+   "name": "Khotan, Kucha, Turfan, Dunhuang"
+  },
+  {
+   "id": "family/lands-where-it-was-and-is-no/the-maldives",
+   "under": "Lands where it was and is no more",
+   "name": "the Maldives"
+  },
+  {
+   "id": "family/lands-where-it-was-and-is-no/java-and-sumatra-srivijaya-borobudur-with-the",
+   "under": "Lands where it was and is no more",
+   "name": "Java and Sumatra (Srivijaya, Borobudur) with the small community of today"
+  },
+  {
+   "id": "family/lands-where-it-was-and-is-no/champa",
+   "under": "Lands where it was and is no more",
+   "name": "Champa"
+  },
+  {
+   "id": "family/nuns-and-laywomen",
+   "under": "Families",
+   "name": "Nuns and laywomen"
+  },
+  {
+   "id": "family/nuns-and-laywomen/mahapajapati-and-the-therigatha-as-texts-tell",
+   "under": "Nuns and laywomen",
+   "name": "Mahapajapati and the Therigatha as texts tell of them"
+  },
+  {
+   "id": "family/nuns-and-laywomen/bhikkhuni-lineages-and-their-revival-each-side",
+   "under": "Nuns and laywomen",
+   "name": "bhikkhuni lineages and their revival, each side in its own words"
+  },
+  {
+   "id": "family/nuns-and-laywomen/mae-chi-thilashin-dasa-sil-mata",
+   "under": "Nuns and laywomen",
+   "name": "mae chi, thilashin, dasa sil mata"
+  },
+  {
+   "id": "family/nuns-and-laywomen/tibetan-nuns",
+   "under": "Nuns and laywomen",
+   "name": "Tibetan nuns"
+  },
+  {
+   "id": "family/the-global-west-and-new-communities",
+   "under": "Families",
+   "name": "The global West and new communities"
+  },
+  {
+   "id": "family/the-global-west-and-new-communities/asian-migrants-temples-in-america-australia-europe",
+   "under": "The global West and new communities",
+   "name": "Asian migrants' temples in America, Australia, Europe"
+  },
+  {
+   "id": "family/the-global-west-and-new-communities/convert-communities-zen-insight-meditation-tibetan-centres",
+   "under": "The global West and new communities",
+   "name": "convert communities: Zen, insight meditation, Tibetan centres, Triratna"
+  },
+  {
+   "id": "family/the-global-west-and-new-communities/secular-mindfulness-and-its-critics",
+   "under": "The global West and new communities",
+   "name": "secular mindfulness and its critics"
+  },
+  {
+   "id": "family/the-global-west-and-new-communities/africa-and-latin-america",
+   "under": "The global West and new communities",
+   "name": "Africa and Latin America"
+  },
+  {
+   "id": "family/membership-disputed",
+   "under": "Families",
+   "name": "Membership disputed"
+  },
+  {
+   "id": "family/membership-disputed/new-movements-of-east-asia-that-call",
+   "under": "Membership disputed",
+   "name": "new movements of East Asia that call themselves Buddhist, and who disagrees"
+  },
+  {
+   "id": "family/membership-disputed/new-kadampa",
+   "under": "Membership disputed",
+   "name": "New Kadampa"
+  },
+  {
+   "id": "axis/time/the-buddha-the-traditions-account-and-what",
+   "under": "Time",
+   "name": "the Buddha: the traditions' account and what scholars can date, with the rival dates"
+  },
+  {
+   "id": "axis/time/the-councils-as-the-traditions-tell-them",
+   "under": "Time",
+   "name": "the councils as the traditions tell them"
+  },
+  {
+   "id": "axis/time/ashoka",
+   "under": "Time",
+   "name": "Ashoka"
+  },
+  {
+   "id": "axis/time/gandhara-and-the-first-images",
+   "under": "Time",
+   "name": "Gandhara and the first images"
+  },
+  {
+   "id": "axis/time/mahayana-sutras",
+   "under": "Time",
+   "name": "Mahayana sutras"
+  },
+  {
+   "id": "axis/time/central-asia-and-the-road-to-china",
+   "under": "Time",
+   "name": "Central Asia and the road to China"
+  },
+  {
+   "id": "axis/time/xuanzang-yijing-faxian-and-their-women-contemporaries",
+   "under": "Time",
+   "name": "Xuanzang, Yijing, Faxian and their women contemporaries"
+  },
+  {
+   "id": "axis/time/the-age-of-nalanda",
+   "under": "Time",
+   "name": "the age of Nalanda"
+  },
+  {
+   "id": "axis/time/tibets-first-and-second-spreading",
+   "under": "Time",
+   "name": "Tibet's first and second spreading"
+  },
+  {
+   "id": "axis/time/angkor-and-pagan",
+   "under": "Time",
+   "name": "Angkor and Pagan"
+  },
+  {
+   "id": "axis/time/its-end-in-much-of-india-labelled",
+   "under": "Time",
+   "name": "its end in much of India (labelled explanations)"
+  },
+  {
+   "id": "axis/time/kamakura-japan",
+   "under": "Time",
+   "name": "Kamakura Japan"
+  },
+  {
+   "id": "axis/time/reform-under-colonial-rule",
+   "under": "Time",
+   "name": "reform under colonial rule"
+  },
+  {
+   "id": "axis/time/meiji-persecution-war-and-zen",
+   "under": "Time",
+   "name": "Meiji persecution, war and Zen"
+  },
+  {
+   "id": "axis/time/revolutions-china-mongolia-cambodia-tibet",
+   "under": "Time",
+   "name": "revolutions: China, Mongolia, Cambodia, Tibet"
+  },
+  {
+   "id": "axis/time/exile-and-spreading",
+   "under": "Time",
+   "name": "exile and spreading"
+  },
+  {
+   "id": "axis/time/today",
+   "under": "Time",
+   "name": "today"
+  },
+  {
+   "id": "axis/regions/the-ganges-plain-and-lumbini",
+   "under": "Regions",
+   "name": "the Ganges plain and Lumbini"
+  },
+  {
+   "id": "axis/regions/gandhara-swat-bamiyan",
+   "under": "Regions",
+   "name": "Gandhara, Swat, Bamiyan"
+  },
+  {
+   "id": "axis/regions/the-deccan-caves",
+   "under": "Regions",
+   "name": "the Deccan caves"
+  },
+  {
+   "id": "axis/regions/sri-lanka",
+   "under": "Regions",
+   "name": "Sri Lanka"
+  },
+  {
+   "id": "axis/regions/myanmar",
+   "under": "Regions",
+   "name": "Myanmar"
+  },
+  {
+   "id": "axis/regions/thailand-laos-cambodia",
+   "under": "Regions",
+   "name": "Thailand, Laos, Cambodia"
+  },
+  {
+   "id": "axis/regions/vietnam",
+   "under": "Regions",
+   "name": "Vietnam"
+  },
+  {
+   "id": "axis/regions/indonesia-and-malaysia",
+   "under": "Regions",
+   "name": "Indonesia and Malaysia"
+  },
+  {
+   "id": "axis/regions/xinjiang-and-dunhuang",
+   "under": "Regions",
+   "name": "Xinjiang and Dunhuang"
+  },
+  {
+   "id": "axis/regions/china-and-taiwan",
+   "under": "Regions",
+   "name": "China and Taiwan"
+  },
+  {
+   "id": "axis/regions/korea",
+   "under": "Regions",
+   "name": "Korea"
+  },
+  {
+   "id": "axis/regions/japan",
+   "under": "Regions",
+   "name": "Japan"
+  },
+  {
+   "id": "axis/regions/tibet-and-the-himalaya",
+   "under": "Regions",
+   "name": "Tibet and the Himalaya"
+  },
+  {
+   "id": "axis/regions/mongolia-and-russia",
+   "under": "Regions",
+   "name": "Mongolia and Russia"
+  },
+  {
+   "id": "axis/regions/the-americas-europe-africa-australia",
+   "under": "Regions",
+   "name": "the Americas, Europe, Africa, Australia"
+  },
+  {
+   "id": "axis/texts/the-pali-canon-and-commentaries-by-sutta",
+   "under": "Texts",
+   "name": "the Pali Canon and commentaries, by sutta number"
+  },
+  {
+   "id": "axis/texts/the-chinese-canon-by-taisho-number",
+   "under": "Texts",
+   "name": "the Chinese canon, by Taisho number"
+  },
+  {
+   "id": "axis/texts/kangyur-and-tengyur-by-tohoku-number",
+   "under": "Texts",
+   "name": "Kangyur and Tengyur, by Tohoku number"
+  },
+  {
+   "id": "axis/texts/gandhari-and-sanskrit-manuscripts",
+   "under": "Texts",
+   "name": "Gandhari and Sanskrit manuscripts"
+  },
+  {
+   "id": "axis/texts/agamas-beside-nikayas",
+   "under": "Texts",
+   "name": "Agamas beside Nikayas"
+  },
+  {
+   "id": "axis/texts/vinayas-of-the-schools",
+   "under": "Texts",
+   "name": "Vinayas of the schools"
+  },
+  {
+   "id": "axis/texts/lotus-heart-diamond-pure-land-avatamsaka-lankavatara",
+   "under": "Texts",
+   "name": "Lotus, Heart, Diamond, Pure Land, Avatamsaka, Lankavatara"
+  },
+  {
+   "id": "axis/texts/nagarjuna-vasubandhu-asanga-dignaga-dharmakirti-buddhaghosa-shantideva",
+   "under": "Texts",
+   "name": "Nagarjuna, Vasubandhu, Asanga, Dignaga, Dharmakirti, Buddhaghosa, Shantideva"
+  },
+  {
+   "id": "axis/texts/chan-and-zen-records-koans",
+   "under": "Texts",
+   "name": "Chan and Zen records, koans"
+  },
+  {
+   "id": "axis/texts/tantras",
+   "under": "Texts",
+   "name": "tantras"
+  },
+  {
+   "id": "axis/texts/jataka",
+   "under": "Texts",
+   "name": "Jataka"
+  },
+  {
+   "id": "axis/texts/poems-of-the-nuns-milarepa-yeshe-tsogyal",
+   "under": "Texts",
+   "name": "poems of the nuns, Milarepa, Yeshe Tsogyal, women masters"
+  },
+  {
+   "id": "axis/texts/printing-from-the-diamond-sutra-of-dunhuang",
+   "under": "Texts",
+   "name": "printing: from the Diamond Sutra of Dunhuang to the Tripitaka Koreana"
+  },
+  {
+   "id": "axis/texts/modern-writers",
+   "under": "Texts",
+   "name": "modern writers"
+  },
+  {
+   "id": "axis/practice/refuge-and-precepts",
+   "under": "Practice",
+   "name": "refuge and precepts"
+  },
+  {
+   "id": "axis/practice/ordination-the-rains-retreat-kathina-alms",
+   "under": "Practice",
+   "name": "ordination, the rains retreat, kathina, alms"
+  },
+  {
+   "id": "axis/practice/meditation-in-its-many-schools",
+   "under": "Practice",
+   "name": "meditation in its many schools"
+  },
+  {
+   "id": "axis/practice/chanting-nembutsu-daimoku-mantra",
+   "under": "Practice",
+   "name": "chanting, nembutsu, daimoku, mantra"
+  },
+  {
+   "id": "axis/practice/merit-offerings-release-of-animals",
+   "under": "Practice",
+   "name": "merit, offerings, release of animals"
+  },
+  {
+   "id": "axis/practice/vesak-uposatha-losar-songkran-obon-ullambana-lhabab",
+   "under": "Practice",
+   "name": "Vesak, Uposatha, Losar, Songkran, Obon, Ullambana, Lhabab Duchen"
+  },
+  {
+   "id": "axis/practice/the-calendars-and-their-computation",
+   "under": "Practice",
+   "name": "the calendars and their computation"
+  },
+  {
+   "id": "axis/practice/funerals-relics-memorial-rites",
+   "under": "Practice",
+   "name": "funerals, relics, memorial rites"
+  },
+  {
+   "id": "axis/practice/pilgrimage-the-four-places-the-shikoku-88",
+   "under": "Practice",
+   "name": "pilgrimage: the four places, the Shikoku 88, Kailash, Wutai, Adam's Peak"
+  },
+  {
+   "id": "axis/practice/food-tea-gardens",
+   "under": "Practice",
+   "name": "food, tea, gardens"
+  },
+  {
+   "id": "axis/arts/stupa-pagoda-chorten-cave-temple-vihara-wat",
+   "under": "Arts",
+   "name": "stupa, pagoda, chorten, cave temple, vihara, wat, dzong"
+  },
+  {
+   "id": "axis/arts/the-image-of-the-buddha-from-sign",
+   "under": "Arts",
+   "name": "the image of the Buddha from sign to figure"
+  },
+  {
+   "id": "axis/arts/ajanta-dunhuang-bagan-borobudur-sokkuram",
+   "under": "Arts",
+   "name": "Ajanta, Dunhuang, Bagan, Borobudur, Sokkuram"
+  },
+  {
+   "id": "axis/arts/thangka-and-mandala-with-what-is-shown",
+   "under": "Arts",
+   "name": "thangka and mandala, with what is shown only to initiates"
+  },
+  {
+   "id": "axis/arts/calligraphy-ink-painting-prints",
+   "under": "Arts",
+   "name": "calligraphy, ink painting, prints"
+  },
+  {
+   "id": "axis/arts/chant-of-all-the-traditions-cham-butoh",
+   "under": "Arts",
+   "name": "chant of all the traditions, cham, butoh and new music"
+  },
+  {
+   "id": "axis/arts/robes-manuscripts-on-palm-leaf-and-birch",
+   "under": "Arts",
+   "name": "robes, manuscripts on palm leaf and birch bark"
+  },
+  {
+   "id": "axis/life/monks-and-nuns-novices-children-laywomen-and",
+   "under": "Life",
+   "name": "monks and nuns, novices, children, laywomen and laymen, food, work, money, death, Buddhists as minorities"
+  },
+  {
+   "id": "axis/hard-subjects/the-rohingya-in-myanmar-labelled-perspectives-established",
+   "under": "Hard subjects",
+   "name": "the Rohingya in Myanmar: labelled perspectives; established crimes as facts"
+  },
+  {
+   "id": "axis/hard-subjects/sri-lankas-civil-war-and-monks-in",
+   "under": "Hard subjects",
+   "name": "Sri Lanka's civil war and monks in politics"
+  },
+  {
+   "id": "axis/hard-subjects/tibet-and-china-each-side-labelled",
+   "under": "Hard subjects",
+   "name": "Tibet and China: each side labelled"
+  },
+  {
+   "id": "axis/hard-subjects/buddhism-and-japans-wars",
+   "under": "Hard subjects",
+   "name": "Buddhism and Japan's wars"
+  },
+  {
+   "id": "axis/hard-subjects/cambodia-under-the-khmer-rouge",
+   "under": "Hard subjects",
+   "name": "Cambodia under the Khmer Rouge"
+  },
+  {
+   "id": "axis/hard-subjects/slavery-and-serfdom-in-monastic-lands",
+   "under": "Hard subjects",
+   "name": "slavery and serfdom in monastic lands"
+  },
+  {
+   "id": "axis/hard-subjects/abuse-by-teachers",
+   "under": "Hard subjects",
+   "name": "abuse by teachers"
+  },
+  {
+   "id": "axis/hard-subjects/nuns-ordination",
+   "under": "Hard subjects",
+   "name": "nuns' ordination"
+  },
+  {
+   "id": "axis/hard-subjects/the-bamiyan-buddhas-an-armed-group",
+   "under": "Hard subjects",
+   "name": "the Bamiyan Buddhas (\"an armed group\")"
+  },
+  {
+   "id": "axis/hard-subjects/looted-sculpture-and-manuscripts",
+   "under": "Hard subjects",
+   "name": "looted sculpture and manuscripts"
+  },
+  {
+   "id": "axis/hard-subjects/bodh-gayas-management-both-sides-labelled",
+   "under": "Hard subjects",
+   "name": "Bodh Gaya's management: both sides labelled"
+  }
+ ]
 }
