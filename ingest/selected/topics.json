@@ -407,6 +407,33 @@
      "tradition/chan"
     ]
    ]
+  },
+  {
+   "id": "topic/a-tibetan-stupa-in-colorado",
+   "label": "A Tibetan stupa in Colorado",
+   "kind": "history",
+   "file": "articles/doaj/buddhist-art.jsonl",
+   "tie": "Janice Glowski describes the spread of Tibetan Buddhism after the dispersal of Tibetans in the late 1950s.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Janice Glowski, 2013, abstract of The Great Stupa of Dharmakaya: Visual Expressions of a Tibetan Teacher's Path and Lineage in the Diaspora",
+     "url": "https://doaj.org/article/5921de12c0d44fed93ee9ae9c681aaab"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "The Great Stupa of Dharmakaya in Red Feather Lakes, Colorado, is dedicated to the meditation teacher Chögyam Trungpa. Glowski reads the paintings and sculptures as a visual namtar, a life of the teacher that traces his meditation practice and lineage.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/tibetan-buddhism"
+    ]
+   ]
   }
  ]
 }
