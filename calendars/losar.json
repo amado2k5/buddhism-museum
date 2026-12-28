@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "losar",
+ "calendar": "tibetan",
+ "title": "Losar, 2026 to 2035",
+ "rule": "The table gives the first day of the first month of the Tibetan calendar in the Phugpa reckoning. The monastery of Mindrolling kept the feast on this day in 2026.",
+ "source": "source/tibcal",
+ "maker": {
+  "name": "tibcal",
+  "url": "https://github.com/dorjeduck/tibcal",
+  "terms": "MIT; run to make the table, no code copied"
+ },
+ "tested": [
+  "the calendar of the monastery of Mindrolling for 2026 and 2027: 2 days of this feast compared, 0 differ (6 days of five feasts, 0 differ)"
+ ],
+ "limits": [
+  "The Tsurphu reckoning, and the calendars of Bhutan and Mongolia, count differently. Their days are not in this table.",
+  "Only the days of the year 2026 and the New Year of 2027 could be compared with a published calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/losar",
+   "on": "2026-02-18",
+   "local": "day 1 of month 1, royal year 2153"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2027-02-07",
+   "local": "day 1 of month 1, royal year 2154"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2028-02-26",
+   "local": "day 1 of month 1, royal year 2155"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2029-02-14",
+   "local": "day 1 of month 1, royal year 2156"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2030-03-05",
+   "local": "day 1 of month 1, royal year 2157"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2031-02-22",
+   "local": "day 1 of month 1, royal year 2158"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2032-02-12",
+   "local": "day 1 of month 1, royal year 2159"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2033-03-02",
+   "local": "day 1 of month 1, royal year 2160"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2034-02-19",
+   "local": "day 1 of month 1, royal year 2161"
+  },
+  {
+   "feast": "feast/losar",
+   "on": "2035-02-09",
+   "local": "day 1 of month 1, royal year 2162"
+  }
+ ]
+}

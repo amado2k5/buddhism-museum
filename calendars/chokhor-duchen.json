@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "chokhor-duchen",
+ "calendar": "tibetan",
+ "title": "Chökhor Düchen, 2026 to 2035",
+ "rule": "The table gives the fourth day of the sixth month of the Tibetan calendar in the Phugpa reckoning. The monastery of Mindrolling kept the feast on this day in 2026.",
+ "source": "source/tibcal",
+ "maker": {
+  "name": "tibcal",
+  "url": "https://github.com/dorjeduck/tibcal",
+  "terms": "MIT; run to make the table, no code copied"
+ },
+ "tested": [
+  "the calendar of the monastery of Mindrolling for 2026 and 2027: 1 day of this feast compared, 0 differ (6 days of five feasts, 0 differ)"
+ ],
+ "limits": [
+  "The Tsurphu reckoning, and the calendars of Bhutan and Mongolia, count differently. Their days are not in this table.",
+  "Only the days of the year 2026 and the New Year of 2027 could be compared with a published calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2026-07-18",
+   "local": "day 4 of month 6, royal year 2153"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2027-08-06",
+   "local": "day 4 of month 6, royal year 2154"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2028-07-25",
+   "local": "day 4 of month 6, royal year 2155"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2029-07-15",
+   "local": "day 4 of month 6, royal year 2156"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2030-08-03",
+   "local": "day 4 of month 6, royal year 2157"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2031-07-23",
+   "local": "day 4 of month 6, royal year 2158"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2032-07-11",
+   "local": "day 4 of month 6, royal year 2159"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2033-07-30",
+   "local": "day 4 of month 6, royal year 2160"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2034-07-19",
+   "local": "day 4 of month 6, royal year 2161"
+  },
+  {
+   "feast": "feast/chokhor-duchen",
+   "on": "2035-08-07",
+   "local": "day 4 of month 6, royal year 2162"
+  }
+ ]
+}

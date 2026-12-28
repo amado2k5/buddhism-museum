@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "id": "vesak-myanmar",
+ "calendar": "burmese",
+ "title": "Vesak in Myanmar, 2026",
+ "rule": "The full moon day of the month Kason.",
+ "source": "source/upcal",
+ "maker": {
+  "name": "upcal, with the MMCAL library",
+  "url": "https://github.com/vpnry/upcal",
+  "terms": "MIT; run to make the table, no code copied"
+ },
+ "tested": [
+  "the public holidays of Myanmar for 2026, published on 1 January 2026: 5 full moons compared, 0 differ"
+ ],
+ "limits": [
+  "The program calls its years after 2022 uncertain. Only 2026 was compared, so there is no other year.",
+  "Sri Lanka and Thailand count their own days. They are named in the text of the page and are not in this table."
+ ],
+ "days": [
+  {
+   "feast": "feast/vesak",
+   "on": "2026-04-30",
+   "local": "full moon of Kason 1388",
+   "for": "tradition/theravada-in-myanmar"
+  }
+ ]
+}

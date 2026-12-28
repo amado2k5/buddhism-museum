@@ -1015,7 +1015,11 @@
   {
    "id": "axis/practice/ordination-the-rains-retreat-kathina-alms",
    "under": "Practice",
-   "name": "ordination, the rains retreat, kathina, alms"
+   "name": "ordination, the rains retreat, kathina, alms",
+   "has": [
+    "feast/kathina",
+    "feast/vassa"
+   ]
   },
   {
    "id": "axis/practice/meditation-in-its-many-schools",
@@ -1035,12 +1039,22 @@
   {
    "id": "axis/practice/vesak-uposatha-losar-songkran-obon-ullambana-lhabab",
    "under": "Practice",
-   "name": "Vesak, Uposatha, Losar, Songkran, Obon, Ullambana, Lhabab Duchen"
+   "name": "Vesak, Uposatha, Losar, Songkran, Obon, Ullambana, Lhabab Duchen",
+   "has": [
+    "feast/lhabab-duchen",
+    "feast/losar",
+    "feast/obon",
+    "feast/songkran",
+    "feast/ullambana",
+    "feast/uposatha",
+    "feast/vesak"
+   ]
   },
   {
    "id": "axis/practice/the-calendars-and-their-computation",
    "under": "Practice",
-   "name": "the calendars and their computation"
+   "name": "the calendars and their computation",
+   "left": "The tables of the feasts name their rule and their maker; a page on the reckonings waits for a source that explains the Thai, the Chinese and the Sri Lankan count."
   },
   {
    "id": "axis/practice/funerals-relics-memorial-rites",

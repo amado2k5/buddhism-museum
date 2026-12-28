@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "id": "chotrul-duchen",
+ "calendar": "tibetan",
+ "title": "Chötrul Düchen, 2026 to 2035",
+ "rule": "The table gives the 15th day of the first month of the Tibetan calendar in the Phugpa reckoning. The monastery of Mindrolling kept the feast on this day in 2026.",
+ "source": "source/tibcal",
+ "maker": {
+  "name": "tibcal",
+  "url": "https://github.com/dorjeduck/tibcal",
+  "terms": "MIT; run to make the table, no code copied"
+ },
+ "tested": [
+  "the calendar of the monastery of Mindrolling for 2026 and 2027: 1 day of this feast compared, 0 differ (6 days of five feasts, 0 differ)"
+ ],
+ "limits": [
+  "The Tsurphu reckoning, and the calendars of Bhutan and Mongolia, count differently. Their days are not in this table.",
+  "Only the days of the year 2026 and the New Year of 2027 could be compared with a published calendar.",
+  "2028 and 2031: the calendar leaves this day out or has it twice, and no source on file says which day is kept. The table has no line for those years."
+ ],
+ "days": [
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2026-03-03",
+   "local": "day 15 of month 1, royal year 2153"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2027-02-20",
+   "local": "day 15 of month 1, royal year 2154"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2029-02-28",
+   "local": "day 15 of month 1, royal year 2156"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2030-03-19",
+   "local": "day 15 of month 1, royal year 2157"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2032-02-26",
+   "local": "day 15 of month 1, royal year 2159"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2033-03-15",
+   "local": "day 15 of month 1, royal year 2160"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2034-03-04",
+   "local": "day 15 of month 1, royal year 2161"
+  },
+  {
+   "feast": "feast/chotrul-duchen",
+   "on": "2035-02-22",
+   "local": "day 15 of month 1, royal year 2162"
+  }
+ ]
+}
