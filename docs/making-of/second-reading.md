@@ -66,3 +66,11 @@ Gemini checked nine packets against their internal source metadata. Codex compar
 The four parts of the Kammavacha 1945.172 and the leaf 1949.227.1.a now link to their parent records. The catalogue gives the date of the thangka 38050 as unknown, and distinct dates for the painting and borders of 154391. The date field preserves these distinctions. The importer uses the named century where the catalogue supplies one and exact years where stated. Uncertain dates and alternatives remain in the holder’s own words.
 
 For 44138, 451988, 25721 and 39616, the titles identify the subjects more directly than the catalogue tags. The importer now favours the title for generic tags. The dimensions for 38122, 38157, 24009, 37413 and 38305 have a caution. The full holder measurements remain visible. Repeated maker names are collapsed. The source records leave departure histories open, including transfers with an unknown starting date.
+
+## R-05 · Gemini, 28 December 2026
+
+The second reading covered the metadata in the passage packets. Codex checked the edition details and source locations.
+
+The first prayer in the introduction of Minor Tibetan Texts I is described as daily. The passage here is the alternative prayer, which invokes Tsongkhapa alone. The new label gives the subject and the record points to the edition containing it. The title page identifies Johan van Manen and the Asiatic Society of Bengal. [Project Gutenberg 67451](https://www.gutenberg.org/ebooks/67451)
+
+The individual versions of the Sutta Nipāta and Therīgāthā carry their own terms. The Pali is marked public domain and the translations carry CC0. The version files include language codes. The source for Suzuki is in the packet with the passage. The work records for the Heart Sutra, the Jatakamala and Ambedkar’s book cite their sources directly. The attribution to Fahai is the account of the Platform Sutra. The title of the Heart Sutra is indexed under Tohoku 21.
