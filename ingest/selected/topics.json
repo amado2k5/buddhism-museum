@@ -455,6 +455,69 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/meat-in-tibetan-monasteries",
+   "label": "Meat in Tibetan monasteries",
+   "kind": "custom",
+   "file": "articles/doaj/buddhist-monastic.jsonl",
+   "tie": "Tibetan monastic guidelines differ in how they address eating meat.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Geoffrey Barstow, 2019, abstract of Monastic Meat: The Question of Meat Eating and Vegetarianism in Tibetan Buddhist Monastic Guidelines (bca’ yig)",
+     "url": "https://doaj.org/article/c03dfe0b7c954533b894a8e1f95c2236"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Geoffrey Barstow describes a tension between the permission to eat meat in the Vinaya and the ideal of vegetarianism. Most of the guidelines he studied say nothing about meat. An outright ban is the least common approach. Barstow argues that the guidelines that address meat tend to disapprove of it while letting monks and nuns decide how strictly to follow the ideal.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/tea-in-the-urasenke-tradition",
+   "label": "Tea in the Urasenke tradition",
+   "kind": "custom",
+   "file": "articles/doaj/zen-buddhism.jsonl",
+   "tie": "The host and guest both take part in the Urasenke tea ceremony.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Widya Magdalena, 2019, abstract of Prinsip Buddha Zen dalam Upacara Chanoyu Aliran Urasenke",
+     "url": "https://doaj.org/article/4bbe8940a87e457188c906ea9b091cdc"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Widya Magdalena examines how their actions express four Zen principles associated with Sen no Rikyu. These are wa (harmony), kei (respect), sei (purity) and jaku (tranquillity).",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/zen-and-japanese-gardens",
+   "label": "Zen and Japanese gardens",
+   "kind": "custom",
+   "file": "articles/doaj/japanese-buddhism.jsonl",
+   "tie": "Shiyi Chen traces the influence of Chinese landscape painting on Japanese gardens.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Shiyi Chen, 2025, abstract of The influence of Zen Buddhism and ink wash painting on Japanese gardens during the medieval Japan",
+     "url": "https://doaj.org/article/19276f8cf41d47eeb14fc10245201b4c"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Chen describes Pure Land gardens in the Heian period, Zen pond gardens in the Kamakura period and the development of dry landscapes. Chen describes how Zen monks gradually took the lead in making gardens.",
+     "s": 0
+    }
+   ]
   }
  ]
 }

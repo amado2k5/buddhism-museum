@@ -102,3 +102,7 @@ The author describes the stupa as a visual namtar. The revised entry gives the d
 ## The Buddha in early reliefs · 28 December 2026
 
 Gemini distinguished the theory from a label for the absence of a figure. The entry now credits the European scholars who developed the theory.
+
+## food, tea, gardens · 28 December 2026
+
+Gemini flagged an implied count of bans, an attribution of the tea vocabulary and an unsupported causal link in the gardens entry. The entries now distinguish the least common rule, the four Zen principles and the role of the monks.
