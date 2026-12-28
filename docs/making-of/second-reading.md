@@ -98,3 +98,7 @@ The paper about Xuanzang and Bodhidharma discusses the stories that drew pilgrim
 ## Further topics · Gemini, 28 December 2026
 
 The author describes the stupa as a visual namtar. The revised entry gives the dedication and the interpretation of its sculptures and paintings.
+
+## The Buddha in early reliefs · 28 December 2026
+
+Gemini distinguished the theory from a label for the absence of a figure. The entry now credits the European scholars who developed the theory.
