@@ -110,3 +110,7 @@ Gemini flagged an implied count of bans, an attribution of the tea vocabulary an
 ## today · 28 December 2026
 
 Gemini read both articles and distinguished the groups’ reach from their membership. The entry now separates language translation from the author’s interpretation of religious practices. The climate entry presents Lim’s argument about responsibility.
+
+## The councils · 28 December 2026
+
+Gemini read the council chapters in both translations. It flagged a possible jump in chapter III. The printed page number 15 appears between verses 7 and 8 in the text extraction. The entry gives the accounts separately and attributes the intervals and numbers to each source.

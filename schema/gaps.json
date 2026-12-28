@@ -613,7 +613,10 @@
   {
    "id": "axis/time/the-councils-as-the-traditions-tell-them",
    "under": "Time",
-   "name": "the councils as the traditions tell them"
+   "name": "the councils as the traditions tell them",
+   "has": [
+    "topic/the-buddhist-councils"
+   ]
   },
   {
    "id": "axis/time/ashoka",
