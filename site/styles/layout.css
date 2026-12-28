@@ -52,7 +52,7 @@ input::placeholder { color: var(--ink2); opacity: 1; }
 @media (max-width: 57.99rem) { .site-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink); } }
 @media (min-width: 58rem) {
   body { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); }
-  .site-head { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 2rem 1.4rem 1.4rem 1.8rem; display: flex; flex-direction: column; }
+  .site-head { position: sticky; z-index: 2; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 2rem 1.4rem 1.4rem 1.8rem; display: flex; flex-direction: column; }
   .site-head nav ul { display: block; margin: 1.6rem 0 1rem; padding: 0; overflow: visible; }
   .site-head .find { flex-wrap: wrap; margin-top: 0.6rem; }
   .site-head .find label { flex: 1 1 100%; font-size: var(--s-1); color: var(--ink2); }
@@ -284,7 +284,8 @@ ul.rows > li::after { content: ""; display: block; clear: both; }
 .m-cite { font: 0.72em/0 var(--ui); vertical-align: super; }
 .m-cite a { padding: 0.35em 0.2em; text-decoration: none; }
 .m-notice { border-block: 1.5px solid var(--ink); padding: 0.7rem 0; margin: 0 0 1.2rem; max-width: 70ch; font-family: var(--ui); }
-figure.m-fig img { max-height: 82vh; width: auto; }
+figure.m-fig > a { display: block; width: fit-content; max-width: 100%; }
+figure.m-fig img { max-height: 82vh; }
 .letters ul, .pager ul { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; list-style: none; padding: 0;  }
 .letters a, .pager a { display: inline-block; min-width: 1.75rem; min-height: 1.75rem; }
 main [role="search"] { align-items: center; display: flex; flex-flow: row wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
