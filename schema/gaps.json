@@ -646,7 +646,10 @@
   {
    "id": "axis/time/central-asia-and-the-road-to-china",
    "under": "Time",
-   "name": "Central Asia and the road to China"
+   "name": "Central Asia and the road to China",
+   "has": [
+    "topic/vaisravana-from-khotan"
+   ]
   },
   {
    "id": "axis/time/xuanzang-yijing-faxian-and-their-women-contemporaries",

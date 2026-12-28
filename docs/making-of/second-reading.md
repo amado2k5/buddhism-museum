@@ -82,3 +82,7 @@ Gemini read the new entries against the attached abstracts and raised questions 
 The site at Sanchi now has its own source. The Thai pilgrimage entry distinguishes a second study of a stupa from the journey to Indonesia. The two chant entries distinguish daily temple chant from the title of the Lotus Sutra. The other examples cover a Korean funeral rite, women learning meditation and manuscripts in Ladakh. [Sanchi](https://whc.unesco.org/en/list/524/)
 
 The follow-up question concerned the age of the pillar. UNESCO’s statement of outstanding universal value identifies Ashoka’s column as the oldest surviving monument at Sanchi. The journal abstract supports the account of the edicts.
+
+## Further subjects · Gemini, 28 December 2026
+
+Ting Li’s abstract names Khotan as a source of the images and Dunhuang as a point on their route. The article supplies the place link.

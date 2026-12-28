@@ -227,6 +227,33 @@
      "loc": "Simon Mills, 2022, abstract of Everyday Temple Chant in South Korean Chogye Sect Buddhism: An Analytical Study of the Personal Styles Cultivated by Monks"
     }
    ]
+  },
+  {
+   "id": "topic/vaisravana-from-khotan",
+   "label": "Images of Vaishravana from Khotan to Dunhuang",
+   "kind": "art-form",
+   "file": "articles/doaj/buddhist-art.jsonl",
+   "tie": "A style of depicting Vaishravana developed in Khotan and spread east through Dunhuang.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Ting Li, 2026, abstract of From Khotan to Xi Xia and Beyond: The Transmission of Vaiśravaṇa Iconography and Its Reconfiguration in New-Style Mañjuśrī Imagery",
+     "url": "https://doaj.org/article/1203fc806fcf45e9a37f0afc186fdd5d"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/khotan"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Ting Li identifies the standing pose and the halberd as features of the Khotan style. The study traces changes under Tibetan rule and in the Five Dynasties period, and later Chinese and Tibetan influences in Xi Xia.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
