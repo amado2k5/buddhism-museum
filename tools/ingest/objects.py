@@ -17,6 +17,28 @@ def kind(name):
     for key,k in [('sculpture','statue'),('painting','painting'),('textile','textile'),('embroidery','textile'),('jewelry','jewellery'),('metalwork','metalwork'),('photograph','photograph'),('print','print'),('codex','codex'),('codices','codex'),('manuscript','manuscript'),('ceramic','ceramic')]:
         if key in s:return k
     return 'artefact'
+def dates(shown, start, end):
+    """Prefer a named century to numeric limits supplied for indexing."""
+    century=re.fullmatch(r'(\d+)(?:st|nd|rd|th)(?:–(\d+)(?:st|nd|rd|th))? century(?: CE)?', shown)
+    if century:
+        first,last=century.groups()
+        if not last:
+            return {'start':{'y':int(first)*100,'p':'century'}}
+        return {'start':{'y':(int(first)-1)*100+1,'p':'century'},'end':{'y':int(last)*100,'p':'century'}}
+    exact=re.fullmatch(r'(?:dated )?(\d{3,4})', shown)
+    if exact:
+        return {'start':{'y':int(exact.group(1))}}
+    if shown=='date unknown' or ';' in shown or '?' in shown or '/' in shown:
+        return {}
+    if ' or ' in shown or re.fullmatch(r'\d{3,4}s(?: CE)?', shown):
+        # Preserve alternatives and the holder's wording without inventing a continuous range.
+        return {}
+    if start and end and 0<start<=end<=2026:
+        span={'start':{'y':start,'p':'circa'}}
+        if start!=end:span['end']={'y':end,'p':'circa'}
+        return span
+    return {}
+
 def rows():
     csv.field_size_limit(10**9)
     with (catalog/'MetObjects.csv').open(encoding='utf-8-sig') as f:
@@ -37,12 +59,12 @@ for holder,number,r in rows():
         accession=r['Object Number']
         material=r['Medium']
         size=r['Dimensions']
-        origin=r['Culture'] or r['Country']
+        origin=(r['Culture'] or r['Country']).rstrip(', ')
         date=r['Object Date']
         credit=r['Credit Line']
         tags=norm(r['Tags'].replace('|',', '))
         start,end=int(r['Object Begin Date']),int(r['Object End Date'])
-        maker=r['Artist Display Name']
+        maker='; '.join(dict.fromkeys(r['Artist Display Name'].split('|')))
         category=r['Classification']
     else:
         source='cleveland-open-access'
@@ -70,20 +92,23 @@ for holder,number,r in rows():
             text=entry['description'].lower()
             method=next((k for word,k in [('bequest','bequest'),('sold','sale'),('given','gift'),('gift','gift'),('purchase','purchase')] if word in text),None)
             if method and 'cleveland museum of art' in text:
-                steps.append('The museum records a '+method+' to the Cleveland Museum of Art'+(' ('+entry['date']+')' if entry.get('date') else '')+'.')
+                steps.append('The museum records a '+method+' to the Cleveland Museum of Art'+(' ('+entry['date'].replace('-–','–')+')' if entry.get('date') else '')+'.')
         if steps:
             history=' '.join(steps)+' The catalogue does not say how it left its place of origin.'
         else:
             history='The catalogue lists previous holders. It does not say how the object left its place of origin.'
     facts=[('accession number',accession),('date in the words of the holder',date),('material',material),('dimensions',size),('origin',origin),('maker',maker),('credit',credit),('history',history)]
     tie=f'{name} gives this title: {label}.'
-    if tags:tie=f'{name} indexes the object under {tags}.'
+    if tags and re.search(r'Buddh|Bodhisattva|Arhat|Lohan|Sutra',tags,re.I):tie=f'{name} indexes the object under {tags}.'
     obj={'id':f'object/{holder}-{number}','kind':kind(category),'label':norm(label),'file':path,'tie':tie,
          'rel':[['held_by','holder/'+museum]],'facts':[{'k':k,'v':norm(v)} for k,v in facts if norm(v)],
          'src':[{'id':'source/'+source,'url':url,'loc':'object '+number+', accession '+accession}]}
-    if start and end and 0<start<=end<=2026:
-        obj['start']={'y':start,'p':'circa'}
-        if start!=end:obj['end']={'y':end,'p':'circa'}
+    obj.update(dates(date,start,end))
+    if holder=='cleveland' and number in ('680858','680862','680863','680864','521479'):
+        parent='126835' if number=='521479' else '124171'
+        obj['rel'].append(['part_of','object/cleveland-'+parent])
+    if holder=='met' and number in ('38122','38157','24009','37413','38305'):
+        obj['facts'].append({'k':'measurement note','v':'The catalogue gives an unclear measurement. The figures are reproduced as recorded.'})
     data[holder,number]=obj
 assert len(data)==len(picked)
 holder={'id':'holder/metropolitan-museum-of-art','file':'datasets/museums/MetObjects.csv','kind':'museum','label':'The Metropolitan Museum of Art','src':[{'id':'source/met-open-access','loc':'the museum’s open catalogue'}]}

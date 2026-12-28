@@ -58,3 +58,11 @@ Gemini reviewed five records on 27 December 2026. The response appeared in chat.
 | Vassa | The Metta calendar gives 30 July and 26 October for the Thai orders. Mindrolling lists 29 July as the start of the 45-day retreat. |
 | Vesak | The Sri Lankan calendar gives 1 May, Metta gives 31 May, and Myanmar’s public holiday notice gives 30 April. The record distinguishes the spellings Kasong and Kason. |
 | Sources | The source indices start at zero. The records contain the description references in x.s, which the review packet omitted. The Myanmar calendar table is in the first packet. |
+
+## R-07 · Gemini, 28 December 2026
+
+Gemini checked nine packets against their internal source metadata. Codex compared the questions with the catalogues. No person has checked the entries.
+
+The four parts of the Kammavacha 1945.172 and the leaf 1949.227.1.a now link to their parent records. The catalogue gives the date of the thangka 38050 as unknown, and distinct dates for the painting and borders of 154391. The date field preserves these distinctions. The importer uses the named century where the catalogue supplies one and exact years where stated. Uncertain dates and alternatives remain in the holder’s own words.
+
+For 44138, 451988, 25721 and 39616, the titles identify the subjects more directly than the catalogue tags. The importer now favours the title for generic tags. The dimensions for 38122, 38157, 24009, 37413 and 38305 have a caution. The full holder measurements remain visible. Repeated maker names are collapsed. The source records leave departure histories open, including transfers with an unknown starting date.
