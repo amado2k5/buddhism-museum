@@ -12,3 +12,4 @@ What the import took out, for the second reader. An account, a story or a list t
 - `tradition/siyam-nikaya` lost what only that file said (1 source, 1 name)
 - `texts/passages/heart-sutra-toh-21.json`: no manifest has a line for the file any more; it had given `passage/heart-sutra-toh-21`, `work/heart-sutra`
 - `passage/heart-sutra-toh-21` is removed
+- `object/cleveland-117657` is removed; its address leads to `holder/cleveland-museum-of-art`

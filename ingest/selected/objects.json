@@ -4189,11 +4189,11 @@
    }
   },
   {
-   "id": "object/cleveland-117657",
+   "id": "object/cleveland-117658",
    "kind": "painting",
-   "label": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+   "label": "Bottom cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
    "file": "datasets/museums/cleveland-data.json",
-   "tie": "The Cleveland Museum of Art gives this title: Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra).",
+   "tie": "The Cleveland Museum of Art gives this title: Bottom cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra).",
    "rel": [
     [
      "held_by",
@@ -4203,7 +4203,7 @@
    "facts": [
     {
      "k": "accession number",
-     "v": "1938.301"
+     "v": "1938.301.189.b"
     },
     {
      "k": "date in the words of the holder",
@@ -4211,15 +4211,15 @@
     },
     {
      "k": "material",
-     "v": "Covers: Gum tempera, colors, and paper on wood; pages: gum tempera and ink on palm leaves"
+     "v": "Gum tempera, paper, and colors on wood"
     },
     {
      "k": "dimensions",
-     "v": "Covers overall: 6.5 x 57 x 1.5 cm (2 9/16 x 22 7/16 x 9/16 in.)"
+     "v": "Overall: 6.5 x 57 x 1.5 cm (2 9/16 x 22 7/16 x 9/16 in.)"
     },
     {
      "k": "origin",
-     "v": "Eastern India, Bihar, Vikramashila Monastery. Paintings: Nepal, Kathmandu"
+     "v": "Eastern India, Bihar, Vikramashila Monastery. Painting: Nepal, Kathmandu"
     },
     {
      "k": "credit",
@@ -4233,8 +4233,8 @@
    "src": [
     {
      "id": "source/cleveland-open-access",
-     "url": "https://clevelandart.org/art/1938.301",
-     "loc": "object 117657, accession 1938.301"
+     "url": "https://clevelandart.org/art/1938.301.189.b",
+     "loc": "object 117658, accession 1938.301.189.b"
     }
    ],
    "start": {
