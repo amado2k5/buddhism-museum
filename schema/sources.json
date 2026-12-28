@@ -1658,6 +1658,14 @@
    "lic": "read-only",
    "url": "https://doi.org/10.17576/islamiyyat-2026-4802-11",
    "publisher": "Islamiyyat"
+  },
+  {
+   "id": "source/met-open-access",
+   "kind": "museum-collection",
+   "label": "The Metropolitan Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://github.com/metmuseum/openaccess",
+   "publisher": "The Metropolitan Museum of Art"
   }
  ]
 }

@@ -1,0 +1,5820 @@
+{
+ "v": 1,
+ "about": "Objects from the open catalogues of the two museums.",
+ "by": "tools/ingest/objects.py",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "museum",
+   "label": "The Metropolitan Museum of Art",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "the museum’s open catalogue"
+    }
+   ]
+  },
+  {
+   "id": "object/met-41470",
+   "kind": "painting",
+   "label": "Bodhisattva Guanyin in the Form of the Buddha Mother",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1992.197"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "dated 1620"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 49 1/4 x 19 1/16 in. (125.1 x 48.4 cm) Overall with mounting: 96 3/4 x 24 9/16 in. (245.7 x 62.4 cm) Overall with knobs: 96 3/4 x 28 1/2 in. (245.7 x 72.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China"
+    },
+    {
+     "k": "maker",
+     "v": "Chen Hongshou"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, Friends of Asian Art Gifts, 1992"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/41470",
+     "loc": "object 41470, accession 1992.197"
+    }
+   ],
+   "start": {
+    "y": 1620,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-44138",
+   "kind": "textile",
+   "label": "Sutra cover with boys holding the stems of large flowers",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Boys, Flowers.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "46.186.78"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "16th century"
+    },
+    {
+     "k": "material",
+     "v": "Plain-weave silk with supplementary weft patterning"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 13 1/2 x 4 3/4 in. (34.3 x 12.1 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1946"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/44138",
+     "loc": "object 44138, accession 46.186.78"
+    }
+   ],
+   "start": {
+    "y": 1500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1599,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-51423",
+   "kind": "painting",
+   "label": "Shakyamuni with luohan, heavenly king, and boys",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Children, Men, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "13.220.12"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 17th century"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink and color on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 41 1/2 x 19 1/2 in. (105.4 x 49.5 cm) Overall with mounting: 105 1/2 x 26 in. (268 x 66 cm) Overall with knobs: 105 1/2 x 31 in. (268 x 78.7 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China"
+    },
+    {
+     "k": "maker",
+     "v": "Unidentified artist"
+    },
+    {
+     "k": "credit",
+     "v": "John Stewart Kennedy Fund, 1913"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/51423",
+     "loc": "object 51423, accession 13.220.12"
+    }
+   ],
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1633,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-149683",
+   "kind": "painting",
+   "label": "Arhat",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Arhat.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1979.71"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1235"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink and slight color on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 52.7 x 40.6 cm (20 3/4 x 16 in.); Overall: 140 x 54.1 cm (55 1/8 x 21 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Korea, Goryeo dynasty (918–1392)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1979). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1979.71",
+     "loc": "object 149683, accession 1979.71"
+    }
+   ],
+   "start": {
+    "y": 1235,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-37736",
+   "kind": "metalwork",
+   "label": "Halo",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Swat Valley, Buddhism.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1983.507.1"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "8th–9th century"
+    },
+    {
+     "k": "material",
+     "v": "Bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 6 in. (15.3 cm) ; W. 4 in. (10.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Pakistan (Northwest Frontier Province, Swat Valley)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Mr. and Mrs. Walter Eisenberg, 1983"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/37736",
+     "loc": "object 37736, accession 1983.507.1"
+    }
+   ],
+   "start": {
+    "y": 700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38167",
+   "kind": "statue",
+   "label": "Head",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Heads, Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1984.491.11"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "9th century"
+    },
+    {
+     "k": "material",
+     "v": "Stucco"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 6 5/16 in. (16 cm); W. 4 1/8 in. (10.5 cm); D. 1 11/16 in. (4.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Thailand"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Cynthia Hazen Polsky, 1984"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38167",
+     "loc": "object 38167, accession 1984.491.11"
+    }
+   ],
+   "start": {
+    "y": 800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-136778",
+   "kind": "print",
+   "label": "The Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: The Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1961.279"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1895"
+    },
+    {
+     "k": "material",
+     "v": "lithograph on China paper laid on wove paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 31.4 x 24.7 cm (12 3/8 x 9 3/4 in.); Sheet: 57.9 x 42.9 cm (22 13/16 x 16 7/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "France"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Mrs. Malcolm L. McBride"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a gift to the Cleveland Museum of Art (?-1961). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1961.279",
+     "loc": "object 136778, accession 1961.279"
+    }
+   ],
+   "start": {
+    "y": 1895,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-37610",
+   "kind": "artefact",
+   "label": "Manuscript cover",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddha, Manjushri, Shakyamuni, Vajrapani.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.407.6"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. early 12th century"
+    },
+    {
+     "k": "material",
+     "v": "Wood with traces of red paint"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 4 5/8 in. (11.7 cm); W. 13 3/4 in. (35 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Tibet"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Michael and Georgia de Havenon, 1987"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/37610",
+     "loc": "object 37610, accession 1987.407.6"
+    }
+   ],
+   "start": {
+    "y": 1100,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1133,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-25590",
+   "kind": "artefact",
+   "label": "Vajracarya Priest's Crown",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Crowns.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "06.191"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 13th century"
+    },
+    {
+     "k": "material",
+     "v": "Copper, gold, crystal, turquoise"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 14 in. (35.6 cm); W. 8 1/2 in. (21.6 cm); D. 9 in. (22.9 cm); Wt. 4 lb. 0.4 oz. (1825.7 g)"
+    },
+    {
+     "k": "origin",
+     "v": "Nepalese"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Bashford Dean, 1906"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/25590",
+     "loc": "object 25590, accession 06.191"
+    }
+   ],
+   "start": {
+    "y": 1175,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1350,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-124171",
+   "kind": "manuscript",
+   "label": "Kammavacha: Buddhist Ordination Text",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Kammavacha: Buddhist Ordination Text.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1945.172"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1800s"
+    },
+    {
+     "k": "material",
+     "v": "Cover: lacquer, gilding, and glass appliqué on wood; leaves: lacquer and gilding on cloth"
+    },
+    {
+     "k": "dimensions",
+     "v": "Text stack: 13 x 57.2 x 4.8 cm (5 1/8 x 22 1/2 x 1 7/8 in.); Cover: 13 x 57.2 x 0.9 cm (5 1/8 x 22 1/2 x 3/8 in.); Each leaf: 12.8 x 56.1 cm (5 1/16 x 22 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Myanmar (Burma)"
+    },
+    {
+     "k": "credit",
+     "v": "Edward L. Whittemore Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1945). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172",
+     "loc": "object 124171, accession 1945.172"
+    }
+   ],
+   "start": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38634",
+   "kind": "statue",
+   "label": "Bust",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Kushan, Mathura, Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2016.701"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "3rd–early 4th century"
+    },
+    {
+     "k": "material",
+     "v": "Sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 16 3/4 in. (42.5 cm); W. 13 in. (33 cm); D. 6 1/2 in. (16.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "North India (Uttar Pradesh, Mathura)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, The Fred Eychaner Charitable Fund Gift, in honor of John Guy, 2016"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38634",
+     "loc": "object 38634, accession 2016.701"
+    }
+   ],
+   "start": {
+    "y": 200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 323,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-79574",
+   "kind": "painting",
+   "label": "Fish Basket Kannon (Gyoran Kannon)",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Fish Basket Kannon (Gyoran Kannon).",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2015.465"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1400s"
+    },
+    {
+     "k": "material",
+     "v": "hanging scroll, ink and color on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Mounted: 197.2 x 37.8 cm (77 5/8 x 14 7/8 in.); Painting: 118.8 x 36 cm (46 3/4 x 14 3/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan, Muromachi period (1392–1573)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift from the Collection of George Gund III"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a bequest to the Cleveland Museum of Art (?–2015). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2015.465",
+     "loc": "object 79574, accession 2015.465"
+    }
+   ],
+   "start": {
+    "y": 1400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1481,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38122",
+   "kind": "statue",
+   "label": "Stele",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Avalokiteshvara, Buddha, Maitreya.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "20.58.16"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 10th–11th century"
+    },
+    {
+     "k": "material",
+     "v": "Black schist"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 26 1/4 in. (66.7 cm); W. 17 3/8 in. (4.1 cm); D. 8 1/8 in. (20.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Bihar, Nalanda monastery"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1920"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38122",
+     "loc": "object 38122, accession 20.58.16"
+    }
+   ],
+   "start": {
+    "y": 971,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1099,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-39995",
+   "kind": "painting",
+   "label": "Wall painting",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "30.32.95"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "6th–7th century"
+    },
+    {
+     "k": "material",
+     "v": "Water-based pigments on wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "15 1/2 x 9 1/4 x 3/4 in. (39.4 x 23.5 x 1.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China (Xinjiang Autonomous Region)"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1930"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/39995",
+     "loc": "object 39995, accession 30.32.95"
+    }
+   ],
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 699,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38237",
+   "kind": "statue",
+   "label": "Torso",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Early Andhra, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2016.700"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "3rd century CE"
+    },
+    {
+     "k": "material",
+     "v": "Limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 30 in. (76.2 cm); W. 11 in. (27.9 cm); D. 4 1/2 in. (11.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Andhra Pradesh"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, The Vincent Astor Foundation Gift, Brooke Russell Astor Bequest, The Miriam and Ira D. Wallach Foundation Fund; Fernando Family Trust Gift, in honor of Dr. Quintus and Mrs. Wimala Fernando; Vijay K. Anand, M.D., Nanda Anand, Maya Anand, and Rohit Anand, and The Estate of Mamdouha Bobst Gifts, 2016"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38237",
+     "loc": "object 38237, accession 2016.700"
+    }
+   ],
+   "start": {
+    "y": 225,
+    "p": "circa"
+   },
+   "end": {
+    "y": 320,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38157",
+   "kind": "statue",
+   "label": "Figure",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1980.526.3"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "7th–8th century"
+    },
+    {
+     "k": "material",
+     "v": "Sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 15 7/8 in. (40.3 cm); W. est. 15 3/4 in. 940 cm); D. est. 9 13/16 in. (25 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Vietnam"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of John and Evelyn Kossak, The Kronos Collections, 1980"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38157",
+     "loc": "object 38157, accession 1980.526.3"
+    }
+   ],
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 799,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38276",
+   "kind": "statue",
+   "label": "Figurine",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Deities.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.142.12"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "second half of the 9th–early 10th century"
+    },
+    {
+     "k": "material",
+     "v": "Silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 2 3/8 in. (6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Indonesia (Java)"
+    },
+    {
+     "k": "credit",
+     "v": "Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38276",
+     "loc": "object 38276, accession 1987.142.12"
+    }
+   ],
+   "start": {
+    "y": 850,
+    "p": "circa"
+   },
+   "end": {
+    "y": 933,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-311762",
+   "kind": "photograph",
+   "label": "Buddhist Temple, Kalani",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Buddhist Temple, Kalani.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2018.38"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1880"
+    },
+    {
+     "k": "material",
+     "v": "Albumen print from glass plate negative"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 21.5 x 27.7 cm (8 7/16 x 10 7/8 in.); Paper: 21.5 x 27.7 cm (8 7/16 x 10 7/8 in.); Mounted: 29 x 37 cm (11 7/16 x 14 9/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Sri Lanka, Kandy"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Catherine Glynn Benkaim and Barbara Timmer"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a gift to the Cleveland Museum of Art (?–2018). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2018.38",
+     "loc": "object 311762, accession 2018.38"
+    }
+   ],
+   "start": {
+    "y": 1875,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1885,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-37976",
+   "kind": "painting",
+   "label": "Folio",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddha, Deities, Boats.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "52.93.1"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1090"
+    },
+    {
+     "k": "material",
+     "v": "Ink and color on palm leaf"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 2 1/4 in. (5.7 cm); L. 22 1/8 in. (56.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Bengal) or Bangladesh"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, Francis M. Weld Gift, 1952"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/37976",
+     "loc": "object 37976, accession 52.93.1"
+    }
+   ],
+   "start": {
+    "y": 1080,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1100,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38050",
+   "kind": "painting",
+   "label": "Thangka",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "30.76.281"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "date unknown"
+    },
+    {
+     "k": "material",
+     "v": "Color on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "19 x 13 1/2 in. (48.3 x 34.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Tibet"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1930"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38050",
+     "loc": "object 38050, accession 30.76.281"
+    }
+   ],
+   "start": {
+    "y": 1,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1929,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-929189",
+   "kind": "painting",
+   "label": "Kannon at Mount Potalaka, inscribed with the Heart Sutra",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art gives this title: Kannon at Mount Potalaka, inscribed with the Heart Sutra.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2025.795.27"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1914"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink and color on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 51 3/4 × 16 1/8 in. (131.5 × 41 cm) Overall with mounting: 80 5/8 × 21 1/2 in. (204.8 × 54.6 cm) Overall with knobs: 80 5/8 × 23 1/2 in. (204.8 × 59.7 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan"
+    },
+    {
+     "k": "maker",
+     "v": "Tomioka Tessai"
+    },
+    {
+     "k": "credit",
+     "v": "Mary and Cheney Cowles Collection, Gift of Mary and Cheney Cowles, 2025"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/929189",
+     "loc": "object 929189, accession 2025.795.27"
+    }
+   ],
+   "start": {
+    "y": 1914,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38884",
+   "kind": "statue",
+   "label": "Hand",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Hands, Buddhism.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "85.11.14"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "17th century(?)"
+    },
+    {
+     "k": "material",
+     "v": "Wood with gilt and lacquer"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 9 3/4 in. (24.76 cm); W. 2 3/4 in. (6.99 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Cambodia"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Frank Vincent, 1885"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38884",
+     "loc": "object 38884, accession 85.11.14"
+    }
+   ],
+   "start": {
+    "y": 1550,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1699,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-147481",
+   "kind": "statue",
+   "label": "Seated Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Seated Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1973.214"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "400–430 CE"
+    },
+    {
+     "k": "material",
+     "v": "red mottled sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 82 cm (32 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Northern India, Uttar Pradesh, Mathura, Gupta period (c. 320-550)"
+    },
+    {
+     "k": "credit",
+     "v": "Leonard C. Hanna Jr. Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1973). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.214",
+     "loc": "object 147481, accession 1973.214"
+    }
+   ],
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 430,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-451988",
+   "kind": "codex",
+   "label": "Two Lohans",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Animals, Men.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "68.48"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1480"
+    },
+    {
+     "k": "material",
+     "v": "Ink and transparent watercolor on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Page: H. 13 9/16 in. (34.5 cm) W. 9 3/8 in. (23.8 cm) Mat: H. 24 in. (61 cm) W. 19 1/2 in. (49.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Iran"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1968"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/451988",
+     "loc": "object 451988, accession 68.48"
+    }
+   ],
+   "start": {
+    "y": 1455,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1505,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-49814",
+   "kind": "ceramic",
+   "label": "Votive plaque",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha, Stupas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1998.489.1"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "11th–12th century"
+    },
+    {
+     "k": "material",
+     "v": "Terracotta"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 2 1/8 in. (5.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Thailand or India"
+    },
+    {
+     "k": "credit",
+     "v": "Anonymous Gift, 1998"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/49814",
+     "loc": "object 49814, accession 1998.489.1"
+    }
+   ],
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-24009",
+   "kind": "artefact",
+   "label": "Fabric Armor and Helmet with Buddhist and Taoist symbols",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Daoism.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "36.25.10a–c"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "possibly 18th century"
+    },
+    {
+     "k": "material",
+     "v": "Cotton, hemp, copper alloy, iron"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. as mounted with helmet 47 3/4 in. (121.3 cm); W. as mounted with helmet 22 in. (55.9 cm); H. of armor as mounted 33 1/16 in. (84 cm); W. of armor as mounted 22 1/16 in. (56 cm); D. of armor as mounted 13 in. (33 cm); Wt. 18 lb. 14 oz. (8575 g); H. of helmet 16 1/2 in. (42 cm); W. of helmet 11 13/16 in. (30 cm); D. of helmet 13 in. (33 cm); Wt. of helmet 4 lb. 2 oz. (1869 g); Wt. of torso 13 ob. 11 oz. (6207 g); Wt. of belt 1 lb. 1 oz. (499 g)"
+    },
+    {
+     "k": "origin",
+     "v": "Korean"
+    },
+    {
+     "k": "credit",
+     "v": "Bequest of George C. Stone, 1935"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/24009",
+     "loc": "object 24009, accession 36.25.10a–c"
+    }
+   ],
+   "start": {
+    "y": 1675,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1825,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-37445",
+   "kind": "metalwork",
+   "label": "Stupa",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art gives this title: Stupa.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1983.67"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "10th–14th century"
+    },
+    {
+     "k": "material",
+     "v": "Copper alloy with traces of gilt"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 8 1/8 in. (20.7 cm); W. 3 5/8 in. (9.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Nepal (Kathmandu Valley)"
+    },
+    {
+     "k": "credit",
+     "v": "Seymour Fund, 1983"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/37445",
+     "loc": "object 37445, accession 1983.67"
+    }
+   ],
+   "start": {
+    "y": 900,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1399,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-680858",
+   "kind": "manuscript",
+   "label": "Top cover from a Kammavacha: Buddhist Ordination Text",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Top cover from a Kammavacha: Buddhist Ordination Text.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1945.172.a"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1800s"
+    },
+    {
+     "k": "material",
+     "v": "Cover: lacquer, gilding, and glass appliqué on wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "Cover: 13 x 57.2 x 0.9 cm (5 1/8 x 22 1/2 x 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Myanmar (Burma)"
+    },
+    {
+     "k": "credit",
+     "v": "Edward L. Whittemore Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1945). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.a",
+     "loc": "object 680858, accession 1945.172.a"
+    }
+   ],
+   "start": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-74446",
+   "kind": "metalwork",
+   "label": "Vajra",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art gives this title: Vajra.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2007.483"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 8th–9th century"
+    },
+    {
+     "k": "material",
+     "v": "Bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "W. 1 9/16 in. (4 cm); L. 6 11/16 in. (17 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Indonesia (Java)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Martin and Roberta Lerner, in memory of William Spielman, 2007"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/74446",
+     "loc": "object 74446, accession 2007.483"
+    }
+   ],
+   "start": {
+    "y": 650,
+    "p": "circa"
+   },
+   "end": {
+    "y": 950,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-152259",
+   "kind": "painting",
+   "label": "Fragment with a Head of Bodhisattva",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Fragment with a Head of Bodhisattva.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1985.14"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 600–650"
+    },
+    {
+     "k": "material",
+     "v": "fresco"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 11.7 x 11.7 cm (4 5/8 x 4 5/8 in.); Overall: 15.3 x 16 cm (6 x 6 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Central Asia, Kizil"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue lists previous holders. It does not say how the object left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1985.14",
+     "loc": "object 152259, accession 1985.14"
+    }
+   ],
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 650,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38232",
+   "kind": "statue",
+   "label": "Head",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Gandhara, Heads, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1985.388"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "4th–5th century"
+    },
+    {
+     "k": "material",
+     "v": "Stucco"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 16 in. (40.6 cm); W. 10 3/4 in. (27.3 cm); D. 11 in. (27.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Pakistan (ancient region of Gandhara) or Afghanistan"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Michael and Georgia de Havenon, 1985"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38232",
+     "loc": "object 38232, accession 1985.388"
+    }
+   ],
+   "start": {
+    "y": 300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 499,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38239",
+   "kind": "statue",
+   "label": "Relief",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Early Andhra, Elephants, Horses, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "28.105"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "first half 3rd century CE"
+    },
+    {
+     "k": "material",
+     "v": "Limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 56 3/4 in. (144.2 cm); W. 36 1/4 in. (92.1 cm); D. 6 in. (15.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Nagarjunakonda, Guntur district, Andhra Pradesh"
+    },
+    {
+     "k": "credit",
+     "v": "Fletcher Fund, 1928"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38239",
+     "loc": "object 38239, accession 28.105"
+    }
+   ],
+   "start": {
+    "y": 200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 249,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38890",
+   "kind": "statue",
+   "label": "Statue",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "28.33"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 9th–14th century or later (?)"
+    },
+    {
+     "k": "material",
+     "v": "Stone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 22 1/2 in. (57.2 cm); W. 15 1/2 in. (39.4 cm); D. 9 1/2 in. (24.1 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Cambodia"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Sadajiro Yamanaka, 1928"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38890",
+     "loc": "object 38890, accession 28.33"
+    }
+   ],
+   "start": {
+    "y": 800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1399,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-154391",
+   "kind": "textile",
+   "label": "Vajrapani and Garuda",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Vajrapani and Garuda.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1989.11"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "painting c. 1650; top and bottom borders c. 1350"
+    },
+    {
+     "k": "material",
+     "v": "Painting: gum tempera, gold, and silver on silk; lateral borders: silk damask with needleloop embroidery; top and bottom panels: embroidered silk, lead, and silver paper; curtain: silk tabby; dowels: wood, rawhide, and leather"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 114.6 x 44.5 cm (45 1/8 x 17 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "China and Tibet, Embroidery: China, Yuan dynasty (1279–1368); painting: Tibet"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1989). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1989.11",
+     "loc": "object 154391, accession 1989.11"
+    }
+   ],
+   "start": {
+    "y": 1340,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1660,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-50397",
+   "kind": "artefact",
+   "label": "Mirror with incised Buddhist triad",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art gives this title: Mirror with incised Buddhist triad.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "22.141.13"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "13th century"
+    },
+    {
+     "k": "material",
+     "v": "Bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Diam. 8 in. (20.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Korea"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1922"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/50397",
+     "loc": "object 50397, accession 22.141.13"
+    }
+   ],
+   "start": {
+    "y": 1200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1299,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-171923",
+   "kind": "photograph",
+   "label": "Buddhist Temple in Kandy, Ceylon",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Buddhist Temple in Kandy, Ceylon.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2014.649"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1880s"
+    },
+    {
+     "k": "material",
+     "v": "albumen print from wet collodion negative, hand colored"
+    },
+    {
+     "k": "dimensions",
+     "v": "Sheet: 26.7 x 20.4 cm (10 1/2 x 8 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "England, 19th century"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Barbara Tannenbaum in honor of Catherine Glynn Benkaim and Barbara Timmer"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue lists previous holders. It does not say how the object left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2014.649",
+     "loc": "object 171923, accession 2014.649"
+    }
+   ],
+   "start": {
+    "y": 1880,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1889,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-130358",
+   "kind": "painting",
+   "label": "Welcoming Descent of Amida (Amida Raigō)",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Welcoming Descent of Amida (Amida Raigō).",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1953.123"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1300–1333"
+    },
+    {
+     "k": "material",
+     "v": "hanging scroll; ink, color and gold on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Painting: 171.8 x 84.5 cm (67 5/8 x 33 1/4 in.); Mounted: 269.1 x 113.3 cm (105 15/16 x 44 5/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan, Kamakura period (1185–1333)"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?-1953). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1953.123",
+     "loc": "object 130358, accession 1953.123"
+    }
+   ],
+   "start": {
+    "y": 1300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1333,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38204",
+   "kind": "statue",
+   "label": "Plaque",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Bodhisattvas, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "33.50.11"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "6th century"
+    },
+    {
+     "k": "material",
+     "v": "Terracotta"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 5 in. (12.7 cm); W. 4 5/8 in. (11.7 cm); D. 1 1/8 in. (2.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (probably Uttar Pradesh)"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1933"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38204",
+     "loc": "object 38204, accession 33.50.11"
+    }
+   ],
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 599,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38928",
+   "kind": "statue",
+   "label": "Shrine",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.142.337"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 9th century"
+    },
+    {
+     "k": "material",
+     "v": "Bronze with silver inlay"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 5 1/4 in. (13.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Bihar)"
+    },
+    {
+     "k": "credit",
+     "v": "Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38928",
+     "loc": "object 38928, accession 1987.142.337"
+    }
+   ],
+   "start": {
+    "y": 871,
+    "p": "circa"
+   },
+   "end": {
+    "y": 899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38922",
+   "kind": "statue",
+   "label": "Sculpture",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Gandhara, Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "64.24"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1st–3rd century"
+    },
+    {
+     "k": "material",
+     "v": "Gray schist"
+    },
+    {
+     "k": "dimensions",
+     "v": "15 x 5 x 2 1/4 in. (38.1 x 12.7 x 5.7 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Pakistan (ancient region of Gandhara)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of C. Edward Wells, 1964"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38922",
+     "loc": "object 38922, accession 64.24"
+    }
+   ],
+   "start": {
+    "y": 1,
+    "p": "circa"
+   },
+   "end": {
+    "y": 299,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-135837",
+   "kind": "statue",
+   "label": "Birth of the Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Birth of the Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1959.349"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "800s"
+    },
+    {
+     "k": "material",
+     "v": "Black chlorite"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 46.4 x 27.3 x 11.4 cm (18 1/4 x 10 3/4 x 4 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Northeastern India, Bengal, Pala dynasty (730-1197)"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1959). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1959.349",
+     "loc": "object 135837, accession 1959.349"
+    }
+   ],
+   "start": {
+    "y": 800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-36038",
+   "kind": "statue",
+   "label": "Buddha with radiate halo and mandorla",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "29.19"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "5th–6th century"
+    },
+    {
+     "k": "material",
+     "v": "Juniper wood with traces of color and gold"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 14 1/4 x W. 5 1/2 x D. 2 5/8 in. (36.2 x 14 x 6.7 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China (Xinjiang Autonomous Region, Turfan area)"
+    },
+    {
+     "k": "credit",
+     "v": "Fletcher Fund, 1929"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/36038",
+     "loc": "object 36038, accession 29.19"
+    }
+   ],
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 599,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-39464",
+   "kind": "jewellery",
+   "label": "Ornament",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "15.95.161"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "17th–19th century"
+    },
+    {
+     "k": "material",
+     "v": "Gold, diamonds, rubies, emeralds, sapphires, garnet, lapis lazuli, coral, shell, mother of pearl, pearl, amber, and turquoise"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 2 3/4 in. (7 cm); W. 8 1/2 in. (21.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Newari, for the Nepalese or Tibetan market"
+    },
+    {
+     "k": "credit",
+     "v": "John Stewart Kennedy Fund, 1915"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/39464",
+     "loc": "object 39464, accession 15.95.161"
+    }
+   ],
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-126835",
+   "kind": "manuscript",
+   "label": "Buddhist Manuscript",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Buddhist Manuscript.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1949.227"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1700"
+    },
+    {
+     "k": "material",
+     "v": "Covers: Gum tempera on wood; pages: charcoal on palm leaves"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 6.4 cm (2 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Sri Lanka"
+    },
+    {
+     "k": "credit",
+     "v": "Educational Purchase Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1949). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1949.227",
+     "loc": "object 126835, accession 1949.227"
+    }
+   ],
+   "start": {
+    "y": 1690,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1710,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-153628",
+   "kind": "metalwork",
+   "label": "Standing Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Standing Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.154"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1100s"
+    },
+    {
+     "k": "material",
+     "v": "gold repoussé"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 13.8 x 5.7 cm (5 7/16 x 2 1/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Southern Myanmar (Burma), Pegu, or northwestern Thailand"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Maxine and Morris Stone"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1987). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1987.154",
+     "loc": "object 153628, accession 1987.154"
+    }
+   ],
+   "start": {
+    "y": 1100,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-460384",
+   "kind": "metalwork",
+   "label": "Head of the Buddha",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Heads, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1975.1.1430"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 18th–19th century"
+    },
+    {
+     "k": "material",
+     "v": "Copper alloy, with traces of leaf gilding."
+    },
+    {
+     "k": "dimensions",
+     "v": "Height: 10.2 cm."
+    },
+    {
+     "k": "origin",
+     "v": "Thai"
+    },
+    {
+     "k": "maker",
+     "v": "Thai|Thai"
+    },
+    {
+     "k": "credit",
+     "v": "Robert Lehman Collection, 1975"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/460384",
+     "loc": "object 460384, accession 1975.1.1430"
+    }
+   ],
+   "start": {
+    "y": 1771,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1900,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38238",
+   "kind": "statue",
+   "label": "Drum slab",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Early Andhra, Lions, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "28.31"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 3rd century CE"
+    },
+    {
+     "k": "material",
+     "v": "Limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 48 in. (121.9 cm); W. 29 3/4 in. (75.6 cm); D. 6 3/4 in. (17.1 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Nagarjunakonda Stupa Site 6, Guntur district, Andhra Pradesh"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1928"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38238",
+     "loc": "object 38238, accession 28.31"
+    }
+   ],
+   "start": {
+    "y": 268,
+    "p": "circa"
+   },
+   "end": {
+    "y": 299,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38873",
+   "kind": "statue",
+   "label": "Statuette",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "85.11.1"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 16th century"
+    },
+    {
+     "k": "material",
+     "v": "Silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 7 1/4 in. (18.4 cm); W. 4 in. (10.16 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Cambodia or Laos"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Frank Vincent, 1885"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38873",
+     "loc": "object 38873, accession 85.11.1"
+    }
+   ],
+   "start": {
+    "y": 1450,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1600,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-150702",
+   "kind": "statue",
+   "label": "Miniature Votive Stupa",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Miniature Votive Stupa.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1982.132"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1000s"
+    },
+    {
+     "k": "material",
+     "v": "bronze with inlay of semiprecious stones"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 29.2 cm (11 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Eastern India, Bihar"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?-1982). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1982.132",
+     "loc": "object 150702, accession 1982.132"
+    }
+   ],
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1099,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-37412",
+   "kind": "artefact",
+   "label": "Panel",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Kashmir, Women, Buddhism, Dancers, Musicians.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1988.148.1"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "8th century"
+    },
+    {
+     "k": "material",
+     "v": "Ivory with traces of color"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 1 7/16 in. (3.6 cm); W. 1 7/8 in. (4.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Jammu and Kashmir, ancient kingdom of Kashmir)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, Friends of Asian Art Gifts, 1988"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/37412",
+     "loc": "object 37412, accession 1988.148.1"
+    }
+   ],
+   "start": {
+    "y": 700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 799,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-728135",
+   "kind": "photograph",
+   "label": "Buddhist Priest",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art gives this title: Buddhist Priest.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2005.100.583 (24b)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1865"
+    },
+    {
+     "k": "material",
+     "v": "Albumen silver print from glass negative"
+    },
+    {
+     "k": "dimensions",
+     "v": "20.4 × 15.7 cm (8 1/16 × 6 3/16 in.)"
+    },
+    {
+     "k": "maker",
+     "v": "John Thomson"
+    },
+    {
+     "k": "credit",
+     "v": "Gilman Collection, Purchase, Cynthia Hazen Polsky Gift, 2005"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/728135",
+     "loc": "object 728135, accession 2005.100.583 (24b)"
+    }
+   ],
+   "start": {
+    "y": 1865,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-155903",
+   "kind": "textile",
+   "label": "Thangka with the Seventh Bodhisattva",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Thangka with the Seventh Bodhisattva.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1991.2"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1368–1424"
+    },
+    {
+     "k": "material",
+     "v": "Silk and gold thread on silk satin ground, embroidery"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 43.8 x 19.5 cm (17 1/4 x 7 11/16 in.); Mounted: 56.8 x 31.8 cm (22 3/8 x 12 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "China, Ming dynasty (1368–1644)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1991). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1991.2",
+     "loc": "object 155903, accession 1991.2"
+    }
+   ],
+   "start": {
+    "y": 1368,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1424,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-95289",
+   "kind": "painting",
+   "label": "Shakyamuni Triad",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Shakyamuni Triad.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1916.1059"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1200–1333"
+    },
+    {
+     "k": "material",
+     "v": "hanging scroll; ink, color, gold and cut-gold on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Including mounting: 226 x 140.7 cm (89 x 55 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan, Kamakura period (1185–1333)"
+    },
+    {
+     "k": "credit",
+     "v": "Worcester R. Warner Collection"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1916.1059",
+     "loc": "object 95289, accession 1916.1059"
+    }
+   ],
+   "start": {
+    "y": 1200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1333,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-39883",
+   "kind": "painting",
+   "label": "Kshitigarbha",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "29.160.32"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "first half of the 14th century"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink, color, and gold on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 33 1/4 × 14 1/2 in. (84.5 × 36.8 cm) Overall with mounting: 79 × 25 3/8 in. (200.7 × 64.5 cm) Overall with knobs: 79 × 27 1/4 in. (200.7 × 69.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Korea"
+    },
+    {
+     "k": "maker",
+     "v": "Unidentified artist"
+    },
+    {
+     "k": "credit",
+     "v": "H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/39883",
+     "loc": "object 39883, accession 29.160.32"
+    }
+   ],
+   "start": {
+    "y": 1300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1349,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-141937",
+   "kind": "statue",
+   "label": "Bodhisattva",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Bodhisattva.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1965.476"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 100s CE"
+    },
+    {
+     "k": "material",
+     "v": "schist"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 132.4 cm (52 1/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Pakistan, Gandhara, Kushan period"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1965). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1965.476",
+     "loc": "object 141937, accession 1965.476"
+    }
+   ],
+   "start": {
+    "y": 175,
+    "p": "circa"
+   },
+   "end": {
+    "y": 199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-121212",
+   "kind": "statue",
+   "label": "Head of Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Head of Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1942.1087"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 800s"
+    },
+    {
+     "k": "material",
+     "v": "volcanic stone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 30.6 cm (12 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Indonesia, Java, Borobudur, Sailendra Period, 9th Century"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?-1942). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.1087",
+     "loc": "object 121212, accession 1942.1087"
+    }
+   ],
+   "start": {
+    "y": 800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 825,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-135327",
+   "kind": "statue",
+   "label": "Sakyamuni Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Sakyamuni Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1958.333"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "600s-700s"
+    },
+    {
+     "k": "material",
+     "v": "bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 8.3 x 7 cm (3 1/4 x 2 3/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Ceylon, Anuradhapura style, 7th-8th Century"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Ivan B. Hart"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1958.333",
+     "loc": "object 135327, accession 1958.333"
+    }
+   ],
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 800,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38073",
+   "kind": "statue",
+   "label": "Headless figure",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Gupta, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1992.191"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "first quarter of the 5th century"
+    },
+    {
+     "k": "material",
+     "v": "Sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 23 1/2 in. (59.7 cm); W. 21 1/2 in. (54.6 cm); D. 6 in. (15.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Uttar Pradesh)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Evelyn and Steven Kossak, The Kronos Collections, in memory of Anthony Gardner, 1992"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38073",
+     "loc": "object 38073, accession 1992.191"
+    }
+   ],
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 425,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-136420",
+   "kind": "statue",
+   "label": "Bodhisattva Manjushri: Lord of Wisdom",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Bodhisattva Manjushri: Lord of Wisdom.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1960.285"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1000s–1100s"
+    },
+    {
+     "k": "material",
+     "v": "Bronze with gilding and inlay of semiprecious stones"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 31.2 cm (12 5/16 in.); Part 1: 6.5 x 15.5 x 11.9 cm (2 9/16 x 6 1/8 x 4 11/16 in.); Part 2: 41.9 x 15.2 cm (16 1/2 x 6 in.); Part 3: 16.5 x 8.5 cm (6 1/2 x 3 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "East India, Bengal"
+    },
+    {
+     "k": "credit",
+     "v": "Leonard C. Hanna Jr. Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1960). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1960.285",
+     "loc": "object 136420, accession 1960.285"
+    }
+   ],
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-27754",
+   "kind": "artefact",
+   "label": "Vajracarya priest's crown",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Crowns.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "36.25.2980"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "dated 1630/32"
+    },
+    {
+     "k": "material",
+     "v": "Copper, gold, semi-precious stones"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 12 1/2 in. (31.8 cm); W. 9 in. (22.9 cm); D. 8 7/8 in. (22.5 cm); Wt. 3 lb. 3.6 oz. (1462.8 g)"
+    },
+    {
+     "k": "origin",
+     "v": "Nepalese"
+    },
+    {
+     "k": "credit",
+     "v": "Bequest of George C. Stone, 1935"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/27754",
+     "loc": "object 27754, accession 36.25.2980"
+    }
+   ],
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1650,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-680862",
+   "kind": "manuscript",
+   "label": "Text, folio 2 (verso) from a Kammavacha: Buddhist ordination text",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Text, folio 2 (verso) from a Kammavacha: Buddhist ordination text.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1945.172.2.b"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1800s"
+    },
+    {
+     "k": "material",
+     "v": "Leaf: lacquer and gilding on cloth"
+    },
+    {
+     "k": "dimensions",
+     "v": "Leaf: 12.8 x 56.1 cm (5 1/16 x 22 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Myanmar (Burma)"
+    },
+    {
+     "k": "credit",
+     "v": "Edward L. Whittemore Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1945). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.2.b",
+     "loc": "object 680862, accession 1945.172.2.b"
+    }
+   ],
+   "start": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-40335",
+   "kind": "painting",
+   "label": "Painting",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "32.56"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "8th century"
+    },
+    {
+     "k": "material",
+     "v": "Canvas?"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 13 3/8 × 6 5/8 in. (34 × 16.8 cm) Framed: 22 1/4 × 17 1/8 × 5/8 in. (56.5 × 43.5 × 1.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Central Asia"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1932"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/40335",
+     "loc": "object 40335, accession 32.56"
+    }
+   ],
+   "start": {
+    "y": 700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 799,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38063",
+   "kind": "painting",
+   "label": "Hanging scroll",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "59.179.1"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th century"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; color on canvas(?)"
+    },
+    {
+     "k": "dimensions",
+     "v": "88 × 38 1/4 in. (223.5 × 97.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Thailand"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of J. J. Klejman, 1959"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38063",
+     "loc": "object 38063, accession 59.179.1"
+    }
+   ],
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1799,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-125562",
+   "kind": "statue",
+   "label": "Vajrasattva",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Vajrasattva.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1947.494"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1100s–1200s"
+    },
+    {
+     "k": "material",
+     "v": "bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 18.5 cm (7 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Cambodia, style of Angkor Thom, 12th-13th century"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1947). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1947.494",
+     "loc": "object 125562, accession 1947.494"
+    }
+   ],
+   "start": {
+    "y": 1100,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1299,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38269",
+   "kind": "statue",
+   "label": "Relief fragment",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Deities.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1984.491.7"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. late 9th century"
+    },
+    {
+     "k": "material",
+     "v": "Andesite"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 10 3/16 in. (25.9 cm); W. 12 3/4 in. (32.4 cm); D. 8 7/8 in. (22.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Indonesia (Java)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Cynthia Hazen Polsky, 1984"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38269",
+     "loc": "object 38269, accession 1984.491.7"
+    }
+   ],
+   "start": {
+    "y": 871,
+    "p": "circa"
+   },
+   "end": {
+    "y": 899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38989",
+   "kind": "statue",
+   "label": "Fragment of halo",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Swat Valley, Buddhism, Bodhisattvas.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.142.312"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "6th–7th century"
+    },
+    {
+     "k": "material",
+     "v": "Bronze with silver inlay"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 3 1/4 in. (8.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Pakistan (Northwest Frontier Province (Swat Valley)"
+    },
+    {
+     "k": "credit",
+     "v": "Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38989",
+     "loc": "object 38989, accession 1987.142.312"
+    }
+   ],
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 699,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-151938",
+   "kind": "statue",
+   "label": "Head of a Bodhisattva",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Head of a Bodhisattva.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1984.220"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "75–early 100s CE"
+    },
+    {
+     "k": "material",
+     "v": "red sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 50.8 x 25.4 cm (20 x 10 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Mathura, Kushan period"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Robert H. Ellsworth in memory of Christian Humann"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a gift to the Cleveland Museum of Art (?–1984). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1984.220",
+     "loc": "object 151938, accession 1984.220"
+    }
+   ],
+   "start": {
+    "y": 50,
+    "p": "circa"
+   },
+   "end": {
+    "y": 149,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-123468",
+   "kind": "statue",
+   "label": "Veneration of the Buddha as a Fiery Pillar",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Veneration of the Buddha as a Fiery Pillar.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1943.72"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "200s CE"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 59 cm (23 1/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Southern India, Andhra Pradesh, Nagarjunakonda"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1943). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1943.72",
+     "loc": "object 123468, accession 1943.72"
+    }
+   ],
+   "start": {
+    "y": 200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 299,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-11375",
+   "kind": "artefact",
+   "label": "The Great Statue of Amida Buddha at Kamakura, Known as the Daibutsu, from the Priest's Garden",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "66.143"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1887"
+    },
+    {
+     "k": "material",
+     "v": "Watercolor and gouache on off-white wove paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "19 1/4 x 12 1/2 in. (48.9 x 31.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "American"
+    },
+    {
+     "k": "maker",
+     "v": "John La Farge"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of the family of Maria L. Hoyt, 1966"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/11375",
+     "loc": "object 11375, accession 66.143"
+    }
+   ],
+   "start": {
+    "y": 1887,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-37413",
+   "kind": "artefact",
+   "label": "Portable shrine panel",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Kashmir, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1979.287"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "7th–8th century"
+    },
+    {
+     "k": "material",
+     "v": "Ivory with traces of color"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 2 1/2 (6.4 cm); W. 1 3/4 in. (4.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Jammu and Kashmir, ancient kingdom of Kashmir),"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, Rogers and Seymour Funds; Margery and Harry Kahn and Mr. and Mrs. Peter Findlay Gifts; Gifts of Albert Ten Eyck Gardner, Florance Waterbury and Jacob Weisman, by exchange; Gift of Mrs. Laurent Oppenheim, in memory of her husband, and Gift of Albert Angell Southwick, in memory of Mrs. Charles Waterbury Clark, by exchange; Bequest of Florance Waterbury, in memory of her father, John I. Waterbury and Bequest of Gilbert H. Montague, in memory of his wife, Amy Angell Collier Montague, by exchange, 1979."
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/37413",
+     "loc": "object 37413, accession 1979.287"
+    }
+   ],
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 799,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-152184",
+   "kind": "painting",
+   "label": "Water-Moon Kannon",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Water-Moon Kannon.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1985.110"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1500"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Painting: 104.8 x 44 cm (41 1/4 x 17 5/16 in.); Mounted: 207 x 62.5 cm (81 1/2 x 24 5/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan, Muromachi period (1392–1573)"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?-1985). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1985.110",
+     "loc": "object 152184, accession 1985.110"
+    }
+   ],
+   "start": {
+    "y": 1490,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1510,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-145010",
+   "kind": "painting",
+   "label": "Shakyamuni Emerging from the Mountains",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Shakyamuni Emerging from the Mountains.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1970.2"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1244"
+    },
+    {
+     "k": "material",
+     "v": "hanging scroll; ink on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Painting: 70.7 x 30.3 cm (27 13/16 x 11 15/16 in.); Overall with knobs: 166.4 x 49.9 cm (65 1/2 x 19 5/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "China, Southern Song dynasty (1127–1279)"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1970). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.2",
+     "loc": "object 145010, accession 1970.2"
+    }
+   ],
+   "start": {
+    "y": 1244,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-117657",
+   "kind": "painting",
+   "label": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra).",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1938.301"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)"
+    },
+    {
+     "k": "material",
+     "v": "Covers: Gum tempera, colors, and paper on wood; pages: gum tempera and ink on palm leaves"
+    },
+    {
+     "k": "dimensions",
+     "v": "Covers overall: 6.5 x 57 x 1.5 cm (2 9/16 x 22 7/16 x 9/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Eastern India, Bihar, Vikramashila Monastery. Paintings: Nepal, Kathmandu"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1938). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1938.301",
+     "loc": "object 117657, accession 1938.301"
+    }
+   ],
+   "start": {
+    "y": 1119,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-36451",
+   "kind": "painting",
+   "label": "Illustrated manuscript of the Lotus Sutra, Volume 2",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Bodhisattvas, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1994.207"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1340"
+    },
+    {
+     "k": "material",
+     "v": "Accordion-fold book; gold and silver on indigo-dyed mulberry paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 9 x 4 1/2 in. (22.9 x 11.4 cm) Overall: 13 x 4 1/2 x 7/8 in. (33 x 11.4 x 2.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Korea"
+    },
+    {
+     "k": "maker",
+     "v": "Unidentified artist"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, Lila Acheson Wallace Gift, 1994"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/36451",
+     "loc": "object 36451, accession 1994.207"
+    }
+   ],
+   "start": {
+    "y": 1330,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1350,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38128",
+   "kind": "statue",
+   "label": "Sealing",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "33.50.10"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "9th century"
+    },
+    {
+     "k": "material",
+     "v": "Terracotta"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 7 1/16 in. (18 cm); W. 2 1/2 in. (6.4 cm) D. 13/16 in. (2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Bihar)"
+    },
+    {
+     "k": "credit",
+     "v": "Rogers Fund, 1933"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38128",
+     "loc": "object 38128, accession 33.50.10"
+    }
+   ],
+   "start": {
+    "y": 800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-150999",
+   "kind": "statue",
+   "label": "Bodhisattva Maitreya: The Future Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Bodhisattva Maitreya: The Future Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1982.48"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1100s"
+    },
+    {
+     "k": "material",
+     "v": "silver inlaid with turquoise, copper, brass and gold; gilt bronze lotus"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 32.4 cm (12 3/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "East India, Bengal, Pala period, 12th century"
+    },
+    {
+     "k": "credit",
+     "v": "The Severance and Greta Millikin Purchase Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1982). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1982.48",
+     "loc": "object 150999, accession 1982.48"
+    }
+   ],
+   "start": {
+    "y": 1100,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-521479",
+   "kind": "manuscript",
+   "label": "Leaf from a Buddhist Manuscript (recto)",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Leaf from a Buddhist Manuscript (recto).",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1949.227.1.a"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1700"
+    },
+    {
+     "k": "material",
+     "v": "fiber paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 6.4 cm (2 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Sri Lanka, Singhalese, Late 17th century"
+    },
+    {
+     "k": "credit",
+     "v": "Educational Purchase Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?-–1949). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1949.227.1.a",
+     "loc": "object 521479, accession 1949.227.1.a"
+    }
+   ],
+   "start": {
+    "y": 1690,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1710,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-680863",
+   "kind": "manuscript",
+   "label": "Text, folio 3 (recto) from a Kammavacha: Buddhist ordination text",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Text, folio 3 (recto) from a Kammavacha: Buddhist ordination text.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1945.172.3.a"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1800s"
+    },
+    {
+     "k": "material",
+     "v": "Leaf: lacquer and gilding on cloth"
+    },
+    {
+     "k": "dimensions",
+     "v": "Leaf: 12.8 x 56.1 cm (5 1/16 x 22 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Myanmar (Burma)"
+    },
+    {
+     "k": "credit",
+     "v": "Edward L. Whittemore Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1945). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.3.a",
+     "loc": "object 680863, accession 1945.172.3.a"
+    }
+   ],
+   "start": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38222",
+   "kind": "statue",
+   "label": "Shrine panel",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Gandhara, Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.142.53"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "5th–6th century"
+    },
+    {
+     "k": "material",
+     "v": "Phyllitic brown schist"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 3 1/2 in. (8.9 cm); W. 2 1/4 in. (4.7 cm); D. 1/2 in. (1.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Pakistan (ancient region of Gandhara)"
+    },
+    {
+     "k": "credit",
+     "v": "Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38222",
+     "loc": "object 38222, accession 1987.142.53"
+    }
+   ],
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 599,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-144780",
+   "kind": "statue",
+   "label": "Bust of Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Bust of Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1969.56"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 700"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 60.6 x 34.3 cm (23 7/8 x 13 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Central Thailand, Dvaravati, Mon-Dvaravati style, 7th-9th Century"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1969.56",
+     "loc": "object 144780, accession 1969.56"
+    }
+   ],
+   "start": {
+    "y": 690,
+    "p": "circa"
+   },
+   "end": {
+    "y": 710,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38411",
+   "kind": "statue",
+   "label": "Votive offering",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "20.70"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "10th–11th century"
+    },
+    {
+     "k": "material",
+     "v": "Schist"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 8 1/2 in. (21.6 cm); W. 6 1/4 in. (15.9 cm); D. 6 1/4 in. (15.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Bihar"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Paul Mallon, 1920"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38411",
+     "loc": "object 38411, accession 20.70"
+    }
+   ],
+   "start": {
+    "y": 900,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1099,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-145408",
+   "kind": "statue",
+   "label": "Seated Shakyamuni Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Seated Shakyamuni Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1970.63"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 120 CE"
+    },
+    {
+     "k": "material",
+     "v": "red mottled sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 51.4 cm (20 1/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Northern India, Uttar Pradesh, Mathura, Kushan period"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1970). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.63",
+     "loc": "object 145408, accession 1970.63"
+    }
+   ],
+   "start": {
+    "y": 80,
+    "p": "circa"
+   },
+   "end": {
+    "y": 135,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-121665",
+   "kind": "statue",
+   "label": "Altarpiece with Buddha Enthroned",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Altarpiece with Buddha Enthroned.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1942.149"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "mid-1100s"
+    },
+    {
+     "k": "material",
+     "v": "bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 26.8 cm (10 9/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Cambodia, found in Vietnam, near Ho Chi Minh City, Reign of Suryavarman II, Angkor Wat Period, 1st half 12th Century"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1942). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.149",
+     "loc": "object 121665, accession 1942.149"
+    }
+   ],
+   "start": {
+    "y": 1140,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1160,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-145182",
+   "kind": "statue",
+   "label": "Buddha's Previous Life as a Woodpecker: Javasakunda Jataka",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Buddha's Previous Life as a Woodpecker: Javasakunda Jataka.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1970.350"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 175–225 CE"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 30.7 x 54.2 x 9.6 cm (12 1/16 x 21 5/16 x 3 3/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Southern India, Andhra Pradesh, possibly Amaravati, Satavahana period (100s BC-AD 200s)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of George P. Bickford"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a gift to the Cleveland Museum of Art (?–1970). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.350",
+     "loc": "object 145182, accession 1970.350"
+    }
+   ],
+   "start": {
+    "y": 175,
+    "p": "circa"
+   },
+   "end": {
+    "y": 225,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-25721",
+   "kind": "artefact",
+   "label": "Sword guard (Tsuba) Depicting Bodhidharma Facing a Wall (面壁達磨図鐔)",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Men.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "91.1.803"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1615–1868"
+    },
+    {
+     "k": "material",
+     "v": "Copper alloy (sentoku), copper-gold alloy (shakudō), gold"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 3 1/8 in. (7.9 cm); W. 3 1/16 in. (7.8 cm); thickness 3/8 in. (1 cm); Wt. 6.9 oz. (195.6 g)"
+    },
+    {
+     "k": "origin",
+     "v": "Japanese"
+    },
+    {
+     "k": "credit",
+     "v": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/25721",
+     "loc": "object 25721, accession 91.1.803"
+    }
+   ],
+   "start": {
+    "y": 1590,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1900,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-153850",
+   "kind": "painting",
+   "label": "Lohans",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Lohans.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1988.103"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1300–1350"
+    },
+    {
+     "k": "material",
+     "v": "color and gold on cotton"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 72 x 34 cm (28 3/8 x 13 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Sino-Tibetan, Yuan dynasty (1271-1368)"
+    },
+    {
+     "k": "credit",
+     "v": "Leonard C. Hanna Jr. Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1988). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1988.103",
+     "loc": "object 153850, accession 1988.103"
+    }
+   ],
+   "start": {
+    "y": 1300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1350,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-133068",
+   "kind": "painting",
+   "label": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array).",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1955.49"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1000s-1100s"
+    },
+    {
+     "k": "material",
+     "v": "Gum tempera and ink on palm leaves"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 4.2 x 52.4 cm (1 5/8 x 20 5/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Nepal"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1955). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1955.49",
+     "loc": "object 133068, accession 1955.49"
+    }
+   ],
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-36021",
+   "kind": "painting",
+   "label": "Luohan",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Men, Buddhism.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "13.220.104"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "15th century?"
+    },
+    {
+     "k": "material",
+     "v": "Hanging scroll; ink and color on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 46 3/8 × 18 1/2 in. (117.8 × 47 cm) Overall with mounting: 83 × 24 1/2 in. (210.8 × 62.2 cm) Overall with knobs: 83 × 28 1/4 in. (210.8 × 71.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China"
+    },
+    {
+     "k": "maker",
+     "v": "Guanxiu"
+    },
+    {
+     "k": "credit",
+     "v": "John Stewart Kennedy Fund, 1913"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/36021",
+     "loc": "object 36021, accession 13.220.104"
+    }
+   ],
+   "start": {
+    "y": 1400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1499,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-73823",
+   "kind": "painting",
+   "label": "Banner with Bodhisattva, possibly Mahamayuri",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Bodhisattvas, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2007.294a, b"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "9th–10th century"
+    },
+    {
+     "k": "material",
+     "v": "Ink and pigment on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "22 1/2 x 11 in. (57 x 28 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China (Dunhuang area, Gansu Province)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, The Vincent Astor Foundation Gift, 2007"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/73823",
+     "loc": "object 73823, accession 2007.294a, b"
+    }
+   ],
+   "start": {
+    "y": 800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 999,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-143170",
+   "kind": "statue",
+   "label": "Bodhisattva Padmapani",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Bodhisattva Padmapani.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1967.149"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "900s"
+    },
+    {
+     "k": "material",
+     "v": "bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 7.3 cm (2 7/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Java, predating Nganjuk style, 10th century"
+    },
+    {
+     "k": "credit",
+     "v": "Edward L. Whittemore Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1967). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1967.149",
+     "loc": "object 143170, accession 1967.149"
+    }
+   ],
+   "start": {
+    "y": 900,
+    "p": "circa"
+   },
+   "end": {
+    "y": 999,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-147047",
+   "kind": "statue",
+   "label": "Maitreya: The Buddha of the Future",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Maitreya: The Buddha of the Future.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1972.7"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "600s"
+    },
+    {
+     "k": "material",
+     "v": "bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 28.2 cm (11 1/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Cambodia"
+    },
+    {
+     "k": "credit",
+     "v": "John L. Severance Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1972). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1972.7",
+     "loc": "object 147047, accession 1972.7"
+    }
+   ],
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 699,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-123171",
+   "kind": "statue",
+   "label": "Adoring Attendant from a Buddhist Shrine",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Adoring Attendant from a Buddhist Shrine.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1943.395"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 300s–400s CE"
+    },
+    {
+     "k": "material",
+     "v": "stucco"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 54.6 cm (21 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Afghanistan, Gandhara, Kushan"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (at least by 1942–43). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1943.395",
+     "loc": "object 123171, accession 1943.395"
+    }
+   ],
+   "start": {
+    "y": 300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 499,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-148703",
+   "kind": "photograph",
+   "label": "The Paranirvana of Buddha, Gal Vihara, Polonnaruva, Ceylon",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: The Paranirvana of Buddha, Gal Vihara, Polonnaruva, Ceylon.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1976.156"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1870–71"
+    },
+    {
+     "k": "material",
+     "v": "albumen print"
+    },
+    {
+     "k": "dimensions",
+     "v": "Image: 21.4 x 28.2 cm (8 7/16 x 11 1/8 in.); Matted: 35.6 x 45.7 cm (14 x 18 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "England, 19th century"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Louise S. Richards"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a gift to the Cleveland Museum of Art (?–1976). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1976.156",
+     "loc": "object 148703, accession 1976.156"
+    }
+   ],
+   "start": {
+    "y": 1870,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1871,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-153761",
+   "kind": "metalwork",
+   "label": "Plaque with the Image of Medicine Buddha Triad",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Plaque with the Image of Medicine Buddha Triad.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1987.59"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "676–935"
+    },
+    {
+     "k": "material",
+     "v": "embossed copper plate covered with gold leaf"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 11.5 x 11 cm (4 1/2 x 4 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Korea, Unified Silla period (676-935)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (1977–1987). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1987.59",
+     "loc": "object 153761, accession 1987.59"
+    }
+   ],
+   "start": {
+    "y": 676,
+    "p": "circa"
+   },
+   "end": {
+    "y": 935,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-680864",
+   "kind": "manuscript",
+   "label": "Text, folio 3 (verso) from a Kammavacha: Buddhist ordination text",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Text, folio 3 (verso) from a Kammavacha: Buddhist ordination text.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1945.172.3.b"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1800s"
+    },
+    {
+     "k": "material",
+     "v": "Leaf: lacquer and gilding on cloth"
+    },
+    {
+     "k": "dimensions",
+     "v": "Leaf: 12.8 x 56.1 cm (5 1/16 x 22 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Myanmar (Burma)"
+    },
+    {
+     "k": "credit",
+     "v": "Edward L. Whittemore Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1945). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.3.b",
+     "loc": "object 680864, accession 1945.172.3.b"
+    }
+   ],
+   "start": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-136332",
+   "kind": "painting",
+   "label": "Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1960.206"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1450"
+    },
+    {
+     "k": "material",
+     "v": "Gum tempera and gold on cotton"
+    },
+    {
+     "k": "dimensions",
+     "v": "Framed: 74.8 x 59.8 cm (29 7/16 x 23 9/16 in.); Overall: 57.5 x 50.2 cm (22 5/8 x 19 3/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Central Tibet, Ngor monastery"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase from the J. H. Wade Fund"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1960). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1960.206",
+     "loc": "object 136332, accession 1960.206"
+    }
+   ],
+   "start": {
+    "y": 1445,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1455,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-38305",
+   "kind": "statue",
+   "label": "Lintel",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1984.491.12"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "12th century"
+    },
+    {
+     "k": "material",
+     "v": "Sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 24 in. (61.5 cm); W. 49 1/2 in. (125.7 cm); D. 5 3/4 in. (14.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Thailand or Cambodia"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Cynthia Hazen Polsky, 1984"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/38305",
+     "loc": "object 38305, accession 1984.491.12"
+    }
+   ],
+   "start": {
+    "y": 1100,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-39489",
+   "kind": "statue",
+   "label": "Architectural element",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Buddhism, Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1997.138"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. late 10th–early 11th century"
+    },
+    {
+     "k": "material",
+     "v": "Stone"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 16 15/16 in. (43 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "India (Bihar)"
+    },
+    {
+     "k": "credit",
+     "v": "Purchase, Friends of Asian Art Gifts, 1997"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/39489",
+     "loc": "object 39489, accession 1997.138"
+    }
+   ],
+   "start": {
+    "y": 967,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1033,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/cleveland-125056",
+   "kind": "statue",
+   "label": "Fragment of Head of Buddha",
+   "file": "datasets/museums/cleveland-data.json",
+   "tie": "The Cleveland Museum of Art gives this title: Fragment of Head of Buddha.",
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1946.492"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "400s CE"
+    },
+    {
+     "k": "material",
+     "v": "sandstone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 16 cm (6 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "India, Sarnath, Gupta Period (320-647)"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of the John Huntington Art and Polytechnic Trust"
+    },
+    {
+     "k": "history",
+     "v": "The museum records a sale to the Cleveland Museum of Art (?-1946). The catalogue does not say how it left its place of origin."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1946.492",
+     "loc": "object 125056, accession 1946.492"
+    }
+   ],
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 499,
+    "p": "circa"
+   }
+  },
+  {
+   "id": "object/met-39616",
+   "kind": "artefact",
+   "label": "Seated luohan (arhat) in a grotto",
+   "file": "datasets/museums/MetObjects.csv",
+   "tie": "The Metropolitan Museum of Art indexes the object under Men, Landscapes.",
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "02.18.917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th–19th century"
+    },
+    {
+     "k": "material",
+     "v": "Lapis lazuli"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 7 1/8 in. (18.1 cm); W. 10 in. (25.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "China"
+    },
+    {
+     "k": "credit",
+     "v": "Gift of Heber R. Bishop, 1902"
+    },
+    {
+     "k": "history",
+     "v": "The catalogue entry gives no account of how the object left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "https://www.metmuseum.org/art/collection/search/39616",
+     "loc": "object 39616, accession 02.18.917"
+    }
+   ],
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   }
+  }
+ ]
+}
