@@ -32,7 +32,7 @@ ${p.own ? p.main : h`<div class="plain-page"><div class="knot" data-rel="receive
 <footer class="site-foot">
 <nav id="parts" class="parts" aria-label="Parts of the museum, again" tabindex="-1"><ul>${navItems(p.nav.map((n) => ({ ...n, current: false })))}</ul></nav>
 <p>${f.unchecked} ${links(f.about)}</p>
-<p>${links([f.names, ...f.lists, ...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : [])])}${f.email ? h` · <a href="mailto:${f.email}">${f.email}</a>` : ''} · <a href="${f.code[0]}" rel="external">${f.code[1]}</a></p>
+<p>${links([f.names, ...f.lists, ...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : []), ...(f.shop ? [f.shop] : [])])}${f.email ? h` · <a href="mailto:${f.email}">${f.email}</a>` : ''} · <a href="${f.code[0]}" rel="external">${f.code[1]}</a></p>
 <p>The museums stand side by side: <a href="${f.parent.url}" rel="external">${f.parent.name}</a>${f.sisters.map((s) => h` · ${s.url ? h`<a href="${s.url}" rel="external">${s.name}</a>` : s.name}`)}</p>
 <p>${f.terms}</p>
 </footer>`;
