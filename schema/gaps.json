@@ -1141,7 +1141,10 @@
   {
    "id": "axis/arts/the-image-of-the-buddha-from-sign",
    "under": "Arts",
-   "name": "the image of the Buddha from sign to figure"
+   "name": "the image of the Buddha from sign to figure",
+   "has": [
+    "topic/reading-early-buddhist-reliefs"
+   ]
   },
   {
    "id": "axis/arts/ajanta-dunhuang-bagan-borobudur-sokkuram",

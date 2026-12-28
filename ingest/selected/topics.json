@@ -434,6 +434,27 @@
      "tradition/tibetan-buddhism"
     ]
    ]
+  },
+  {
+   "id": "topic/reading-early-buddhist-reliefs",
+   "label": "The Buddha in early reliefs",
+   "kind": "custom",
+   "file": "articles/doaj/buddhist-art.jsonl",
+   "tie": "Some early Buddhist reliefs tell a story without showing the Buddha in human form.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Cibele E.V. Aldrovandi, 2002, abstract of Aniconism revised: different approaches for interpreting early Buddhist art",
+     "url": "https://doaj.org/article/65efd12446be4e00a69f7b91c96a4c71"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Cibele Aldrovandi explains how European scholars developed the aniconic theory to explain this absence. Some nineteenth-century scholars held that depicting the Buddha as a person required Greek and Roman influence in Gandhara. Aldrovandi points to twentieth-century research placing the first such images in Mathura and notes that interpretations of the early reliefs have diversified since the 1980s.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
