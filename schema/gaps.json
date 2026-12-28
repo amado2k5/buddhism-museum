@@ -1126,7 +1126,12 @@
   {
    "id": "axis/practice/food-tea-gardens",
    "under": "Practice",
-   "name": "food, tea, gardens"
+   "name": "food, tea, gardens",
+   "has": [
+    "topic/meat-in-tibetan-monasteries",
+    "topic/tea-in-the-urasenke-tradition",
+    "topic/zen-and-japanese-gardens"
+   ]
   },
   {
    "id": "axis/arts/stupa-pagoda-chorten-cave-temple-vihara-wat",
