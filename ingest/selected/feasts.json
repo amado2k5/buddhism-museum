@@ -71,7 +71,7 @@
    "unfiled": "The sources of this feast may be cited only; no words of them are copied",
    "kind": "feast",
    "label": "Hana-matsuri, the Flower Festival",
-   "desc": "The birthday of the Buddha in Japan, on 8 April. An image of the Buddha as a child stands in a small house of flowers, and sweet tea is poured over it.",
+   "desc": "The Sōtō Zen calendar in Japan marks the birthday of the Buddha on 8 April. An image of the Buddha as a child stands in a small house of flowers, and sweet tea is poured over it.",
    "src": [
     {
      "id": "source/soto-zen-event-calendar",
@@ -236,7 +236,7 @@
    "unfiled": "The sources of this feast may be cited only; no words of them are copied",
    "kind": "commemoration",
    "label": "Obon",
-   "desc": "Days in summer when families in Japan welcome their dead, make offerings at home and at the temple, and send them off with fire or small boats.",
+   "desc": "The Sōtō Zen calendar describes summer days when families in Japan welcome their dead, make offerings at home and at the temple, and send them off with fire or small boats.",
    "src": [
     {
      "id": "source/soto-zen-event-calendar",
