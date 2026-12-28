@@ -618,7 +618,10 @@
   {
    "id": "axis/time/ashoka",
    "under": "Time",
-   "name": "Ashoka"
+   "name": "Ashoka",
+   "has": [
+    "topic/ashoka-and-his-edicts"
+   ]
   },
   {
    "id": "axis/time/gandhara-and-the-first-images",
@@ -661,7 +664,10 @@
   {
    "id": "axis/time/tibets-first-and-second-spreading",
    "under": "Time",
-   "name": "Tibet's first and second spreading"
+   "name": "Tibet's first and second spreading",
+   "has": [
+    "topic/tibetan-scriptures-in-ladakh"
+   ]
   },
   {
    "id": "axis/time/angkor-and-pagan",
@@ -1044,12 +1050,18 @@
   {
    "id": "axis/practice/meditation-in-its-many-schools",
    "under": "Practice",
-   "name": "meditation in its many schools"
+   "name": "meditation in its many schools",
+   "has": [
+    "topic/women-learning-meditation"
+   ]
   },
   {
    "id": "axis/practice/chanting-nembutsu-daimoku-mantra",
    "under": "Practice",
-   "name": "chanting, nembutsu, daimoku, mantra"
+   "name": "chanting, nembutsu, daimoku, mantra",
+   "has": [
+    "topic/chanting-the-lotus-sutra-title"
+   ]
   },
   {
    "id": "axis/practice/merit-offerings-release-of-animals",
@@ -1083,12 +1095,18 @@
   {
    "id": "axis/practice/funerals-relics-memorial-rites",
    "under": "Practice",
-   "name": "funerals, relics, memorial rites"
+   "name": "funerals, relics, memorial rites",
+   "has": [
+    "topic/forty-nine-day-funeral-rites"
+   ]
   },
   {
    "id": "axis/practice/pilgrimage-the-four-places-the-shikoku-88",
    "under": "Practice",
-   "name": "pilgrimage: the four places, the Shikoku 88, Kailash, Wutai, Adam's Peak"
+   "name": "pilgrimage: the four places, the Shikoku 88, Kailash, Wutai, Adam's Peak",
+   "has": [
+    "topic/thudong-pilgrimage"
+   ]
   },
   {
    "id": "axis/practice/food-tea-gardens",
@@ -1137,7 +1155,10 @@
   {
    "id": "axis/arts/chant-of-all-the-traditions-cham-butoh",
    "under": "Arts",
-   "name": "chant of all the traditions, cham, butoh and new music"
+   "name": "chant of all the traditions, cham, butoh and new music",
+   "has": [
+    "topic/chogye-temple-chant"
+   ]
   },
   {
    "id": "axis/arts/robes-manuscripts-on-palm-leaf-and-birch",

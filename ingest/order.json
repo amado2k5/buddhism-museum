@@ -41,6 +41,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "objects"
+  },
+  {
+   "name": "topics",
+   "run": "selected",
+   "list": "topics",
+   "stage": "objects"
   }
  ]
 }

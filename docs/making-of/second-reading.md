@@ -74,3 +74,11 @@ The second reading covered the metadata in the passage packets. Codex checked th
 The first prayer in the introduction of Minor Tibetan Texts I is described as daily. The passage here is the alternative prayer, which invokes Tsongkhapa alone. The new label gives the subject and the record points to the edition containing it. The title page identifies Johan van Manen and the Asiatic Society of Bengal. [Project Gutenberg 67451](https://www.gutenberg.org/ebooks/67451)
 
 The individual versions of the Sutta Nipāta and Therīgāthā carry their own terms. The Pali is marked public domain and the translations carry CC0. The version files include language codes. The source for Suzuki is in the packet with the passage. The work records for the Heart Sutra, the Jatakamala and Ambedkar’s book cite their sources directly. The attribution to Fahai is the account of the Platform Sutra. The title of the Heart Sutra is indexed under Tohoku 21.
+
+## Subject entries · Gemini, 28 December 2026
+
+Gemini read the new entries against the attached abstracts and raised questions about the links. Codex compared the claims to the catalogue records and added sources where needed. The entries give examples from the studies. No person has checked them.
+
+The site at Sanchi now has its own source. The Thai pilgrimage entry distinguishes a second study of a stupa from the journey to Indonesia. The two chant entries distinguish daily temple chant from the title of the Lotus Sutra. The other examples cover a Korean funeral rite, women learning meditation and manuscripts in Ladakh. [Sanchi](https://whc.unesco.org/en/list/524/)
+
+The follow-up question concerned the age of the pillar. UNESCO’s statement of outstanding universal value identifies Ashoka’s column as the oldest surviving monument at Sanchi. The journal abstract supports the account of the edicts.

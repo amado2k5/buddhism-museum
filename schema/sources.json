@@ -1666,6 +1666,22 @@
    "lic": "cc0",
    "url": "https://github.com/metmuseum/openaccess",
    "publisher": "The Metropolitan Museum of Art"
+  },
+  {
+   "id": "source/doaj",
+   "kind": "database",
+   "label": "Directory of Open Access Journals, article records",
+   "lic": "cc0",
+   "url": "https://doaj.org/",
+   "publisher": "DOAJ"
+  },
+  {
+   "id": "source/unesco-sanchi",
+   "kind": "reference",
+   "label": "Buddhist Monuments at Sanchi",
+   "url": "https://whc.unesco.org/en/list/524/",
+   "lic": "read-only",
+   "publisher": "UNESCO World Heritage Centre"
   }
  ]
 }
