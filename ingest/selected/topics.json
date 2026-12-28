@@ -326,6 +326,87 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/shodo-and-zen",
+   "label": "Japanese calligraphy and Zen",
+   "kind": "art-form",
+   "file": "articles/doaj/japanese-buddhism.jsonl",
+   "tie": "Shodō is the Japanese art of calligraphy.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Ioana-Ciliana Tudorică, 2020, abstract of TRACES OF ZEN BUDDHISM WITHIN JAPANESE CALLIGRAPHY – A CULTURAL SEMIOTIC PERSPECTIVE",
+     "url": "https://doaj.org/article/494d4edde7f34803b64a15a3fb7e3f94"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Ioana-Ciliana Tudorică compares the practice of shodō with Zen spirituality and philosophy. She examines three works by Rodica Frențiu to show the similarities she finds between the two.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/japanese-buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "topic/meiji-world-literature",
+   "label": "Buddhism and world literature in Meiji Japan",
+   "kind": "history",
+   "file": "articles/doaj/japanese-buddhism.jsonl",
+   "tie": "After the Meiji Restoration, Japanese Buddhists faced the rise of State Shinto and the spread of Christianity.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Xiaoyao Ye, 2026, abstract of “World Literature” and the Civilizational Consciousness of Meiji Buddhism: Ashizu Jitsuzen and Genuine Philosophy of Killing and Activating Freedom",
+     "url": "https://doaj.org/article/aed1d03d8fbe465c9bd8b71375bf5056"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Xiaoyao Ye studies how Ashizu Jitsuzen discussed world literature in a book published in 1890. Ye asks how Buddhist thinkers used inherited texts to understand their place in the modern world.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/japanese-buddhism"
+    ]
+   ]
+  },
+  {
+   "id": "topic/xuanzang-and-bodhidharma",
+   "label": "Stories of Xuanzang and Bodhidharma",
+   "kind": "history",
+   "file": "articles/doaj/buddhist-pilgrimage.jsonl",
+   "tie": "Ian McIntosh studies the Chinese monk Xuanzang and the Indian Chan teacher Bodhidharma.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Ian McIntosh, abstract of Xuanzang and Bodhidharma: Pilgrimage and peace-building in Buddhist China and India",
+     "url": "https://doaj.org/article/b1cf00425a5f4f868f2428e819fb6b9a"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "McIntosh examines stories about the two monks and the places that drew pilgrims. He argues that stories about the monks helped pilgrims form lasting ties between India and China.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/chan"
+    ]
+   ]
   }
  ]
 }

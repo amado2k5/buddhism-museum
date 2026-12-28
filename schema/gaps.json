@@ -654,7 +654,10 @@
   {
    "id": "axis/time/xuanzang-yijing-faxian-and-their-women-contemporaries",
    "under": "Time",
-   "name": "Xuanzang, Yijing, Faxian and their women contemporaries"
+   "name": "Xuanzang, Yijing, Faxian and their women contemporaries",
+   "has": [
+    "topic/xuanzang-and-bodhidharma"
+   ]
   },
   {
    "id": "axis/time/the-age-of-nalanda",
@@ -702,7 +705,10 @@
   {
    "id": "axis/time/meiji-persecution-war-and-zen",
    "under": "Time",
-   "name": "Meiji persecution, war and Zen"
+   "name": "Meiji persecution, war and Zen",
+   "has": [
+    "topic/meiji-world-literature"
+   ]
   },
   {
    "id": "axis/time/revolutions-china-mongolia-cambodia-tibet",
@@ -1156,7 +1162,10 @@
   {
    "id": "axis/arts/calligraphy-ink-painting-prints",
    "under": "Arts",
-   "name": "calligraphy, ink painting, prints"
+   "name": "calligraphy, ink painting, prints",
+   "has": [
+    "topic/shodo-and-zen"
+   ]
   },
   {
    "id": "axis/arts/chant-of-all-the-traditions-cham-butoh",
