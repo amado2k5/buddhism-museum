@@ -44,3 +44,17 @@ Gemini read the first twelve feast records on 27 December 2026. The [report](sec
 | Tibetan and Myanmar date software | Both local licence files state MIT. The programs were run to supply calendar facts. The catalogue keeps the citations separate from the software licence. |
 | Vesak | The record is in the next packet. It covers Myanmar, Thailand and Sri Lanka. |
 | Regional gaps | The first packet does not establish practice in other regions. The remaining records and sources need separate review. |
+
+
+## R-06, second packet
+
+Gemini reviewed five records on 27 December 2026. The response appeared in chat. These notes give the questions and checks against the source files.
+
+| Subject | Decision |
+|---|---|
+| Songkran | Eliot, volume III, lines 3955–3960, describes washing images and honouring relatives and monks. The abstract of Abdullah and colleagues describes the community rite in Malaysia and discusses tourism. The record now names the study and avoids a claim about both countries. |
+| Ullambana | Eliot, volume III, lines 11269–11284, describes the day and credits Amogha. The record now names Eliot. |
+| Uposatha | Eliot, volume I, line 11747, gives the eight precepts. Volume III, lines 14370–14373, describes the recitations. The Sri Lankan calendar lists the Poya holidays. The record now attributes the Chinese practice to Eliot’s account of 1921. |
+| Vassa | The Metta calendar gives 30 July and 26 October for the Thai orders. Mindrolling lists 29 July as the start of the 45-day retreat. |
+| Vesak | The Sri Lankan calendar gives 1 May, Metta gives 31 May, and Myanmar’s public holiday notice gives 30 April. The record distinguishes the spellings Kasong and Kason. |
+| Sources | The source indices start at zero. The records contain the description references in x.s, which the review packet omitted. The Myanmar calendar table is in the first packet. |
