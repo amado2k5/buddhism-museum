@@ -90,3 +90,7 @@ Ting Li’s abstract names Khotan as a source of the images and Dunhuang as a po
 ## Further topics · Gemini, 28 December 2026
 
 The palm-leaf study concerns material in Yunnan. The link now goes to the folio that the Metropolitan Museum of Art describes as ink and colour on palm leaf. The study compares leaves before and after processing. The proposed reason for the omissions in the two Oirat manuscripts is an inference.
+
+## Further topics · Gemini, 28 December 2026
+
+The paper about Xuanzang and Bodhidharma discusses the stories that drew pilgrims to the sites. The calligraphy entry now includes Zen spirituality and philosophy. The Meiji entry names the year of the publication studied by Ye.
