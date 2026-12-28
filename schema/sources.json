@@ -1682,6 +1682,24 @@
    "url": "https://whc.unesco.org/en/list/524/",
    "lic": "read-only",
    "publisher": "UNESCO World Heritage Centre"
+  },
+  {
+   "id": "source/article-ffadcee49c70",
+   "kind": "article",
+   "label": "Buddhist Modernism in the Philippines: Emerging Localization of Humanistic Buddhism",
+   "desc": "Aristotle Chan Dy. Religions, 2022",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel13030220",
+   "publisher": "Religions"
+  },
+  {
+   "id": "source/article-5ddbf348a0b9",
+   "kind": "article",
+   "label": "Environmental Revolution in Contemporary Buddhism: The Interbeing of Individual and Collective Consciousness in Ecology",
+   "desc": "Hui  Ling Lim. Religions, 2019",
+   "lic": "link-only",
+   "url": "https://doi.org/10.3390/rel10020120",
+   "publisher": "Religions"
   }
  ]
 }

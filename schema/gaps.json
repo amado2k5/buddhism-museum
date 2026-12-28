@@ -726,7 +726,11 @@
   {
    "id": "axis/time/today",
    "under": "Time",
-   "name": "today"
+   "name": "today",
+   "has": [
+    "topic/humanistic-buddhism-in-the-philippines",
+    "topic/interbeing-and-climate-change"
+   ]
   },
   {
    "id": "axis/regions/the-ganges-plain-and-lumbini",
