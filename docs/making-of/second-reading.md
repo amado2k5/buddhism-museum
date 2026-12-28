@@ -26,3 +26,21 @@ Gemini saw the packets, which did not print every line that carries a sentence. 
 | 16 | sil-mata | Corrected: Silva 2023, page 7 of the pdf, names the "precept mothers" and calls them an alternative order. It does not speak of their rules, so that part is gone. |
 | 17 | theravada-in-cambodia | Corrected: the finding is of one district, and the sentence now says so (summary of judgement, paragraphs 35 and 36). |
 | 18 | vietnamese-buddhism | Corrected: most Buddhists follow Pure Land practice (DOAJ 502a92dd9207). "Side by side" is gone. |
+
+
+## R-06, first packet
+
+Gemini read the first twelve feast records on 27 December 2026. The [report](second-reading-r06-1-gemini.md) distinguishes sources opened from those it could not reach.
+
+| Subject | Decision |
+|---|---|
+| Asalha Puja and Magha Puja | The Thai dates agree with the calendar for the two orders. The records identify the Thai Buddhist year. |
+| Chötrul Düchen, Saga Dawa, Chökhor Düchen and Lhabab Düchen | The month numbers come from the Phugpa tables. Mindrolling supplies the dates compared in 2026. Each table states its limits. |
+| Losar | The two published dates agree. The remaining years are computations. |
+| Hana-matsuri and Obon | Both descriptions now identify the Sōtō Zen calendar directly. The source gives no basis for a claim about how widely the practice occurs. |
+| Kagyu Monlam | Krajewska, page 2, describes the two gatherings in Bodh Gaya and the lineage division. |
+| Kathina | Eliot, volume 3, line 3969, gives the inscription and the month. Yan and Liu’s figure caption gives October 2025. |
+| Sorensen and Iso | These citations use facts alone. The catalogue keeps the more restrictive terms pending a versioned licence statement. |
+| Tibetan and Myanmar date software | Both local licence files state MIT. The programs were run to supply calendar facts. The catalogue keeps the citations separate from the software licence. |
+| Vesak | The record is in the next packet. It covers Myanmar, Thailand and Sri Lanka. |
+| Regional gaps | The first packet does not establish practice in other regions. The remaining records and sources need separate review. |
