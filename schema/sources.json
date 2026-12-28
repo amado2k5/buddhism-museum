@@ -1700,6 +1700,22 @@
    "lic": "link-only",
    "url": "https://doi.org/10.3390/rel10020120",
    "publisher": "Religions"
+  },
+  {
+   "id": "source/mahavamsa-geiger-1912",
+   "kind": "book",
+   "label": "The Mahavamsa or the Great Chronicle of Ceylon, translated by Wilhelm Geiger with Mabel Haynes Bode, 1912",
+   "lic": "pd",
+   "url": "https://archive.org/details/mahavamsagreatch00geigrich",
+   "publisher": "Oxford University Press"
+  },
+  {
+   "id": "source/vinaya-texts-part-three",
+   "kind": "book",
+   "label": "Vinaya Texts, part III, translated by T. W. Rhys Davids and Hermann Oldenberg, 1885",
+   "lic": "pd",
+   "url": "https://archive.org/details/vinayatexts03davi",
+   "publisher": "Oxford University Press"
   }
  ]
 }
