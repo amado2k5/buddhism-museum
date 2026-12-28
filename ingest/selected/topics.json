@@ -254,6 +254,78 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/palm-leaf-and-moisture",
+   "label": "Palm leaves and moisture",
+   "kind": "art-form",
+   "file": "articles/doaj/buddhist-manuscripts.jsonl",
+   "tie": "Palm leaves carried Buddhist texts in East and Southeast Asia.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Dehao Yu, 2024, abstract of The effect of traditional processing craft on the hygroscopicity of palm leaf manuscripts",
+     "url": "https://doaj.org/article/9dc3453c271845718b43f9dbe35f058a"
+    },
+    {
+     "id": "source/met-open-access",
+     "loc": "object 37976, accession 52.93.1, medium",
+     "url": "https://www.metmuseum.org/art/collection/search/37976"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "object/met-37976",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Dehao Yu studied how palm leaves absorb moisture before and after traditional processing. The study found that processing improved resistance to humidity and made the leaves easier to write on.",
+     "s": 0
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "The Metropolitan Museum of Art describes its folio as ink and colour on palm leaf."
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/two-oirat-copies",
+   "label": "Two Oirat copies of the Precepts of Manjushri",
+   "kind": "subject",
+   "file": "articles/doaj/buddhist-manuscripts.jsonl",
+   "tie": "A study of the writings of Kalmyk Buddhist priests compares two Oirat copies of a text on precepts.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Delyash N. Muzraeva, 2021, abstract of Precepts of the Omniscient [Manjushri]: Two Oirat Manuscript Copies from the Collection of N. D. Kichikov Revisited (A Case Study of Materials from Ketchenery Museum of Local History and Lore)",
+     "url": "https://doaj.org/article/c8eb357457234c55b8723fd0a8edc8ae"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/kalmyk-buddhism"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Delyash N. Muzraeva compares two manuscripts in the collection of N. D. Kichikov at the Ketchenery Museum. Both have gaps. The study suggests that one scribe may have omitted passages addressed to monks because the readers were laypeople.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
