@@ -1,0 +1,1664 @@
+{
+ "v": 1,
+ "about": "Catalogue photographs with alt text from visual inspection. No person has checked these records.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "media/cleveland-117657",
+   "kind": "photograph",
+   "label": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines",
+   "file": "images/museums/cleveland/117657.jpg",
+   "page": "https://clevelandart.org/art/1938.301",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1938.301",
+     "loc": "object 117657"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-117658",
+   "kind": "photograph",
+   "label": "Bottom cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+   "file": "images/museums/cleveland/117658.jpg",
+   "page": "https://clevelandart.org/art/1938.301.189.b",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1938.301.189.b",
+     "loc": "object 117658"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-121212",
+   "kind": "photograph",
+   "label": "Head of Buddha",
+   "file": "images/museums/cleveland/121212.jpg",
+   "page": "https://clevelandart.org/art/1942.1087",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.1087",
+     "loc": "object 121212"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-121665",
+   "kind": "photograph",
+   "label": "Altarpiece with Buddha Enthroned",
+   "file": "images/museums/cleveland/121665.jpg",
+   "page": "https://clevelandart.org/art/1942.149",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.149",
+     "loc": "object 121665"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-123171",
+   "kind": "photograph",
+   "label": "Adoring Attendant from a Buddhist Shrine",
+   "file": "images/museums/cleveland/123171.jpg",
+   "page": "https://clevelandart.org/art/1943.395",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1943.395",
+     "loc": "object 123171"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-123468",
+   "kind": "photograph",
+   "label": "Veneration of the Buddha as a Fiery Pillar",
+   "file": "images/museums/cleveland/123468.jpg",
+   "page": "https://clevelandart.org/art/1943.72",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1943.72",
+     "loc": "object 123468"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-124171",
+   "kind": "photograph",
+   "label": "Kammavacha: Buddhist Ordination Text",
+   "file": "images/museums/cleveland/124171.jpg",
+   "page": "https://clevelandart.org/art/1945.172",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172",
+     "loc": "object 124171"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-125056",
+   "kind": "photograph",
+   "label": "Fragment of Head of Buddha",
+   "file": "images/museums/cleveland/125056.jpg",
+   "page": "https://clevelandart.org/art/1946.492",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1946.492",
+     "loc": "object 125056"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-125562",
+   "kind": "photograph",
+   "label": "Vajrasattva",
+   "file": "images/museums/cleveland/125562.jpg",
+   "page": "https://clevelandart.org/art/1947.494",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1947.494",
+     "loc": "object 125562"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-126835",
+   "kind": "photograph",
+   "label": "Buddhist Manuscript",
+   "file": "images/museums/cleveland/126835.jpg",
+   "page": "https://clevelandart.org/art/1949.227",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1949.227",
+     "loc": "object 126835"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-130358",
+   "kind": "photograph",
+   "label": "Welcoming Descent of Amida (Amida Raigō)",
+   "file": "images/museums/cleveland/130358.jpg",
+   "page": "https://clevelandart.org/art/1953.123",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1953.123",
+     "loc": "object 130358"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-133068",
+   "kind": "photograph",
+   "label": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+   "file": "images/museums/cleveland/133068.jpg",
+   "page": "https://clevelandart.org/art/1955.49",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1955.49",
+     "loc": "object 133068"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135327",
+   "kind": "photograph",
+   "label": "Sakyamuni Buddha",
+   "file": "images/museums/cleveland/135327.jpg",
+   "page": "https://clevelandart.org/art/1958.333",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1958.333",
+     "loc": "object 135327"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135837",
+   "kind": "photograph",
+   "label": "Birth of the Buddha",
+   "file": "images/museums/cleveland/135837.jpg",
+   "page": "https://clevelandart.org/art/1959.349",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1959.349",
+     "loc": "object 135837"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-136420",
+   "kind": "photograph",
+   "label": "Bodhisattva Manjushri: Lord of Wisdom",
+   "file": "images/museums/cleveland/136420.jpg",
+   "page": "https://clevelandart.org/art/1960.285",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1960.285",
+     "loc": "object 136420"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-136778",
+   "kind": "photograph",
+   "label": "The Buddha",
+   "file": "images/museums/cleveland/136778.jpg",
+   "page": "https://clevelandart.org/art/1961.279",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1961.279",
+     "loc": "object 136778"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-141937",
+   "kind": "photograph",
+   "label": "Bodhisattva",
+   "file": "images/museums/cleveland/141937.jpg",
+   "page": "https://clevelandart.org/art/1965.476",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1965.476",
+     "loc": "object 141937"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-143170",
+   "kind": "photograph",
+   "label": "Bodhisattva Padmapani",
+   "file": "images/museums/cleveland/143170.jpg",
+   "page": "https://clevelandart.org/art/1967.149",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1967.149",
+     "loc": "object 143170"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-144780",
+   "kind": "photograph",
+   "label": "Bust of Buddha",
+   "file": "images/museums/cleveland/144780.jpg",
+   "page": "https://clevelandart.org/art/1969.56",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1969.56",
+     "loc": "object 144780"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-145010",
+   "kind": "photograph",
+   "label": "Shakyamuni Emerging from the Mountains",
+   "file": "images/museums/cleveland/145010.jpg",
+   "page": "https://clevelandart.org/art/1970.2",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.2",
+     "loc": "object 145010"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-145182",
+   "kind": "photograph",
+   "label": "Buddha's Previous Life as a Woodpecker: Javasakunda Jataka",
+   "file": "images/museums/cleveland/145182.jpg",
+   "page": "https://clevelandart.org/art/1970.350",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.350",
+     "loc": "object 145182"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-145408",
+   "kind": "photograph",
+   "label": "Seated Shakyamuni Buddha",
+   "file": "images/museums/cleveland/145408.jpg",
+   "page": "https://clevelandart.org/art/1970.63",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1970.63",
+     "loc": "object 145408"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147047",
+   "kind": "photograph",
+   "label": "Maitreya: The Buddha of the Future",
+   "file": "images/museums/cleveland/147047.jpg",
+   "page": "https://clevelandart.org/art/1972.7",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1972.7",
+     "loc": "object 147047"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147481",
+   "kind": "photograph",
+   "label": "Seated Buddha",
+   "file": "images/museums/cleveland/147481.jpg",
+   "page": "https://clevelandart.org/art/1973.214",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1973.214",
+     "loc": "object 147481"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-148703",
+   "kind": "photograph",
+   "label": "The Paranirvana of Buddha, Gal Vihara, Polonnaruva, Ceylon",
+   "file": "images/museums/cleveland/148703.jpg",
+   "page": "https://clevelandart.org/art/1976.156",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1976.156",
+     "loc": "object 148703"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-149683",
+   "kind": "photograph",
+   "label": "Arhat",
+   "file": "images/museums/cleveland/149683.jpg",
+   "page": "https://clevelandart.org/art/1979.71",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1979.71",
+     "loc": "object 149683"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-150702",
+   "kind": "photograph",
+   "label": "Miniature Votive Stupa",
+   "file": "images/museums/cleveland/150702.jpg",
+   "page": "https://clevelandart.org/art/1982.132",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1982.132",
+     "loc": "object 150702"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-150999",
+   "kind": "photograph",
+   "label": "Bodhisattva Maitreya: The Future Buddha",
+   "file": "images/museums/cleveland/150999.jpg",
+   "page": "https://clevelandart.org/art/1982.48",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1982.48",
+     "loc": "object 150999"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-151938",
+   "kind": "photograph",
+   "label": "Head of a Bodhisattva",
+   "file": "images/museums/cleveland/151938.jpg",
+   "page": "https://clevelandart.org/art/1984.220",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1984.220",
+     "loc": "object 151938"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-152184",
+   "kind": "photograph",
+   "label": "Water-Moon Kannon",
+   "file": "images/museums/cleveland/152184.jpg",
+   "page": "https://clevelandart.org/art/1985.110",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1985.110",
+     "loc": "object 152184"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-152259",
+   "kind": "photograph",
+   "label": "Fragment with a Head of Bodhisattva",
+   "file": "images/museums/cleveland/152259.jpg",
+   "page": "https://clevelandart.org/art/1985.14",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1985.14",
+     "loc": "object 152259"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153628",
+   "kind": "photograph",
+   "label": "Standing Buddha",
+   "file": "images/museums/cleveland/153628.jpg",
+   "page": "https://clevelandart.org/art/1987.154",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1987.154",
+     "loc": "object 153628"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153761",
+   "kind": "photograph",
+   "label": "Plaque with the Image of Medicine Buddha Triad",
+   "file": "images/museums/cleveland/153761.jpg",
+   "page": "https://clevelandart.org/art/1987.59",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1987.59",
+     "loc": "object 153761"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-153850",
+   "kind": "photograph",
+   "label": "Lohans",
+   "file": "images/museums/cleveland/153850.jpg",
+   "page": "https://clevelandart.org/art/1988.103",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1988.103",
+     "loc": "object 153850"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-154391",
+   "kind": "photograph",
+   "label": "Vajrapani and Garuda",
+   "file": "images/museums/cleveland/154391.jpg",
+   "page": "https://clevelandart.org/art/1989.11",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1989.11",
+     "loc": "object 154391"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-155903",
+   "kind": "photograph",
+   "label": "Thangka with the Seventh Bodhisattva",
+   "file": "images/museums/cleveland/155903.jpg",
+   "page": "https://clevelandart.org/art/1991.2",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1991.2",
+     "loc": "object 155903"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-171923",
+   "kind": "photograph",
+   "label": "Buddhist Temple in Kandy, Ceylon",
+   "file": "images/museums/cleveland/171923.jpg",
+   "page": "https://clevelandart.org/art/2014.649",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2014.649",
+     "loc": "object 171923"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-311762",
+   "kind": "photograph",
+   "label": "Buddhist Temple, Kalani",
+   "file": "images/museums/cleveland/311762.jpg",
+   "page": "https://clevelandart.org/art/2018.38",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2018.38",
+     "loc": "object 311762"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-521479",
+   "kind": "photograph",
+   "label": "Leaf from a Buddhist Manuscript (recto)",
+   "file": "images/museums/cleveland/521479.jpg",
+   "page": "https://clevelandart.org/art/1949.227.1.a",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1949.227.1.a",
+     "loc": "object 521479"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-680858",
+   "kind": "photograph",
+   "label": "Top cover from a Kammavacha: Buddhist Ordination Text",
+   "file": "images/museums/cleveland/680858.jpg",
+   "page": "https://clevelandart.org/art/1945.172.a",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.a",
+     "loc": "object 680858"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-680862",
+   "kind": "photograph",
+   "label": "Text, folio 2 (verso) from a Kammavacha: Buddhist ordination text",
+   "file": "images/museums/cleveland/680862.jpg",
+   "page": "https://clevelandart.org/art/1945.172.2.b",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.2.b",
+     "loc": "object 680862"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-680863",
+   "kind": "photograph",
+   "label": "Text, folio 3 (recto) from a Kammavacha: Buddhist ordination text",
+   "file": "images/museums/cleveland/680863.jpg",
+   "page": "https://clevelandart.org/art/1945.172.3.a",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.3.a",
+     "loc": "object 680863"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-680864",
+   "kind": "photograph",
+   "label": "Text, folio 3 (verso) from a Kammavacha: Buddhist ordination text",
+   "file": "images/museums/cleveland/680864.jpg",
+   "page": "https://clevelandart.org/art/1945.172.3.b",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1945.172.3.b",
+     "loc": "object 680864"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-79574",
+   "kind": "photograph",
+   "label": "Fish Basket Kannon (Gyoran Kannon)",
+   "file": "images/museums/cleveland/79574.jpg",
+   "page": "https://clevelandart.org/art/2015.465",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/2015.465",
+     "loc": "object 79574"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-95289",
+   "kind": "photograph",
+   "label": "Shakyamuni Triad",
+   "file": "images/museums/cleveland/95289.jpg",
+   "page": "https://clevelandart.org/art/1916.1059",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1916.1059",
+     "loc": "object 95289"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-11375",
+   "kind": "photograph",
+   "label": "The Great Statue of Amida Buddha at Kamakura, Known as the Daibutsu, from the Priest's Garden",
+   "file": "images/museums/met/11375.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/11375",
+   "credit": "John La Farge — The Metropolitan Museum of Art — Gift of the family of Maria L. Hoyt, 1966",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/11375",
+     "loc": "object 11375"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-24009",
+   "kind": "photograph",
+   "label": "Fabric Armor and Helmet with Buddhist and Taoist symbols",
+   "file": "images/museums/met/24009.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/24009",
+   "credit": "The Metropolitan Museum of Art — Bequest of George C. Stone, 1935",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/24009",
+     "loc": "object 24009"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-25721",
+   "kind": "photograph",
+   "label": "Sword guard (Tsuba) Depicting Bodhidharma Facing a Wall (面壁達磨図鐔)",
+   "file": "images/museums/met/25721.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/25721",
+   "credit": "The Metropolitan Museum of Art — Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/25721",
+     "loc": "object 25721"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-36021",
+   "kind": "photograph",
+   "label": "Luohan",
+   "file": "images/museums/met/36021.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/36021",
+   "credit": "Guanxiu — The Metropolitan Museum of Art — John Stewart Kennedy Fund, 1913",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/36021",
+     "loc": "object 36021"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-36038",
+   "kind": "photograph",
+   "label": "Buddha with radiate halo and mandorla",
+   "file": "images/museums/met/36038.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/36038",
+   "credit": "The Metropolitan Museum of Art — Fletcher Fund, 1929",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/36038",
+     "loc": "object 36038"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-36451",
+   "kind": "photograph",
+   "label": "Illustrated manuscript of the Lotus Sutra, Volume 2",
+   "file": "images/museums/met/36451.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/36451",
+   "credit": "Unidentified artist — The Metropolitan Museum of Art — Purchase, Lila Acheson Wallace Gift, 1994",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/36451",
+     "loc": "object 36451"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37412",
+   "kind": "photograph",
+   "label": "Panel",
+   "file": "images/museums/met/37412.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37412",
+   "credit": "The Metropolitan Museum of Art — Purchase, Friends of Asian Art Gifts, 1988",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37412",
+     "loc": "object 37412"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37413",
+   "kind": "photograph",
+   "label": "Portable shrine panel",
+   "file": "images/museums/met/37413.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37413",
+   "credit": "The Metropolitan Museum of Art — Purchase, Rogers and Seymour Funds; Margery and Harry Kahn and Mr. and Mrs. Peter Findlay Gifts; Gifts of Albert Ten Eyck Gardner, Florance Waterbury and Jacob Weisman, by exchange; Gift of Mrs. Laurent Oppenheim, in memory of her husband, and Gift of Albert Angell Southwick, in memory of Mrs. Charles Waterbury Clark, by exchange; Bequest of Florance Waterbury, in memory of her father, John I. Waterbury and Bequest of Gilbert H. Montague, in memory of his wife, Amy Angell Collier Montague, by exchange, 1979.",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37413",
+     "loc": "object 37413"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37445",
+   "kind": "photograph",
+   "label": "Stupa",
+   "file": "images/museums/met/37445.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37445",
+   "credit": "The Metropolitan Museum of Art — Seymour Fund, 1983",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37445",
+     "loc": "object 37445"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-37610",
+   "kind": "photograph",
+   "label": "Manuscript cover",
+   "file": "images/museums/met/37610.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37610",
+   "credit": "The Metropolitan Museum of Art — Gift of Michael and Georgia de Havenon, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37610",
+     "loc": "object 37610"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37736",
+   "kind": "photograph",
+   "label": "Halo",
+   "file": "images/museums/met/37736.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37736",
+   "credit": "The Metropolitan Museum of Art — Gift of Mr. and Mrs. Walter Eisenberg, 1983",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37736",
+     "loc": "object 37736"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-37976",
+   "kind": "photograph",
+   "label": "Folio",
+   "file": "images/museums/met/37976.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/37976",
+   "credit": "The Metropolitan Museum of Art — Purchase, Francis M. Weld Gift, 1952",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/37976",
+     "loc": "object 37976"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38050",
+   "kind": "photograph",
+   "label": "Thangka",
+   "file": "images/museums/met/38050.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38050",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1930",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38050",
+     "loc": "object 38050"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38063",
+   "kind": "photograph",
+   "label": "Hanging scroll",
+   "file": "images/museums/met/38063.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38063",
+   "credit": "The Metropolitan Museum of Art — Gift of J. J. Klejman, 1959",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38063",
+     "loc": "object 38063"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38073",
+   "kind": "photograph",
+   "label": "Headless figure",
+   "file": "images/museums/met/38073.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38073",
+   "credit": "The Metropolitan Museum of Art — Gift of Evelyn and Steven Kossak, The Kronos Collections, in memory of Anthony Gardner, 1992",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38073",
+     "loc": "object 38073"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38122",
+   "kind": "photograph",
+   "label": "Stele",
+   "file": "images/museums/met/38122.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38122",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1920",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38122",
+     "loc": "object 38122"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38128",
+   "kind": "photograph",
+   "label": "Sealing",
+   "file": "images/museums/met/38128.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38128",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1933",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38128",
+     "loc": "object 38128"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38157",
+   "kind": "photograph",
+   "label": "Figure",
+   "file": "images/museums/met/38157.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38157",
+   "credit": "The Metropolitan Museum of Art — Gift of John and Evelyn Kossak, The Kronos Collections, 1980",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38157",
+     "loc": "object 38157"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38167",
+   "kind": "photograph",
+   "label": "Head",
+   "file": "images/museums/met/38167.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38167",
+   "credit": "The Metropolitan Museum of Art — Gift of Cynthia Hazen Polsky, 1984",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38167",
+     "loc": "object 38167"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38204",
+   "kind": "photograph",
+   "label": "Plaque",
+   "file": "images/museums/met/38204.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38204",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1933",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38204",
+     "loc": "object 38204"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38222",
+   "kind": "photograph",
+   "label": "Shrine panel",
+   "file": "images/museums/met/38222.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38222",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38222",
+     "loc": "object 38222"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38232",
+   "kind": "photograph",
+   "label": "Head",
+   "file": "images/museums/met/38232.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38232",
+   "credit": "The Metropolitan Museum of Art — Gift of Michael and Georgia de Havenon, 1985",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38232",
+     "loc": "object 38232"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38237",
+   "kind": "photograph",
+   "label": "Torso",
+   "file": "images/museums/met/38237.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38237",
+   "credit": "The Metropolitan Museum of Art — Purchase, The Vincent Astor Foundation Gift, Brooke Russell Astor Bequest, The Miriam and Ira D. Wallach Foundation Fund; Fernando Family Trust Gift, in honor of Dr. Quintus and Mrs. Wimala Fernando; Vijay K. Anand, M.D., Nanda Anand, Maya Anand, and Rohit Anand, and The Estate of Mamdouha Bobst Gifts, 2016",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38237",
+     "loc": "object 38237"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38238",
+   "kind": "photograph",
+   "label": "Drum slab",
+   "file": "images/museums/met/38238.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38238",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1928",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38238",
+     "loc": "object 38238"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38239",
+   "kind": "photograph",
+   "label": "Relief",
+   "file": "images/museums/met/38239.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38239",
+   "credit": "The Metropolitan Museum of Art — Fletcher Fund, 1928",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38239",
+     "loc": "object 38239"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38269",
+   "kind": "photograph",
+   "label": "Relief fragment",
+   "file": "images/museums/met/38269.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38269",
+   "credit": "The Metropolitan Museum of Art — Gift of Cynthia Hazen Polsky, 1984",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38269",
+     "loc": "object 38269"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38276",
+   "kind": "photograph",
+   "label": "Figurine",
+   "file": "images/museums/met/38276.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38276",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38276",
+     "loc": "object 38276"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38305",
+   "kind": "photograph",
+   "label": "Lintel",
+   "file": "images/museums/met/38305.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38305",
+   "credit": "The Metropolitan Museum of Art — Gift of Cynthia Hazen Polsky, 1984",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38305",
+     "loc": "object 38305"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38411",
+   "kind": "photograph",
+   "label": "Votive offering",
+   "file": "images/museums/met/38411.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38411",
+   "credit": "The Metropolitan Museum of Art — Gift of Paul Mallon, 1920",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38411",
+     "loc": "object 38411"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38634",
+   "kind": "photograph",
+   "label": "Bust",
+   "file": "images/museums/met/38634.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38634",
+   "credit": "The Metropolitan Museum of Art — Purchase, The Fred Eychaner Charitable Fund Gift, in honor of John Guy, 2016",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38634",
+     "loc": "object 38634"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38873",
+   "kind": "photograph",
+   "label": "Statuette",
+   "file": "images/museums/met/38873.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38873",
+   "credit": "The Metropolitan Museum of Art — Gift of Frank Vincent, 1885",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38873",
+     "loc": "object 38873"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38884",
+   "kind": "photograph",
+   "label": "Hand",
+   "file": "images/museums/met/38884.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38884",
+   "credit": "The Metropolitan Museum of Art — Gift of Frank Vincent, 1885",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38884",
+     "loc": "object 38884"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38890",
+   "kind": "photograph",
+   "label": "Statue",
+   "file": "images/museums/met/38890.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38890",
+   "credit": "The Metropolitan Museum of Art — Gift of Sadajiro Yamanaka, 1928",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38890",
+     "loc": "object 38890"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38922",
+   "kind": "photograph",
+   "label": "Sculpture",
+   "file": "images/museums/met/38922.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38922",
+   "credit": "The Metropolitan Museum of Art — Gift of C. Edward Wells, 1964",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38922",
+     "loc": "object 38922"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38928",
+   "kind": "photograph",
+   "label": "Shrine",
+   "file": "images/museums/met/38928.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38928",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38928",
+     "loc": "object 38928"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-38989",
+   "kind": "photograph",
+   "label": "Fragment of halo",
+   "file": "images/museums/met/38989.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/38989",
+   "credit": "The Metropolitan Museum of Art — Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/38989",
+     "loc": "object 38989"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39464",
+   "kind": "photograph",
+   "label": "Ornament",
+   "file": "images/museums/met/39464.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39464",
+   "credit": "The Metropolitan Museum of Art — John Stewart Kennedy Fund, 1915",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39464",
+     "loc": "object 39464"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39489",
+   "kind": "photograph",
+   "label": "Architectural element",
+   "file": "images/museums/met/39489.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39489",
+   "credit": "The Metropolitan Museum of Art — Purchase, Friends of Asian Art Gifts, 1997",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39489",
+     "loc": "object 39489"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39616",
+   "kind": "photograph",
+   "label": "Seated luohan (arhat) in a grotto",
+   "file": "images/museums/met/39616.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39616",
+   "credit": "The Metropolitan Museum of Art — Gift of Heber R. Bishop, 1902",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39616",
+     "loc": "object 39616"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39883",
+   "kind": "photograph",
+   "label": "Kshitigarbha",
+   "file": "images/museums/met/39883.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39883",
+   "credit": "Unidentified artist — The Metropolitan Museum of Art — H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39883",
+     "loc": "object 39883"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-39995",
+   "kind": "photograph",
+   "label": "Wall painting",
+   "file": "images/museums/met/39995.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/39995",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1930",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/39995",
+     "loc": "object 39995"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-40335",
+   "kind": "photograph",
+   "label": "Painting",
+   "file": "images/museums/met/40335.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/40335",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1932",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/40335",
+     "loc": "object 40335"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-451988",
+   "kind": "photograph",
+   "label": "Two Lohans",
+   "file": "images/museums/met/451988.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/451988",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1968",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/451988",
+     "loc": "object 451988"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-49814",
+   "kind": "photograph",
+   "label": "Votive plaque",
+   "file": "images/museums/met/49814.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/49814",
+   "credit": "The Metropolitan Museum of Art — Anonymous Gift, 1998",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/49814",
+     "loc": "object 49814"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-728135",
+   "kind": "photograph",
+   "label": "Buddhist Priest",
+   "file": "images/museums/met/728135.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/728135",
+   "credit": "John Thomson — The Metropolitan Museum of Art — Gilman Collection, Purchase, Cynthia Hazen Polsky Gift, 2005",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/728135",
+     "loc": "object 728135"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-73823",
+   "kind": "photograph",
+   "label": "Banner with Bodhisattva, possibly Mahamayuri",
+   "file": "images/museums/met/73823.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/73823",
+   "credit": "The Metropolitan Museum of Art — Purchase, The Vincent Astor Foundation Gift, 2007",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/73823",
+     "loc": "object 73823"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-929189",
+   "kind": "photograph",
+   "label": "Kannon at Mount Potalaka, inscribed with the Heart Sutra",
+   "file": "images/museums/met/929189.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/929189",
+   "credit": "Tomioka Tessai — The Metropolitan Museum of Art — Mary and Cheney Cowles Collection, Gift of Mary and Cheney Cowles, 2025",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/929189",
+     "loc": "object 929189"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  }
+ ]
+}

@@ -240,7 +240,10 @@
    ],
    "start": {
     "y": 1235
-   }
+   },
+   "img": [
+    "media/cleveland-149683"
+   ]
   },
   {
    "id": "object/met-37736",
@@ -298,7 +301,10 @@
    "end": {
     "y": 900,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-37736"
+   ]
   },
   {
    "id": "object/met-38167",
@@ -352,7 +358,10 @@
    "start": {
     "y": 900,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38167"
+   ]
   },
   {
    "id": "object/cleveland-136778",
@@ -405,7 +414,10 @@
    ],
    "start": {
     "y": 1895
-   }
+   },
+   "img": [
+    "media/cleveland-136778"
+   ]
   },
   {
    "id": "object/met-37610",
@@ -463,7 +475,10 @@
    "end": {
     "y": 1133,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-37610"
+   ]
   },
   {
    "id": "object/met-25590",
@@ -571,6 +586,9 @@
      "url": "https://clevelandart.org/art/1945.172",
      "loc": "object 124171, accession 1945.172"
     }
+   ],
+   "img": [
+    "media/cleveland-124171"
    ]
   },
   {
@@ -629,7 +647,10 @@
    "end": {
     "y": 323,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38634"
+   ]
   },
   {
    "id": "object/cleveland-79574",
@@ -679,6 +700,9 @@
      "url": "https://clevelandart.org/art/2015.465",
      "loc": "object 79574, accession 2015.465"
     }
+   ],
+   "img": [
+    "media/cleveland-79574"
    ]
   },
   {
@@ -741,7 +765,10 @@
    "end": {
     "y": 1099,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38122"
+   ]
   },
   {
    "id": "object/met-39995",
@@ -799,7 +826,10 @@
    "end": {
     "y": 700,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-39995"
+   ]
   },
   {
    "id": "object/met-38237",
@@ -853,7 +883,10 @@
    "start": {
     "y": 300,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38237"
+   ]
   },
   {
    "id": "object/met-38157",
@@ -915,7 +948,10 @@
    "end": {
     "y": 800,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38157"
+   ]
   },
   {
    "id": "object/met-38276",
@@ -973,7 +1009,10 @@
    "end": {
     "y": 933,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38276"
+   ]
   },
   {
    "id": "object/cleveland-311762",
@@ -1031,7 +1070,10 @@
    "end": {
     "y": 1885,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-311762"
+   ]
   },
   {
    "id": "object/met-37976",
@@ -1089,7 +1131,10 @@
    "end": {
     "y": 1100,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-37976"
+   ]
   },
   {
    "id": "object/met-38050",
@@ -1139,6 +1184,9 @@
      "url": "https://www.metmuseum.org/art/collection/search/38050",
      "loc": "object 38050, accession 30.76.281"
     }
+   ],
+   "img": [
+    "media/met-38050"
    ]
   },
   {
@@ -1196,7 +1244,10 @@
    ],
    "start": {
     "y": 1914
-   }
+   },
+   "img": [
+    "media/met-929189"
+   ]
   },
   {
    "id": "object/met-38884",
@@ -1246,6 +1297,9 @@
      "url": "https://www.metmuseum.org/art/collection/search/38884",
      "loc": "object 38884, accession 85.11.14"
     }
+   ],
+   "img": [
+    "media/met-38884"
    ]
   },
   {
@@ -1304,7 +1358,10 @@
    "end": {
     "y": 430,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-147481"
+   ]
   },
   {
    "id": "object/met-451988",
@@ -1362,7 +1419,10 @@
    "end": {
     "y": 1505,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-451988"
+   ]
   },
   {
    "id": "object/met-49814",
@@ -1420,7 +1480,10 @@
    "end": {
     "y": 1200,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-49814"
+   ]
   },
   {
    "id": "object/met-24009",
@@ -1482,7 +1545,10 @@
    "end": {
     "y": 1825,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-24009"
+   ]
   },
   {
    "id": "object/met-37445",
@@ -1540,7 +1606,10 @@
    "end": {
     "y": 1400,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-37445"
+   ]
   },
   {
    "id": "object/cleveland-680858",
@@ -1594,6 +1663,9 @@
      "url": "https://clevelandart.org/art/1945.172.a",
      "loc": "object 680858, accession 1945.172.a"
     }
+   ],
+   "img": [
+    "media/cleveland-680858"
    ]
   },
   {
@@ -1710,7 +1782,10 @@
    "end": {
     "y": 650,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-152259"
+   ]
   },
   {
    "id": "object/met-38232",
@@ -1768,7 +1843,10 @@
    "end": {
     "y": 500,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38232"
+   ]
   },
   {
    "id": "object/met-38239",
@@ -1826,7 +1904,10 @@
    "end": {
     "y": 249,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38239"
+   ]
   },
   {
    "id": "object/met-38890",
@@ -1876,6 +1957,9 @@
      "url": "https://www.metmuseum.org/art/collection/search/38890",
      "loc": "object 38890, accession 28.33"
     }
+   ],
+   "img": [
+    "media/met-38890"
    ]
   },
   {
@@ -1926,6 +2010,9 @@
      "url": "https://clevelandart.org/art/1989.11",
      "loc": "object 154391, accession 1989.11"
     }
+   ],
+   "img": [
+    "media/cleveland-154391"
    ]
   },
   {
@@ -2038,7 +2125,10 @@
    "end": {
     "y": 1889,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-171923"
+   ]
   },
   {
    "id": "object/cleveland-130358",
@@ -2096,7 +2186,10 @@
    "end": {
     "y": 1333,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-130358"
+   ]
   },
   {
    "id": "object/met-38204",
@@ -2150,7 +2243,10 @@
    "start": {
     "y": 600,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38204"
+   ]
   },
   {
    "id": "object/met-38928",
@@ -2208,7 +2304,10 @@
    "end": {
     "y": 899,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38928"
+   ]
   },
   {
    "id": "object/met-38922",
@@ -2266,7 +2365,10 @@
    "end": {
     "y": 300,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38922"
+   ]
   },
   {
    "id": "object/cleveland-135837",
@@ -2316,6 +2418,9 @@
      "url": "https://clevelandart.org/art/1959.349",
      "loc": "object 135837, accession 1959.349"
     }
+   ],
+   "img": [
+    "media/cleveland-135837"
    ]
   },
   {
@@ -2374,7 +2479,10 @@
    "end": {
     "y": 600,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-36038"
+   ]
   },
   {
    "id": "object/met-39464",
@@ -2432,7 +2540,10 @@
    "end": {
     "y": 1900,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-39464"
+   ]
   },
   {
    "id": "object/cleveland-126835",
@@ -2490,7 +2601,10 @@
    "end": {
     "y": 1710,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-126835"
+   ]
   },
   {
    "id": "object/cleveland-153628",
@@ -2540,6 +2654,9 @@
      "url": "https://clevelandart.org/art/1987.154",
      "loc": "object 153628, accession 1987.154"
     }
+   ],
+   "img": [
+    "media/cleveland-153628"
    ]
   },
   {
@@ -2660,7 +2777,10 @@
    "end": {
     "y": 299,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38238"
+   ]
   },
   {
    "id": "object/met-38873",
@@ -2718,7 +2838,10 @@
    "end": {
     "y": 1600,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38873"
+   ]
   },
   {
    "id": "object/cleveland-150702",
@@ -2776,7 +2899,10 @@
    "end": {
     "y": 1099,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-150702"
+   ]
   },
   {
    "id": "object/met-37412",
@@ -2830,7 +2956,10 @@
    "start": {
     "y": 800,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-37412"
+   ]
   },
   {
    "id": "object/met-728135",
@@ -2883,7 +3012,10 @@
    ],
    "start": {
     "y": 1865
-   }
+   },
+   "img": [
+    "media/met-728135"
+   ]
   },
   {
    "id": "object/cleveland-155903",
@@ -2941,7 +3073,10 @@
    "end": {
     "y": 1424,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-155903"
+   ]
   },
   {
    "id": "object/cleveland-95289",
@@ -2999,7 +3134,10 @@
    "end": {
     "y": 1333,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-95289"
+   ]
   },
   {
    "id": "object/met-39883",
@@ -3061,7 +3199,10 @@
    "end": {
     "y": 1349,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-39883"
+   ]
   },
   {
    "id": "object/cleveland-141937",
@@ -3119,7 +3260,10 @@
    "end": {
     "y": 199,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-141937"
+   ]
   },
   {
    "id": "object/cleveland-121212",
@@ -3177,7 +3321,10 @@
    "end": {
     "y": 825,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-121212"
+   ]
   },
   {
    "id": "object/cleveland-135327",
@@ -3235,7 +3382,10 @@
    "end": {
     "y": 800,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-135327"
+   ]
   },
   {
    "id": "object/met-38073",
@@ -3293,7 +3443,10 @@
    "end": {
     "y": 425,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38073"
+   ]
   },
   {
    "id": "object/cleveland-136420",
@@ -3351,7 +3504,10 @@
    "end": {
     "y": 1199,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-136420"
+   ]
   },
   {
    "id": "object/met-27754",
@@ -3455,6 +3611,9 @@
      "url": "https://clevelandart.org/art/1945.172.2.b",
      "loc": "object 680862, accession 1945.172.2.b"
     }
+   ],
+   "img": [
+    "media/cleveland-680862"
    ]
   },
   {
@@ -3509,7 +3668,10 @@
    "start": {
     "y": 800,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-40335"
+   ]
   },
   {
    "id": "object/met-38063",
@@ -3563,7 +3725,10 @@
    "start": {
     "y": 1800,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38063"
+   ]
   },
   {
    "id": "object/cleveland-125562",
@@ -3621,7 +3786,10 @@
    "end": {
     "y": 1299,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-125562"
+   ]
   },
   {
    "id": "object/met-38269",
@@ -3679,7 +3847,10 @@
    "end": {
     "y": 899,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-38269"
+   ]
   },
   {
    "id": "object/met-38989",
@@ -3737,7 +3908,10 @@
    "end": {
     "y": 700,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38989"
+   ]
   },
   {
    "id": "object/cleveland-151938",
@@ -3795,7 +3969,10 @@
    "end": {
     "y": 149,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-151938"
+   ]
   },
   {
    "id": "object/cleveland-123468",
@@ -3845,6 +4022,9 @@
      "url": "https://clevelandart.org/art/1943.72",
      "loc": "object 123468, accession 1943.72"
     }
+   ],
+   "img": [
+    "media/cleveland-123468"
    ]
   },
   {
@@ -3902,7 +4082,10 @@
    ],
    "start": {
     "y": 1887
-   }
+   },
+   "img": [
+    "media/met-11375"
+   ]
   },
   {
    "id": "object/met-37413",
@@ -3964,7 +4147,10 @@
    "end": {
     "y": 800,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-37413"
+   ]
   },
   {
    "id": "object/cleveland-152184",
@@ -4022,7 +4208,10 @@
    "end": {
     "y": 1510,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-152184"
+   ]
   },
   {
    "id": "object/cleveland-145010",
@@ -4075,7 +4264,10 @@
    ],
    "start": {
     "y": 1244
-   }
+   },
+   "img": [
+    "media/cleveland-145010"
+   ]
   },
   {
    "id": "object/cleveland-117658",
@@ -4129,7 +4321,10 @@
    "start": {
     "y": 1119,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-117658"
+   ]
   },
   {
    "id": "object/met-36451",
@@ -4191,7 +4386,10 @@
    "end": {
     "y": 1350,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-36451"
+   ]
   },
   {
    "id": "object/met-38128",
@@ -4245,7 +4443,10 @@
    "start": {
     "y": 900,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38128"
+   ]
   },
   {
    "id": "object/cleveland-150999",
@@ -4295,6 +4496,9 @@
      "url": "https://clevelandart.org/art/1982.48",
      "loc": "object 150999, accession 1982.48"
     }
+   ],
+   "img": [
+    "media/cleveland-150999"
    ]
   },
   {
@@ -4357,7 +4561,10 @@
    "end": {
     "y": 1710,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-521479"
+   ]
   },
   {
    "id": "object/cleveland-680863",
@@ -4411,6 +4618,9 @@
      "url": "https://clevelandart.org/art/1945.172.3.a",
      "loc": "object 680863, accession 1945.172.3.a"
     }
+   ],
+   "img": [
+    "media/cleveland-680863"
    ]
   },
   {
@@ -4469,7 +4679,10 @@
    "end": {
     "y": 600,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38222"
+   ]
   },
   {
    "id": "object/cleveland-144780",
@@ -4527,7 +4740,10 @@
    "end": {
     "y": 710,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-144780"
+   ]
   },
   {
    "id": "object/met-38411",
@@ -4585,7 +4801,10 @@
    "end": {
     "y": 1100,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38411"
+   ]
   },
   {
    "id": "object/cleveland-145408",
@@ -4643,7 +4862,10 @@
    "end": {
     "y": 135,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-145408"
+   ]
   },
   {
    "id": "object/cleveland-121665",
@@ -4701,7 +4923,10 @@
    "end": {
     "y": 1160,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-121665"
+   ]
   },
   {
    "id": "object/cleveland-145182",
@@ -4759,7 +4984,10 @@
    "end": {
     "y": 225,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-145182"
+   ]
   },
   {
    "id": "object/met-25721",
@@ -4817,7 +5045,10 @@
    "end": {
     "y": 1900,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-25721"
+   ]
   },
   {
    "id": "object/cleveland-153850",
@@ -4875,7 +5106,10 @@
    "end": {
     "y": 1350,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-153850"
+   ]
   },
   {
    "id": "object/cleveland-133068",
@@ -4933,7 +5167,10 @@
    "end": {
     "y": 1199,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-133068"
+   ]
   },
   {
    "id": "object/met-36021",
@@ -4987,6 +5224,9 @@
      "url": "https://www.metmuseum.org/art/collection/search/36021",
      "loc": "object 36021, accession 13.220.104"
     }
+   ],
+   "img": [
+    "media/met-36021"
    ]
   },
   {
@@ -5045,7 +5285,10 @@
    "end": {
     "y": 1000,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-73823"
+   ]
   },
   {
    "id": "object/cleveland-143170",
@@ -5095,6 +5338,9 @@
      "url": "https://clevelandart.org/art/1967.149",
      "loc": "object 143170, accession 1967.149"
     }
+   ],
+   "img": [
+    "media/cleveland-143170"
    ]
   },
   {
@@ -5145,6 +5391,9 @@
      "url": "https://clevelandart.org/art/1972.7",
      "loc": "object 147047, accession 1972.7"
     }
+   ],
+   "img": [
+    "media/cleveland-147047"
    ]
   },
   {
@@ -5203,7 +5452,10 @@
    "end": {
     "y": 499,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-123171"
+   ]
   },
   {
    "id": "object/cleveland-148703",
@@ -5261,7 +5513,10 @@
    "end": {
     "y": 1871,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-148703"
+   ]
   },
   {
    "id": "object/cleveland-153761",
@@ -5319,7 +5574,10 @@
    "end": {
     "y": 935,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/cleveland-153761"
+   ]
   },
   {
    "id": "object/cleveland-680864",
@@ -5373,6 +5631,9 @@
      "url": "https://clevelandart.org/art/1945.172.3.b",
      "loc": "object 680864, accession 1945.172.3.b"
     }
+   ],
+   "img": [
+    "media/cleveland-680864"
    ]
   },
   {
@@ -5489,7 +5750,10 @@
    "start": {
     "y": 1200,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-38305"
+   ]
   },
   {
    "id": "object/met-39489",
@@ -5547,7 +5811,10 @@
    "end": {
     "y": 1033,
     "p": "circa"
-   }
+   },
+   "img": [
+    "media/met-39489"
+   ]
   },
   {
    "id": "object/cleveland-125056",
@@ -5597,6 +5864,9 @@
      "url": "https://clevelandart.org/art/1946.492",
      "loc": "object 125056, accession 1946.492"
     }
+   ],
+   "img": [
+    "media/cleveland-125056"
    ]
   },
   {
@@ -5655,7 +5925,10 @@
    "end": {
     "y": 1900,
     "p": "century"
-   }
+   },
+   "img": [
+    "media/met-39616"
+   ]
   }
  ]
 }
