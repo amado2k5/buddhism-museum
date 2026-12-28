@@ -4,10 +4,10 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 22 files, 4943 lines, 4931 different paths
+- 22 files, 5037 lines, 5025 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 4931 paths are left to import
+- 5025 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work
@@ -16,8 +16,8 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - cc-by: 197, such as `articles/chrome/A-review-on-the-Shouzhen-s-religion-identity-of-the-Eight-Patriarch-of-the-Huayan-School.pdf`, `articles/chrome/ER-Article-Reck-Vol-11-6-10-11-2021.pdf`, `articles/chrome/ER-Sorensen-14-2026.pdf`, `articles/chrome/Making-Medicine-Buddha-local-text-sound-image-and-healing-practice-in-Thailand-s-Buddhist-ecology.pdf`, `articles/chrome/The-varieties-of-religious-experience-in-the-Soka-Gakkai-a-comparative-analysis-with-Jamesian-theory.pdf`, `articles/chrome/a-in-Red-the-adaptation-and-interpretation-of-Vietnamese-Buddhist-doctrine-under-communist-rule-1975-1981-.pdf`, `articles/chrome/inforced-concrete-Buddhist-temple-in-colonial-Korea-architectural-expression-of-colonialism-and-permanence.pdf`, `articles/chrome/jreiker-Anderl-Upload-fn2.pdf`, `articles/chrome/jreiker-Berkwitz-Divine-Kingship-Upload.pdf`, `articles/chrome/tjurczyk-Chen-canon-FINAL.pdf`
 - unknown: 28, such as `docs/hard-pages/icj-gambia-v-myanmar-judgment-2026-11-19.pdf`, `docs/hard-pages/un-ffm-myanmar-A-HRC-39-64-2018.pdf`, `docs/hard-pages/un-ffm-myanmar-A-HRC-39-CRP2-2018.pdf`, `docs/leads-2026-12-27/mindrolling-calendar-2026-2027.html`, `docs/leads-2026-12-27/myanmar-public-holidays-2026.pdf`, `docs/leads-2026-12-27/roy-2020-buddhist-nuns-dialogue-myanmar.pdf`, `docs/leads-2026-12-27/siyam-nikaya-wachissara-1968.pdf`, `docs/leads-2026-12-27/soto-zen-event-calendar.html`, `docs/leads-2026-12-27/spring-revolution-interfaith-network-2021-08-25.pdf`, `docs/leads-2026-12-27/sri-lanka-poya-days-2026.pdf`
 - permissive: 12, such as `datasets/git/dorjeduck__tibcal.LICENSE`, `datasets/git/dorjeduck__tibcal.README.md`, `datasets/git/dorjeduck__tibcal.files.tsv`, `datasets/git/dorjeduck__tibcal.tar.gz`, `datasets/git/hnw__date-tibetan.LICENSE`, `datasets/git/hnw__date-tibetan.README.md`, `datasets/git/hnw__date-tibetan.files.tsv`, `datasets/git/hnw__date-tibetan.tar.gz`, `datasets/git/vpnry__upcal.LICENSE`, `datasets/git/vpnry__upcal.README.md`
+- read-only: 12, such as `books-public-domain/archive-org/pt1samyuttanikay00paliuoft/_meta.json`, `books-public-domain/archive-org/pt1samyuttanikay00paliuoft/pt1samyuttanikay00paliuoft.pdf`, `books-public-domain/archive-org/pt1samyuttanikay00paliuoft/pt1samyuttanikay00paliuoft_bw.pdf`, `books-public-domain/archive-org/pt1samyuttanikay00paliuoft/pt1samyuttanikay00paliuoft_djvu.txt`, `books-public-domain/archive-org/pt3samyuttanikay00paliuoft/_meta.json`, `books-public-domain/archive-org/pt3samyuttanikay00paliuoft/pt3samyuttanikay00paliuoft.pdf`, `books-public-domain/archive-org/pt3samyuttanikay00paliuoft/pt3samyuttanikay00paliuoft_bw.pdf`, `books-public-domain/archive-org/pt3samyuttanikay00paliuoft/pt3samyuttanikay00paliuoft_djvu.txt`, `books-public-domain/archive-org/pt4samyuttanikay00paliuoft/_meta.json`, `books-public-domain/archive-org/pt4samyuttanikay00paliuoft/pt4samyuttanikay00paliuoft.pdf`
 - cc-by-sa: 10, such as `articles/open/bon-religion-tibet/8b1a112ee825.pdf`, `articles/open/chinese/2fb98e3a575a.pdf`, `articles/open/hard/ca9bbac34acc.pdf`, `articles/open/modern-writers/2fc5829c4883.pdf`, `articles/open/nyingma/b7e084876a03.pdf`, `articles/open/thich-nhat-hanh/4a4828aa3963.pdf`, `books-open/26643-yoga-in-transformation.pdf`, `books-open/31584-buddha-in-beton.pdf`, `books-open/35498-the-future-of-the-bamiyan-buddha-statues.pdf`, `books-open/95965-patan-v-b-h.pdf`
-- read-only: 2, such as `books-public-domain/archive-org/pt1samyuttanikay00paliuoft/_meta.json`, `books-public-domain/archive-org/pt1samyuttanikay00paliuoft/pt1samyuttanikay00paliuoft_djvu.txt`
 - cc0: 1, such as `texts/samples/prototype-records.json`
 
 ## For a person to decide
