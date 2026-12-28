@@ -1,0 +1,232 @@
+{
+ "v": 1,
+ "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "topic/ashoka-and-his-edicts",
+   "file": "articles/doaj/ashoka-inscriptions.jsonl",
+   "kind": "history",
+   "label": "Ashoka and his edicts",
+   "tie": "The Mauryan ruler Ashoka supported the spread of Buddhism.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "María Teresa Román López describes edicts cut into rocks and pillars. She uses them to study the king and the events of his reign."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "UNESCO attributes the beginnings of Sanchi as a sacred site to Ashoka. His pillar is the oldest surviving monument there."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/sanchi",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/06bb067312bb4e64899c433638135203",
+     "loc": "María Teresa Román López, 2000, abstract of Ashoka : el gran soberano del Imperio Maurya"
+    },
+    {
+     "id": "source/unesco-sanchi",
+     "loc": "Outstanding Universal Value, brief synthesis"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/tibetan-scriptures-in-ladakh",
+   "file": "articles/doaj/buddhist-manuscripts.jsonl",
+   "kind": "history",
+   "label": "Tibetan scriptures in Ladakh",
+   "tie": "Handwritten Buddhist collections survive in the northwestern Himalayas.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Georgios T. Halkias traces the collections to translations from Sanskrit in the early Tibetan empire and to work from the eleventh century onward. He describes illustrated manuscripts of the Perfection of Wisdom and handwritten copies of the Tibetan canon."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/ladakh"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/0d116687785047e2a0e5b92520b0ff27",
+     "loc": "Georgios T. Halkias, 2020, abstract of The Heritage Buddhist Manuscripts of Ladakh Tibetan Buddhist Canons and the Perfection of Wisdom Sutra"
+    }
+   ]
+  },
+  {
+   "id": "topic/women-learning-meditation",
+   "file": "articles/doaj/buddhist-meditation.jsonl",
+   "kind": "subject",
+   "label": "Women learning meditation in China",
+   "tie": "Meditation in China includes Chan practice and methods learned abroad.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Ngar-Sze Lau reports that some nuns and laywomen faced restrictions on entering monastery meditation halls. Some travelled within China or to Southeast Asia to study."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/chan"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/017b630025fd4b82af0b6bb08d095c77",
+     "loc": "Ngar-Sze Lau, 2022, abstract of Equality of Access? Chinese Women Practicing Chan and Transnational Meditation in Contemporary China"
+    }
+   ]
+  },
+  {
+   "id": "topic/forty-nine-day-funeral-rites",
+   "file": "articles/doaj/buddhist-funeral.jsonl",
+   "kind": "custom",
+   "label": "The forty-nine-day funeral rite in Korea",
+   "tie": "Buddhists in Korea hold a ceremony for the dead and those who mourn them.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Hyungong Moon describes a rite with a history of centuries. He reports that Confucian funerals predominated in the Joseon period and that the Buddhist rite became more common after it."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/korean-buddhism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/05fd691baeb4465faa652a7900bdf8d8",
+     "loc": "Hyungong Moon, 2023, abstract of The Contents and Functions of the 49-Day Funeral Rites in Modern Korean Buddhism"
+    }
+   ]
+  },
+  {
+   "id": "topic/thudong-pilgrimage",
+   "file": "articles/doaj/buddhist-pilgrimage.jsonl",
+   "kind": "custom",
+   "label": "A pilgrimage from Thailand to Indonesia",
+   "tie": "Thai monks travelled to Indonesia on a Thudong pilgrimage.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Candra Dvi Jayanti studied accounts of the journey online. The study describes encounters between the monks and people of other religions along the route."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "A separate study by Martin Seeger describes a site of pilgrimage in the Thai Theravada tradition. The stupa of Mae Chi Kaew honours a woman practitioner."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/theravada-in-thailand",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/08e8e0e9a2db4a3580c157aedd6507e1",
+     "loc": "Candra Dvi Jayanti, 2024, abstract of The Thudong Bhikkhu Pilgrimage"
+    },
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/d95677651fa54b9690e055ccfb026bb4",
+     "loc": "Martin Seeger, 2024, abstract of Soteriological Inclusiveness and Religious Tourism in Modern Thai Buddhism: The Stūpa of Mae Chi Kaew Sianglam (1901–1991)"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/chanting-the-lotus-sutra-title",
+   "file": "articles/doaj/buddhist-chanting.jsonl",
+   "kind": "custom",
+   "label": "Chanting the title of the Lotus Sutra",
+   "tie": "In Nichiren Buddhism the practice called shōdai involves chanting the title of the Lotus Sutra.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The study distinguishes what Nichiren wrote about the practice from later interpretations by scholars and religious communities."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/nichiren-buddhism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/f28a4dd2c5c74911a70784c38e9e6988",
+     "loc": "Kyōkō Fujii, 2023, abstract of The Meaning of the Practice of Chanting in Nichiren Buddhism"
+    }
+   ]
+  },
+  {
+   "id": "topic/chogye-temple-chant",
+   "file": "articles/doaj/buddhist-chanting.jsonl",
+   "kind": "music",
+   "label": "Daily chant in Chogye temples",
+   "tie": "Chant accompanies daily Buddhist rites in South Korean Chogye temples.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The study describes the congregation chanting most sections to a wooden bell held by the officiating monk. A solo voice usually accompanies the sound of a handbell. The study calls the chant yŏmbul."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/korean-buddhism"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/ef7b2955a05445d4b770ff03d867aa26",
+     "loc": "Simon Mills, 2022, abstract of Everyday Temple Chant in South Korean Chogye Sect Buddhism: An Analytical Study of the Personal Styles Cultivated by Monks"
+    }
+   ]
+  }
+ ]
+}
