@@ -70,8 +70,7 @@
     }
    ],
    "start": {
-    "y": 1620,
-    "p": "circa"
+    "y": 1620
    }
   },
   {
@@ -79,7 +78,7 @@
    "kind": "textile",
    "label": "Sutra cover with boys holding the stems of large flowers",
    "file": "datasets/museums/MetObjects.csv",
-   "tie": "The Metropolitan Museum of Art indexes the object under Boys, Flowers.",
+   "tie": "The Metropolitan Museum of Art gives this title: Sutra cover with boys holding the stems of large flowers.",
    "rel": [
     [
      "held_by",
@@ -124,12 +123,8 @@
     }
    ],
    "start": {
-    "y": 1500,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1599,
-    "p": "circa"
+    "y": 1600,
+    "p": "century"
    }
   },
   {
@@ -244,8 +239,7 @@
     }
    ],
    "start": {
-    "y": 1235,
-    "p": "circa"
+    "y": 1235
    }
   },
   {
@@ -298,12 +292,12 @@
     }
    ],
    "start": {
-    "y": 700,
-    "p": "circa"
+    "y": 701,
+    "p": "century"
    },
    "end": {
-    "y": 899,
-    "p": "circa"
+    "y": 900,
+    "p": "century"
    }
   },
   {
@@ -356,12 +350,8 @@
     }
    ],
    "start": {
-    "y": 800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 899,
-    "p": "circa"
+    "y": 900,
+    "p": "century"
    }
   },
   {
@@ -414,8 +404,7 @@
     }
    ],
    "start": {
-    "y": 1895,
-    "p": "circa"
+    "y": 1895
    }
   },
   {
@@ -582,15 +571,7 @@
      "url": "https://clevelandart.org/art/1945.172",
      "loc": "object 124171, accession 1945.172"
     }
-   ],
-   "start": {
-    "y": 1800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1899,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-38634",
@@ -698,15 +679,7 @@
      "url": "https://clevelandart.org/art/2015.465",
      "loc": "object 79574, accession 2015.465"
     }
-   ],
-   "start": {
-    "y": 1400,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1481,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-38122",
@@ -748,6 +721,10 @@
     {
      "k": "history",
      "v": "The catalogue entry gives no account of how the object left its place."
+    },
+    {
+     "k": "measurement note",
+     "v": "The catalogue gives an unclear measurement. The figures are reproduced as recorded."
     }
    ],
    "src": [
@@ -816,12 +793,12 @@
     }
    ],
    "start": {
-    "y": 500,
-    "p": "circa"
+    "y": 501,
+    "p": "century"
    },
    "end": {
-    "y": 699,
-    "p": "circa"
+    "y": 700,
+    "p": "century"
    }
   },
   {
@@ -874,12 +851,8 @@
     }
    ],
    "start": {
-    "y": 225,
-    "p": "circa"
-   },
-   "end": {
-    "y": 320,
-    "p": "circa"
+    "y": 300,
+    "p": "century"
    }
   },
   {
@@ -922,6 +895,10 @@
     {
      "k": "history",
      "v": "The catalogue entry gives no account of how the object left its place."
+    },
+    {
+     "k": "measurement note",
+     "v": "The catalogue gives an unclear measurement. The figures are reproduced as recorded."
     }
    ],
    "src": [
@@ -932,12 +909,12 @@
     }
    ],
    "start": {
-    "y": 600,
-    "p": "circa"
+    "y": 601,
+    "p": "century"
    },
    "end": {
-    "y": 799,
-    "p": "circa"
+    "y": 800,
+    "p": "century"
    }
   },
   {
@@ -1162,15 +1139,7 @@
      "url": "https://www.metmuseum.org/art/collection/search/38050",
      "loc": "object 38050, accession 30.76.281"
     }
-   ],
-   "start": {
-    "y": 1,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1929,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-929189",
@@ -1226,8 +1195,7 @@
     }
    ],
    "start": {
-    "y": 1914,
-    "p": "circa"
+    "y": 1914
    }
   },
   {
@@ -1278,15 +1246,7 @@
      "url": "https://www.metmuseum.org/art/collection/search/38884",
      "loc": "object 38884, accession 85.11.14"
     }
-   ],
-   "start": {
-    "y": 1550,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1699,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-147481",
@@ -1351,7 +1311,7 @@
    "kind": "codex",
    "label": "Two Lohans",
    "file": "datasets/museums/MetObjects.csv",
-   "tie": "The Metropolitan Museum of Art indexes the object under Animals, Men.",
+   "tie": "The Metropolitan Museum of Art gives this title: Two Lohans.",
    "rel": [
     [
      "held_by",
@@ -1454,12 +1414,12 @@
     }
    ],
    "start": {
-    "y": 1000,
-    "p": "circa"
+    "y": 1001,
+    "p": "century"
    },
    "end": {
-    "y": 1199,
-    "p": "circa"
+    "y": 1200,
+    "p": "century"
    }
   },
   {
@@ -1502,6 +1462,10 @@
     {
      "k": "history",
      "v": "The catalogue entry gives no account of how the object left its place."
+    },
+    {
+     "k": "measurement note",
+     "v": "The catalogue gives an unclear measurement. The figures are reproduced as recorded."
     }
    ],
    "src": [
@@ -1570,12 +1534,12 @@
     }
    ],
    "start": {
-    "y": 900,
-    "p": "circa"
+    "y": 901,
+    "p": "century"
    },
    "end": {
-    "y": 1399,
-    "p": "circa"
+    "y": 1400,
+    "p": "century"
    }
   },
   {
@@ -1588,6 +1552,10 @@
     [
      "held_by",
      "holder/cleveland-museum-of-art"
+    ],
+    [
+     "part_of",
+     "object/cleveland-124171"
     ]
    ],
    "facts": [
@@ -1626,15 +1594,7 @@
      "url": "https://clevelandart.org/art/1945.172.a",
      "loc": "object 680858, accession 1945.172.a"
     }
-   ],
-   "start": {
-    "y": 1800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1899,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-74446",
@@ -1802,12 +1762,12 @@
     }
    ],
    "start": {
-    "y": 300,
-    "p": "circa"
+    "y": 301,
+    "p": "century"
    },
    "end": {
-    "y": 499,
-    "p": "circa"
+    "y": 500,
+    "p": "century"
    }
   },
   {
@@ -1916,15 +1876,7 @@
      "url": "https://www.metmuseum.org/art/collection/search/38890",
      "loc": "object 38890, accession 28.33"
     }
-   ],
-   "start": {
-    "y": 800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1399,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-154391",
@@ -1974,15 +1926,7 @@
      "url": "https://clevelandart.org/art/1989.11",
      "loc": "object 154391, accession 1989.11"
     }
-   ],
-   "start": {
-    "y": 1340,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1660,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-50397",
@@ -2034,12 +1978,8 @@
     }
    ],
    "start": {
-    "y": 1200,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1299,
-    "p": "circa"
+    "y": 1300,
+    "p": "century"
    }
   },
   {
@@ -2208,12 +2148,8 @@
     }
    ],
    "start": {
-    "y": 500,
-    "p": "circa"
-   },
-   "end": {
-    "y": 599,
-    "p": "circa"
+    "y": 600,
+    "p": "century"
    }
   },
   {
@@ -2325,11 +2261,11 @@
    ],
    "start": {
     "y": 1,
-    "p": "circa"
+    "p": "century"
    },
    "end": {
-    "y": 299,
-    "p": "circa"
+    "y": 300,
+    "p": "century"
    }
   },
   {
@@ -2380,15 +2316,7 @@
      "url": "https://clevelandart.org/art/1959.349",
      "loc": "object 135837, accession 1959.349"
     }
-   ],
-   "start": {
-    "y": 800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 899,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-36038",
@@ -2440,12 +2368,12 @@
     }
    ],
    "start": {
-    "y": 400,
-    "p": "circa"
+    "y": 401,
+    "p": "century"
    },
    "end": {
-    "y": 599,
-    "p": "circa"
+    "y": 600,
+    "p": "century"
    }
   },
   {
@@ -2498,12 +2426,12 @@
     }
    ],
    "start": {
-    "y": 1600,
-    "p": "circa"
+    "y": 1601,
+    "p": "century"
    },
    "end": {
-    "y": 1899,
-    "p": "circa"
+    "y": 1900,
+    "p": "century"
    }
   },
   {
@@ -2612,15 +2540,7 @@
      "url": "https://clevelandart.org/art/1987.154",
      "loc": "object 153628, accession 1987.154"
     }
-   ],
-   "start": {
-    "y": 1100,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1199,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-460384",
@@ -2657,7 +2577,7 @@
     },
     {
      "k": "maker",
-     "v": "Thai|Thai"
+     "v": "Thai"
     },
     {
      "k": "credit",
@@ -2908,12 +2828,8 @@
     }
    ],
    "start": {
-    "y": 700,
-    "p": "circa"
-   },
-   "end": {
-    "y": 799,
-    "p": "circa"
+    "y": 800,
+    "p": "century"
    }
   },
   {
@@ -2966,8 +2882,7 @@
     }
    ],
    "start": {
-    "y": 1865,
-    "p": "circa"
+    "y": 1865
    }
   },
   {
@@ -3486,15 +3401,7 @@
      "url": "https://www.metmuseum.org/art/collection/search/27754",
      "loc": "object 27754, accession 36.25.2980"
     }
-   ],
-   "start": {
-    "y": 1600,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1650,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-680862",
@@ -3506,6 +3413,10 @@
     [
      "held_by",
      "holder/cleveland-museum-of-art"
+    ],
+    [
+     "part_of",
+     "object/cleveland-124171"
     ]
    ],
    "facts": [
@@ -3544,15 +3455,7 @@
      "url": "https://clevelandart.org/art/1945.172.2.b",
      "loc": "object 680862, accession 1945.172.2.b"
     }
-   ],
-   "start": {
-    "y": 1800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1899,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-40335",
@@ -3604,12 +3507,8 @@
     }
    ],
    "start": {
-    "y": 700,
-    "p": "circa"
-   },
-   "end": {
-    "y": 799,
-    "p": "circa"
+    "y": 800,
+    "p": "century"
    }
   },
   {
@@ -3662,12 +3561,8 @@
     }
    ],
    "start": {
-    "y": 1700,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1799,
-    "p": "circa"
+    "y": 1800,
+    "p": "century"
    }
   },
   {
@@ -3836,12 +3731,12 @@
     }
    ],
    "start": {
-    "y": 500,
-    "p": "circa"
+    "y": 501,
+    "p": "century"
    },
    "end": {
-    "y": 699,
-    "p": "circa"
+    "y": 700,
+    "p": "century"
    }
   },
   {
@@ -3950,15 +3845,7 @@
      "url": "https://clevelandart.org/art/1943.72",
      "loc": "object 123468, accession 1943.72"
     }
-   ],
-   "start": {
-    "y": 200,
-    "p": "circa"
-   },
-   "end": {
-    "y": 299,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-11375",
@@ -4014,8 +3901,7 @@
     }
    ],
    "start": {
-    "y": 1887,
-    "p": "circa"
+    "y": 1887
    }
   },
   {
@@ -4049,7 +3935,7 @@
     },
     {
      "k": "origin",
-     "v": "India (Jammu and Kashmir, ancient kingdom of Kashmir),"
+     "v": "India (Jammu and Kashmir, ancient kingdom of Kashmir)"
     },
     {
      "k": "credit",
@@ -4058,6 +3944,10 @@
     {
      "k": "history",
      "v": "The catalogue entry gives no account of how the object left its place."
+    },
+    {
+     "k": "measurement note",
+     "v": "The catalogue gives an unclear measurement. The figures are reproduced as recorded."
     }
    ],
    "src": [
@@ -4068,12 +3958,12 @@
     }
    ],
    "start": {
-    "y": 600,
-    "p": "circa"
+    "y": 601,
+    "p": "century"
    },
    "end": {
-    "y": 799,
-    "p": "circa"
+    "y": 800,
+    "p": "century"
    }
   },
   {
@@ -4184,8 +4074,7 @@
     }
    ],
    "start": {
-    "y": 1244,
-    "p": "circa"
+    "y": 1244
    }
   },
   {
@@ -4354,12 +4243,8 @@
     }
    ],
    "start": {
-    "y": 800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 899,
-    "p": "circa"
+    "y": 900,
+    "p": "century"
    }
   },
   {
@@ -4410,15 +4295,7 @@
      "url": "https://clevelandart.org/art/1982.48",
      "loc": "object 150999, accession 1982.48"
     }
-   ],
-   "start": {
-    "y": 1100,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1199,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-521479",
@@ -4430,6 +4307,10 @@
     [
      "held_by",
      "holder/cleveland-museum-of-art"
+    ],
+    [
+     "part_of",
+     "object/cleveland-126835"
     ]
    ],
    "facts": [
@@ -4459,7 +4340,7 @@
     },
     {
      "k": "history",
-     "v": "The museum records a sale to the Cleveland Museum of Art (?-–1949). The catalogue does not say how it left its place of origin."
+     "v": "The museum records a sale to the Cleveland Museum of Art (?–1949). The catalogue does not say how it left its place of origin."
     }
    ],
    "src": [
@@ -4488,6 +4369,10 @@
     [
      "held_by",
      "holder/cleveland-museum-of-art"
+    ],
+    [
+     "part_of",
+     "object/cleveland-124171"
     ]
    ],
    "facts": [
@@ -4526,15 +4411,7 @@
      "url": "https://clevelandart.org/art/1945.172.3.a",
      "loc": "object 680863, accession 1945.172.3.a"
     }
-   ],
-   "start": {
-    "y": 1800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1899,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-38222",
@@ -4586,12 +4463,12 @@
     }
    ],
    "start": {
-    "y": 400,
-    "p": "circa"
+    "y": 401,
+    "p": "century"
    },
    "end": {
-    "y": 599,
-    "p": "circa"
+    "y": 600,
+    "p": "century"
    }
   },
   {
@@ -4702,12 +4579,12 @@
     }
    ],
    "start": {
-    "y": 900,
-    "p": "circa"
+    "y": 901,
+    "p": "century"
    },
    "end": {
-    "y": 1099,
-    "p": "circa"
+    "y": 1100,
+    "p": "century"
    }
   },
   {
@@ -4889,7 +4766,7 @@
    "kind": "artefact",
    "label": "Sword guard (Tsuba) Depicting Bodhidharma Facing a Wall (面壁達磨図鐔)",
    "file": "datasets/museums/MetObjects.csv",
-   "tie": "The Metropolitan Museum of Art indexes the object under Men.",
+   "tie": "The Metropolitan Museum of Art gives this title: Sword guard (Tsuba) Depicting Bodhidharma Facing a Wall (面壁達磨図鐔).",
    "rel": [
     [
      "held_by",
@@ -5110,15 +4987,7 @@
      "url": "https://www.metmuseum.org/art/collection/search/36021",
      "loc": "object 36021, accession 13.220.104"
     }
-   ],
-   "start": {
-    "y": 1400,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1499,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-73823",
@@ -5170,12 +5039,12 @@
     }
    ],
    "start": {
-    "y": 800,
-    "p": "circa"
+    "y": 801,
+    "p": "century"
    },
    "end": {
-    "y": 999,
-    "p": "circa"
+    "y": 1000,
+    "p": "century"
    }
   },
   {
@@ -5226,15 +5095,7 @@
      "url": "https://clevelandart.org/art/1967.149",
      "loc": "object 143170, accession 1967.149"
     }
-   ],
-   "start": {
-    "y": 900,
-    "p": "circa"
-   },
-   "end": {
-    "y": 999,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-147047",
@@ -5284,15 +5145,7 @@
      "url": "https://clevelandart.org/art/1972.7",
      "loc": "object 147047, accession 1972.7"
     }
-   ],
-   "start": {
-    "y": 600,
-    "p": "circa"
-   },
-   "end": {
-    "y": 699,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-123171",
@@ -5478,6 +5331,10 @@
     [
      "held_by",
      "holder/cleveland-museum-of-art"
+    ],
+    [
+     "part_of",
+     "object/cleveland-124171"
     ]
    ],
    "facts": [
@@ -5516,15 +5373,7 @@
      "url": "https://clevelandart.org/art/1945.172.3.b",
      "loc": "object 680864, accession 1945.172.3.b"
     }
-   ],
-   "start": {
-    "y": 1800,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1899,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/cleveland-136332",
@@ -5624,6 +5473,10 @@
     {
      "k": "history",
      "v": "The catalogue entry gives no account of how the object left its place."
+    },
+    {
+     "k": "measurement note",
+     "v": "The catalogue gives an unclear measurement. The figures are reproduced as recorded."
     }
    ],
    "src": [
@@ -5634,12 +5487,8 @@
     }
    ],
    "start": {
-    "y": 1100,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1199,
-    "p": "circa"
+    "y": 1200,
+    "p": "century"
    }
   },
   {
@@ -5748,22 +5597,14 @@
      "url": "https://clevelandart.org/art/1946.492",
      "loc": "object 125056, accession 1946.492"
     }
-   ],
-   "start": {
-    "y": 400,
-    "p": "circa"
-   },
-   "end": {
-    "y": 499,
-    "p": "circa"
-   }
+   ]
   },
   {
    "id": "object/met-39616",
    "kind": "artefact",
    "label": "Seated luohan (arhat) in a grotto",
    "file": "datasets/museums/MetObjects.csv",
-   "tie": "The Metropolitan Museum of Art indexes the object under Men, Landscapes.",
+   "tie": "The Metropolitan Museum of Art gives this title: Seated luohan (arhat) in a grotto.",
    "rel": [
     [
      "held_by",
@@ -5808,12 +5649,12 @@
     }
    ],
    "start": {
-    "y": 1700,
-    "p": "circa"
+    "y": 1701,
+    "p": "century"
    },
    "end": {
-    "y": 1899,
-    "p": "circa"
+    "y": 1900,
+    "p": "century"
    }
   }
  ]

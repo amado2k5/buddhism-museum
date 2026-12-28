@@ -623,12 +623,22 @@
   {
    "id": "axis/time/gandhara-and-the-first-images",
    "under": "Time",
-   "name": "Gandhara and the first images"
+   "name": "Gandhara and the first images",
+   "has": [
+    "tradition/buddhism-in-gandhara",
+    "place/hadda",
+    "object/met-38232"
+   ]
   },
   {
    "id": "axis/time/mahayana-sutras",
    "under": "Time",
-   "name": "Mahayana sutras"
+   "name": "Mahayana sutras",
+   "has": [
+    "work/heart-sutra",
+    "work/diamond-sutra",
+    "work/larger-pure-land-sutra"
+   ]
   },
   {
    "id": "axis/time/central-asia-and-the-road-to-china",
@@ -643,7 +653,10 @@
   {
    "id": "axis/time/the-age-of-nalanda",
    "under": "Time",
-   "name": "the age of Nalanda"
+   "name": "the age of Nalanda",
+   "has": [
+    "place/nalanda"
+   ]
   },
   {
    "id": "axis/time/tibets-first-and-second-spreading",
@@ -653,7 +666,11 @@
   {
    "id": "axis/time/angkor-and-pagan",
    "under": "Time",
-   "name": "Angkor and Pagan"
+   "name": "Angkor and Pagan",
+   "has": [
+    "place/angkor",
+    "place/bagan"
+   ]
   },
   {
    "id": "axis/time/its-end-in-much-of-india-labelled",
@@ -663,7 +680,10 @@
   {
    "id": "axis/time/kamakura-japan",
    "under": "Time",
-   "name": "Kamakura Japan"
+   "name": "Kamakura Japan",
+   "has": [
+    "place/kamakura"
+   ]
   },
   {
    "id": "axis/time/reform-under-colonial-rule",
@@ -1034,7 +1054,11 @@
   {
    "id": "axis/practice/merit-offerings-release-of-animals",
    "under": "Practice",
-   "name": "merit, offerings, release of animals"
+   "name": "merit, offerings, release of animals",
+   "has": [
+    "object/met-38411",
+    "object/cleveland-150702"
+   ]
   },
   {
    "id": "axis/practice/vesak-uposatha-losar-songkran-obon-ullambana-lhabab",
@@ -1074,7 +1098,12 @@
   {
    "id": "axis/arts/stupa-pagoda-chorten-cave-temple-vihara-wat",
    "under": "Arts",
-   "name": "stupa, pagoda, chorten, cave temple, vihara, wat, dzong"
+   "name": "stupa, pagoda, chorten, cave temple, vihara, wat, dzong",
+   "has": [
+    "object/met-37445",
+    "place/ajanta",
+    "place/nalanda"
+   ]
   },
   {
    "id": "axis/arts/the-image-of-the-buddha-from-sign",
@@ -1084,12 +1113,21 @@
   {
    "id": "axis/arts/ajanta-dunhuang-bagan-borobudur-sokkuram",
    "under": "Arts",
-   "name": "Ajanta, Dunhuang, Bagan, Borobudur, Sokkuram"
+   "name": "Ajanta, Dunhuang, Bagan, Borobudur, Sokkuram",
+   "has": [
+    "place/ajanta",
+    "place/mogao",
+    "place/bagan"
+   ]
   },
   {
    "id": "axis/arts/thangka-and-mandala-with-what-is-shown",
    "under": "Arts",
-   "name": "thangka and mandala, with what is shown only to initiates"
+   "name": "thangka and mandala, with what is shown only to initiates",
+   "has": [
+    "object/met-38050",
+    "object/cleveland-155903"
+   ]
   },
   {
    "id": "axis/arts/calligraphy-ink-painting-prints",
