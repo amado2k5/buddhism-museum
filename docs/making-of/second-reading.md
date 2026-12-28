@@ -94,3 +94,7 @@ The palm-leaf study concerns material in Yunnan. The link now goes to the folio 
 ## Further topics · Gemini, 28 December 2026
 
 The paper about Xuanzang and Bodhidharma discusses the stories that drew pilgrims to the sites. The calligraphy entry now includes Zen spirituality and philosophy. The Meiji entry names the year of the publication studied by Ye.
+
+## Further topics · Gemini, 28 December 2026
+
+The author describes the stupa as a visual namtar. The revised entry gives the dedication and the interpretation of its sculptures and paintings.

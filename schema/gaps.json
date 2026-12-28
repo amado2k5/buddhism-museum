@@ -718,7 +718,10 @@
   {
    "id": "axis/time/exile-and-spreading",
    "under": "Time",
-   "name": "exile and spreading"
+   "name": "exile and spreading",
+   "has": [
+    "topic/a-tibetan-stupa-in-colorado"
+   ]
   },
   {
    "id": "axis/time/today",
