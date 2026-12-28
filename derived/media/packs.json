@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "packs": [
+  {
+   "name": "cards-0001.tar",
+   "sha256": "c55ada2297e8cb60d70f6f393ba418eda2e4995b329d8c2f58f7764d6b3c9891",
+   "bytes": 613888,
+   "files": 12
+  },
+  {
+   "name": "pack-0001.tar",
+   "sha256": "0efac4e05c3c2a39944e34707ebcc19709b1cd0bc51f060b5a9889924d494dc5",
+   "bytes": 5498368,
+   "files": 176
+  }
+ ]
+}

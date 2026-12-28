@@ -18,11 +18,19 @@
    "no_licence": 0,
    "no_second_source": 2
   },
+  "media": {
+   "records": 92,
+   "no_date": 92,
+   "no_place": 92,
+   "no_picture": 0,
+   "no_licence": 0,
+   "no_second_source": 92
+  },
   "object": {
    "records": 101,
    "no_date": 19,
    "no_place": 101,
-   "no_picture": 101,
+   "no_picture": 9,
    "no_licence": 0,
    "no_second_source": 101
   },
