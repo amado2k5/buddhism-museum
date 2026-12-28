@@ -90,16 +90,20 @@
    "id": "passage/migtsema",
    "file": "texts/passages/migtsema.json",
    "kind": "prayer",
-   "label": "A daily prayer to Tsongkhapa",
+   "label": "A prayer to Tsongkhapa",
    "src": [
     {
      "id": "source/van-manen-minor-tibetan-texts",
-     "loc": "introduction"
+     "loc": "introduction, the alternative Gelukpa prayer invoking Tsongkhapa alone"
     }
    ],
    "lic": "pd",
    "note": "Public domain in the USA (statement of Project Gutenberg)",
    "rel": [
+    [
+     "passage_of",
+     "work/minor-tibetan-texts-1"
+    ],
     [
      "related_to",
      "tradition/gelug"
@@ -601,6 +605,27 @@
      {
       "s": 0
      }
+    ]
+   ]
+  },
+  {
+   "id": "work/minor-tibetan-texts-1",
+   "file": "texts/passages/migtsema.json",
+   "kind": "text",
+   "label": "Minor Tibetan Texts I",
+   "src": [
+    {
+     "id": "source/van-manen-minor-tibetan-texts",
+     "loc": "title page and introduction"
+    }
+   ],
+   "lic": "pd",
+   "note": "Public domain in the USA (statement of Project Gutenberg)",
+   "tie": "Johan van Manen’s edition of The Song of the Eastern Snow Mountain includes two prayers in its introduction.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/gelug"
     ]
    ]
   }
