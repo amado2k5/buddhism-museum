@@ -19,9 +19,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/noto-serif-var-latin-ext-486c9217b4.woff2",
-  "bytes": 8012,
-  "range": "U+0100-0101, U+0103, U+0107, U+0110, U+0113, U+012B, U+014C-014D, U+014F, U+015A-015B, U+0161, U+016B, U+017C, U+02BB, U+02BD, U+1E0D, U+1E24, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EA5, U+1EA7, U+1EBF, U+1EC1, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EEB, U+1EF9",
+  "file": "text/noto-serif-var-latin-ext-f3615c905a.woff2",
+  "bytes": 8072,
+  "range": "U+0100-0101, U+0103, U+0107, U+0110, U+0113, U+012B, U+014C-014D, U+014F, U+015A-015B, U+0161, U+016B, U+017C, U+02BB, U+02BD, U+1E0D, U+1E24, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EA3, U+1EA5, U+1EA7, U+1EAD, U+1EBF, U+1EC1, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EEB, U+1EF9",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/noto-serif-var-italic-latin-ext-c2471c6d0b.woff2",
-  "bytes": 8180,
-  "range": "U+0100-0101, U+0103, U+0107, U+0110, U+0113, U+012B, U+014C-014D, U+014F, U+015A-015B, U+0161, U+016B, U+017C, U+02BB, U+02BD, U+1E0D, U+1E24, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EA5, U+1EA7, U+1EBF, U+1EC1, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EEB, U+1EF9",
+  "file": "text/noto-serif-var-italic-latin-ext-7889e31bd1.woff2",
+  "bytes": 8324,
+  "range": "U+0100-0101, U+0103, U+0107, U+0110, U+0113, U+012B, U+014C-014D, U+014F, U+015A-015B, U+0161, U+016B, U+017C, U+02BB, U+02BD, U+1E0D, U+1E24, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EA3, U+1EA5, U+1EA7, U+1EAD, U+1EBF, U+1EC1, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EEB, U+1EF9",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/ysabeau-var-latin-ext-23a8ba1d79.woff2",
+  "file": "text/ysabeau-var-latin-ext-39aed20446.woff2",
   "bytes": 7968,
-  "range": "U+0100-0101, U+0103, U+0107, U+0110, U+0113, U+012B, U+014C-014D, U+014F, U+015A-015B, U+0161, U+016B, U+017C, U+02BB, U+1E0D, U+1E24, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EA5, U+1EA7, U+1EBF, U+1EC1, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EEB, U+1EF9",
+  "range": "U+0100-0101, U+0103, U+0107, U+0110, U+0113, U+012B, U+014C-014D, U+014F, U+015A-015B, U+0161, U+016B, U+017C, U+02BB, U+1E0D, U+1E24, U+1E37, U+1E41, U+1E43, U+1E45, U+1E47, U+1E5B, U+1E63, U+1E6D, U+1EA1, U+1EA3, U+1EA5, U+1EA7, U+1EAD, U+1EBF, U+1EC1, U+1EC5, U+1ECB, U+1ECD, U+1ED1, U+1ED3, U+1ED9, U+1EDF, U+1EEB, U+1EF9",
   "scripts": [
    "latn"
   ],

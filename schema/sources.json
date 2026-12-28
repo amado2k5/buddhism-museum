@@ -690,6 +690,17 @@
    "publisher": "Religions"
   },
   {
+   "id": "source/abhayagiri-thai-forest",
+   "kind": "document",
+   "label": "Thai Forest Tradition",
+   "lic": "read-only",
+   "url": "https://www.abhayagiri.org/about/thai-forest-tradition",
+   "publisher": "Abhayagiri Monastery",
+   "inside": [
+    "tradition/thai-forest-tradition"
+   ]
+  },
+  {
    "id": "source/ajahn-mun-heart-released",
    "kind": "document",
    "label": "Ajahn Mun, words translated by Thanissaro Bhikkhu",

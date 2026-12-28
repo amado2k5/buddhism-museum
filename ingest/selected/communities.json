@@ -2494,6 +2494,11 @@
      "id": "source/ajahn-mun-heart-released",
      "loc": "quoted on page 2 of the article",
      "url": "https://doi.org/10.3390/rel14081059"
+    },
+    {
+     "id": "source/abhayagiri-thai-forest",
+     "loc": "Thai Forest Tradition, fourth paragraph, on lay support",
+     "url": "https://www.abhayagiri.org/about/thai-forest-tradition"
     }
    ],
    "tie": "A line of meditation monks that grew out of the Dhammayut reform. Its first teachers were Ajahn Sao (1859–1941) and his pupil Ajahn Mun (1871–1949); one of its practices is to repeat the word “Buddho”.",
@@ -2508,6 +2513,12 @@
      "by": "tradition/thai-forest-tradition",
      "t": "“So as long as we are devoting ourselves merely to the theoretical study of the Dhamma, it can’t serve us well.”",
      "s": 1
+    },
+    {
+     "k": "record",
+     "by": "tradition/thai-forest-tradition",
+     "t": "Abhayagiri Monastery describes how laypeople give monks food and cloth for robes, and monks teach the lay community.",
+     "s": 2
     }
    ],
    "rel": [
