@@ -106,3 +106,7 @@ Gemini distinguished the theory from a label for the absence of a figure. The en
 ## food, tea, gardens · 28 December 2026
 
 Gemini flagged an implied count of bans, an attribution of the tea vocabulary and an unsupported causal link in the gardens entry. The entries now distinguish the least common rule, the four Zen principles and the role of the monks.
+
+## today · 28 December 2026
+
+Gemini read both articles and distinguished the groups’ reach from their membership. The entry now separates language translation from the author’s interpretation of religious practices. The climate entry presents Lim’s argument about responsibility.

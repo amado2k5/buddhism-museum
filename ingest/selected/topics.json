@@ -1,6 +1,6 @@
 {
  "v": 1,
- "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "about": "Subject entries based on journal articles and their abstracts. The statements are paraphrases. No person has checked them.",
  "by": "Codex",
  "model": "Codex",
  "records": [
@@ -518,6 +518,48 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/humanistic-buddhism-in-the-philippines",
+   "label": "Humanistic Buddhism in the Philippines",
+   "kind": "history",
+   "tie": "Foguangshan and Ciji have been active in the Philippines since the 1990s.",
+   "src": [
+    {
+     "id": "source/article-ffadcee49c70",
+     "loc": "pages 1, 8 and 14–15",
+     "url": "https://doi.org/10.3390/rel13030220"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Aristotle Chan Dy describes how these two movements reached beyond their predominantly Chinese membership. He discusses translations into local languages and sees parallels between Buddhist weddings, ceremonies for bathing the Buddha and practices familiar to Filipino Catholics. He also notes that neither movement seeks converts.",
+     "s": 0
+    }
+   ],
+   "unfiled": "The article is cited by its DOI and page. The harvest licence entry lacks a version. The text here is a paraphrase."
+  },
+  {
+   "id": "topic/interbeing-and-climate-change",
+   "label": "Interbeing and climate change",
+   "kind": "history",
+   "tie": "Hui Ling Lim examines the place of interbeing in Buddhist responses to climate change.",
+   "src": [
+    {
+     "id": "source/article-5ddbf348a0b9",
+     "loc": "pages 12–13, section 5",
+     "url": "https://doi.org/10.3390/rel10020120"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "In Thich Nhat Hanh’s example, a flower depends on clouds, soil and sunshine. Lim uses that example to explain how interbeing links the lives of people to the world around them. She argues that this idea can encourage a sense of shared responsibility for the climate.",
+     "s": 0
+    }
+   ],
+   "unfiled": "The article is cited by its DOI and page. The harvest licence entry lacks a version. The text here is a paraphrase."
   }
  ]
 }
