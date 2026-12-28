@@ -1,0 +1,902 @@
+[
+ {
+  "holder": "met",
+  "number": "41470",
+  "label": "Bodhisattva Guanyin in the Form of the Buddha Mother",
+  "region": "China",
+  "century": 17,
+  "kind": "Paintings",
+  "review": false
+ },
+ {
+  "holder": "met",
+  "number": "44138",
+  "label": "Sutra cover with boys holding the stems of large flowers",
+  "region": "China",
+  "century": 15,
+  "kind": "Textiles-Woven",
+  "review": false
+ },
+ {
+  "holder": "met",
+  "number": "51423",
+  "label": "Shakyamuni with luohan, heavenly king, and boys",
+  "region": "China",
+  "century": 16,
+  "kind": "Paintings",
+  "review": false
+ },
+ {
+  "holder": "cleveland",
+  "number": "149683",
+  "label": "Arhat",
+  "region": "Korea",
+  "century": 13,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "37736",
+  "label": "Halo",
+  "region": "Pakistan and Afghanistan",
+  "century": 7,
+  "kind": "Metalwork",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38167",
+  "label": "Head",
+  "region": "Thailand",
+  "century": 8,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "136778",
+  "label": "The Buddha",
+  "region": "not said",
+  "century": 19,
+  "kind": "Print",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "37610",
+  "label": "Manuscript cover",
+  "region": "Tibet and Himalaya",
+  "century": 11,
+  "kind": "Woodwork",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "25590",
+  "label": "Vajracarya Priest's Crown",
+  "region": "Nepal",
+  "century": 12,
+  "kind": "Helmets",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "124171",
+  "label": "Kammavacha: Buddhist Ordination Text",
+  "region": "Myanmar",
+  "century": 18,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38634",
+  "label": "Bust",
+  "region": "Other India",
+  "century": 2,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "79574",
+  "label": "Fish Basket Kannon (Gyoran Kannon)",
+  "region": "Japan",
+  "century": 14,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38122",
+  "label": "Stele",
+  "region": "East India",
+  "century": 10,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "39995",
+  "label": "Wall painting",
+  "region": "Central Asia",
+  "century": 5,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38237",
+  "label": "Torso",
+  "region": "South India",
+  "century": 3,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38157",
+  "label": "Figure",
+  "region": "Vietnam",
+  "century": 6,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38276",
+  "label": "Figurine",
+  "region": "Indonesia",
+  "century": 9,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "311762",
+  "label": "Buddhist Temple, Kalani",
+  "region": "Sri Lanka",
+  "century": 19,
+  "kind": "Photograph",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "37976",
+  "label": "Folio",
+  "region": "Bangladesh and Bengal",
+  "century": 11,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38050",
+  "label": "Thangka",
+  "region": "Tibet and Himalaya",
+  "century": 1,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "929189",
+  "label": "Kannon at Mount Potalaka, inscribed with the Heart Sutra",
+  "region": "Japan",
+  "century": 20,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38884",
+  "label": "Hand",
+  "region": "Cambodia",
+  "century": 16,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "147481",
+  "label": "Seated Buddha",
+  "region": "Other India",
+  "century": 4,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "451988",
+  "label": "Two Lohans",
+  "region": "not said",
+  "century": 15,
+  "kind": "Codices",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "49814",
+  "label": "Votive plaque",
+  "region": "Thailand",
+  "century": 10,
+  "kind": "Ceramics",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "24009",
+  "label": "Fabric Armor and Helmet with Buddhist and Taoist symbols",
+  "region": "Korea",
+  "century": 17,
+  "kind": "Armor for Horse and Man",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "37445",
+  "label": "Stupa",
+  "region": "Nepal",
+  "century": 9,
+  "kind": "Metalwork",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "680858",
+  "label": "Top cover from a Kammavacha: Buddhist Ordination Text",
+  "region": "Myanmar",
+  "century": 18,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "74446",
+  "label": "Vajra",
+  "region": "Indonesia",
+  "century": 7,
+  "kind": "Metalwork",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "152259",
+  "label": "Fragment with a Head of Bodhisattva",
+  "region": "Central Asia",
+  "century": 6,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38232",
+  "label": "Head\n",
+  "region": "Pakistan and Afghanistan",
+  "century": 3,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38239",
+  "label": "Relief",
+  "region": "South India",
+  "century": 2,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38890",
+  "label": "Statue",
+  "region": "Cambodia",
+  "century": 8,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "154391",
+  "label": "Vajrapani and Garuda",
+  "region": "Tibet and Himalaya",
+  "century": 14,
+  "kind": "Embroidery",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "50397",
+  "label": "Mirror with incised Buddhist triad",
+  "region": "Korea",
+  "century": 12,
+  "kind": "Mirrors",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "171923",
+  "label": "Buddhist Temple in Kandy, Ceylon",
+  "region": "Sri Lanka",
+  "century": 19,
+  "kind": "Photograph",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "130358",
+  "label": "Welcoming Descent of Amida (Amida Raigō)",
+  "region": "Japan",
+  "century": 13,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38204",
+  "label": "Plaque",
+  "region": "Other India",
+  "century": 5,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38928",
+  "label": "Shrine",
+  "region": "East India",
+  "century": 9,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38922",
+  "label": "Sculpture",
+  "region": "Pakistan and Afghanistan",
+  "century": 1,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "135837",
+  "label": "Birth of the Buddha",
+  "region": "Bangladesh and Bengal",
+  "century": 8,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "36038",
+  "label": "Buddha with radiate halo and mandorla",
+  "region": "Central Asia",
+  "century": 4,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "39464",
+  "label": "Ornament",
+  "region": "Nepal",
+  "century": 16,
+  "kind": "Jewelry",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "126835",
+  "label": "Buddhist Manuscript",
+  "region": "Sri Lanka",
+  "century": 17,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "153628",
+  "label": "Standing Buddha",
+  "region": "Myanmar",
+  "century": 11,
+  "kind": "Metalwork",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "460384",
+  "label": "Head of the Buddha",
+  "region": "Thailand",
+  "century": 18,
+  "kind": "Metalwork",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38238",
+  "label": "Drum slab",
+  "region": "South India",
+  "century": 3,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38873",
+  "label": "Statuette",
+  "region": "Cambodia",
+  "century": 15,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "150702",
+  "label": "Miniature Votive Stupa",
+  "region": "East India",
+  "century": 10,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "37412",
+  "label": "Panel",
+  "region": "Tibet and Himalaya",
+  "century": 7,
+  "kind": "Ivories",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "728135",
+  "label": "Buddhist Priest",
+  "region": "not said",
+  "century": 19,
+  "kind": "Photographs",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "155903",
+  "label": "Thangka with the Seventh Bodhisattva",
+  "region": "China",
+  "century": 14,
+  "kind": "Embroidery",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "95289",
+  "label": "Shakyamuni Triad",
+  "region": "Japan",
+  "century": 12,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "39883",
+  "label": "Kshitigarbha",
+  "region": "Korea",
+  "century": 13,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "141937",
+  "label": "Bodhisattva",
+  "region": "Pakistan and Afghanistan",
+  "century": 2,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "121212",
+  "label": "Head of Buddha",
+  "region": "Indonesia",
+  "century": 8,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "135327",
+  "label": "Sakyamuni Buddha",
+  "region": "Sri Lanka",
+  "century": 6,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38073",
+  "label": "Headless figure",
+  "region": "Other India",
+  "century": 4,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "136420",
+  "label": "Bodhisattva  Manjushri: Lord of Wisdom",
+  "region": "Bangladesh and Bengal",
+  "century": 10,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "27754",
+  "label": "Vajracarya priest's crown",
+  "region": "Nepal",
+  "century": 16,
+  "kind": "Helmets",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "680862",
+  "label": "Text, folio 2 (verso) from a Kammavacha: Buddhist ordination text",
+  "region": "Myanmar",
+  "century": 18,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "40335",
+  "label": "Painting",
+  "region": "Central Asia",
+  "century": 7,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38063",
+  "label": "Hanging scroll",
+  "region": "Thailand",
+  "century": 17,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "125562",
+  "label": "Vajrasattva",
+  "region": "Cambodia",
+  "century": 11,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38269",
+  "label": "Relief fragment",
+  "region": "Indonesia",
+  "century": 9,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38989",
+  "label": "Fragment of halo",
+  "region": "Pakistan and Afghanistan",
+  "century": 5,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "151938",
+  "label": "Head of a Bodhisattva",
+  "region": "Other India",
+  "century": 1,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "123468",
+  "label": "Veneration of the Buddha as a Fiery Pillar",
+  "region": "South India",
+  "century": 2,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "11375",
+  "label": "The Great Statue of Amida Buddha at Kamakura, Known as the Daibutsu, from the Priest's Garden",
+  "region": "not said",
+  "century": 19,
+  "kind": null,
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "37413",
+  "label": "Portable shrine panel",
+  "region": "Tibet and Himalaya",
+  "century": 6,
+  "kind": "Ivories",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "152184",
+  "label": "Water-Moon Kannon",
+  "region": "Japan",
+  "century": 15,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "145010",
+  "label": "Shakyamuni Emerging from the Mountains",
+  "region": "China",
+  "century": 13,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "117657",
+  "label": "Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+  "region": "Nepal",
+  "century": 12,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "36451",
+  "label": "Illustrated manuscript of the Lotus Sutra, Volume 2",
+  "region": "Korea",
+  "century": 14,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38128",
+  "label": "Sealing",
+  "region": "East India",
+  "century": 8,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "150999",
+  "label": "Bodhisattva Maitreya: The Future Buddha",
+  "region": "Bangladesh and Bengal",
+  "century": 11,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "521479",
+  "label": "Leaf from a Buddhist Manuscript (recto)",
+  "region": "Sri Lanka",
+  "century": 17,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "680863",
+  "label": "Text, folio 3 (recto) from a Kammavacha: Buddhist ordination text",
+  "region": "Myanmar",
+  "century": 18,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38222",
+  "label": "Shrine panel",
+  "region": "Pakistan and Afghanistan",
+  "century": 4,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "144780",
+  "label": "Bust of Buddha",
+  "region": "Thailand",
+  "century": 7,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38411",
+  "label": "Votive offering",
+  "region": "East India",
+  "century": 9,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "145408",
+  "label": "Seated Shakyamuni Buddha",
+  "region": "Other India",
+  "century": 1,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "121665",
+  "label": "Altarpiece with Buddha Enthroned",
+  "region": "Cambodia",
+  "century": 12,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "145182",
+  "label": "Buddha's Previous Life as a Woodpecker:  Javasakunda Jataka",
+  "region": "South India",
+  "century": 2,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "25721",
+  "label": "Sword guard (Tsuba) Depicting Bodhidharma Facing a Wall (面壁達磨図鐔)",
+  "region": "Japan",
+  "century": 16,
+  "kind": "Sword Furniture-Tsuba",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "153850",
+  "label": "Lohans",
+  "region": "Tibet and Himalaya",
+  "century": 13,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "133068",
+  "label": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+  "region": "Nepal",
+  "century": 10,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "36021",
+  "label": "Luohan",
+  "region": "China",
+  "century": 14,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "73823",
+  "label": "Banner with Bodhisattva, possibly Mahamayuri",
+  "region": "Central Asia",
+  "century": 8,
+  "kind": "Paintings",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "143170",
+  "label": "Bodhisattva Padmapani",
+  "region": "Indonesia",
+  "century": 9,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "147047",
+  "label": "Maitreya:  The Buddha of the Future",
+  "region": "Cambodia",
+  "century": 6,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "123171",
+  "label": "Adoring Attendant from a Buddhist Shrine",
+  "region": "Pakistan and Afghanistan",
+  "century": 3,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "148703",
+  "label": "The Paranirvana of Buddha, Gal Vihara, Polonnaruva, Ceylon",
+  "region": "Sri Lanka",
+  "century": 19,
+  "kind": "Photograph",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "153761",
+  "label": "Plaque with the Image of Medicine Buddha Triad",
+  "region": "Korea",
+  "century": 7,
+  "kind": "Metalwork",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "680864",
+  "label": "Text, folio 3 (verso) from a Kammavacha: Buddhist ordination text",
+  "region": "Myanmar",
+  "century": 18,
+  "kind": "Manuscript",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "136332",
+  "label": "Vajradhara, Nairatmya, and mahasiddhas Virupa and Kanha",
+  "region": "Tibet and Himalaya",
+  "century": 15,
+  "kind": "Painting",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "38305",
+  "label": "Lintel",
+  "region": "Thailand",
+  "century": 11,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "39489",
+  "label": "Architectural element",
+  "region": "East India",
+  "century": 10,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "cleveland",
+  "number": "125056",
+  "label": "Fragment of Head of Buddha",
+  "region": "Other India",
+  "century": 4,
+  "kind": "Sculpture",
+  "review": true
+ },
+ {
+  "holder": "met",
+  "number": "39616",
+  "label": "Seated luohan (arhat) in a grotto",
+  "region": "China",
+  "century": 17,
+  "kind": "Hardstone",
+  "review": true
+ }
+]
