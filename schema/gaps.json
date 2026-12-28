@@ -1039,7 +1039,10 @@
   {
    "id": "axis/practice/refuge-and-precepts",
    "under": "Practice",
-   "name": "refuge and precepts"
+   "name": "refuge and precepts",
+   "has": [
+    "topic/two-oirat-copies"
+   ]
   },
   {
    "id": "axis/practice/ordination-the-rains-retreat-kathina-alms",
@@ -1166,7 +1169,10 @@
   {
    "id": "axis/arts/robes-manuscripts-on-palm-leaf-and-birch",
    "under": "Arts",
-   "name": "robes, manuscripts on palm leaf and birch bark"
+   "name": "robes, manuscripts on palm leaf and birch bark",
+   "has": [
+    "topic/palm-leaf-and-moisture"
+   ]
   },
   {
    "id": "axis/life/monks-and-nuns-novices-children-laywomen-and",

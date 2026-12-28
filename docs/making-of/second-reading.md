@@ -86,3 +86,7 @@ The follow-up question concerned the age of the pillar. UNESCO’s statement of 
 ## Further subjects · Gemini, 28 December 2026
 
 Ting Li’s abstract names Khotan as a source of the images and Dunhuang as a point on their route. The article supplies the place link.
+
+## Further topics · Gemini, 28 December 2026
+
+The palm-leaf study concerns material in Yunnan. The link now goes to the folio that the Metropolitan Museum of Art describes as ink and colour on palm leaf. The study compares leaves before and after processing. The proposed reason for the omissions in the two Oirat manuscripts is an inference.
