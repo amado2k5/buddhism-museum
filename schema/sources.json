@@ -1752,6 +1752,38 @@
    "publisher": "The Open University",
    "url": "https://www.open.edu/openlearn/history-the-arts/culture/religious-studies/the-dates-the-buddha",
    "lic": "link-only"
+  },
+  {
+   "id": "source/scott-ordination",
+   "kind": "article",
+   "label": "The Embodiment of Buddhist History: Interpretive Methods and Models of Sāsana Decline in Burmese Debates about Female Higher Ordination",
+   "lic": "link-only",
+   "publisher": "Religions",
+   "url": "https://doi.org/10.3390/rel14010031"
+  },
+  {
+   "id": "source/seeger-mae-chi",
+   "kind": "article",
+   "label": "The Fragmentary History of Female Monasticism in Thailand: Community Formation and Development of Monastic Rules by Thai Mae Chis",
+   "lic": "link-only",
+   "publisher": "Religions",
+   "url": "https://doi.org/10.3390/rel13111042"
+  },
+  {
+   "id": "source/kim-war-korea",
+   "kind": "article",
+   "label": "War and the Transcendence of Life and Death: The Theoretical Foundations of Buddhist Cooperation in the War Effort During the Colonial Period in Korea",
+   "lic": "link-only",
+   "publisher": "Religions",
+   "url": "https://doi.org/10.3390/rel16020143"
+  },
+  {
+   "id": "source/dhammananda-questions",
+   "kind": "document",
+   "label": "Questions and answers with Dhammananda",
+   "publisher": "Songdhammakalyani",
+   "url": "https://www.songdhammakalyani.com/wp-content/uploads/2023/02/VenDhammananda_QA.pdf",
+   "lic": "link-only"
   }
  ]
 }

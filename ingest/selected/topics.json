@@ -709,6 +709,118 @@
      "t": "Violatti asks how much time could have passed during the succession of five teachers between the Buddha’s death and Asoka. He argues for an interval closer to a century and places the death between 410 and 370 BCE. His account gives the Buddha’s age at death as about eighty."
     }
    ]
+  },
+  {
+   "id": "topic/dhammananda-and-the-two-ordinations",
+   "kind": "history",
+   "label": "Dhammananda and the two ordinations",
+   "tie": "Dhammananda describes two journeys to Sri Lanka for ordination.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/dhammananda-questions",
+     "loc": "Question 3",
+     "url": "https://www.songdhammakalyani.com/wp-content/uploads/2023/02/VenDhammananda_QA.pdf"
+    },
+    {
+     "id": "source/dhammananda-questions",
+     "loc": "Question 16",
+     "url": "https://www.songdhammakalyani.com/wp-content/uploads/2023/02/VenDhammananda_QA.pdf"
+    },
+    {
+     "id": "source/dhammananda-questions",
+     "loc": "Questions 3 and 4",
+     "url": "https://www.songdhammakalyani.com/wp-content/uploads/2023/02/VenDhammananda_QA.pdf"
+    },
+    {
+     "id": "source/seeger-mae-chi",
+     "loc": "Introduction and section 2",
+     "url": "https://doi.org/10.3390/rel13111042"
+    },
+    {
+     "id": "source/seeger-mae-chi",
+     "loc": "Sections 6 and 13",
+     "url": "https://doi.org/10.3390/rel13111042"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Dhammananda recalls travelling from Thailand to Tapodanramaya at Mount Lavinia in Sri Lanka. In February 2001 she became a samaneri, a novice. She returned to the same monastery in February 2003 for full ordination as a bhikkhuni."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "She describes the change from lay life in everyday terms. Even giving up her long painted nails took adjustment. She spent the first two years training for monastic life."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "Dhammananda distinguishes her Theravada ordination from the Mahayana ordination of her mother, Voramai Kabilsingh, in Taiwan in 1971. She also describes a Thai nun who received ordination from Fo Guang Shan in Sri Lanka in 1998. Dhammananda identifies that ceremony as Mahayana."
+    },
+    {
+     "k": "found",
+     "s": 3,
+     "t": "Martin Seeger describes the 1928 decree that barred Thai monks and novices from ordaining women as bhikkhunis. He also describes a different form of renunciation in Thailand. Mae chis wear white robes and observe eight or ten precepts."
+    },
+    {
+     "k": "found",
+     "s": 4,
+     "t": "A count of the precepts gives only part of the picture. Seeger describes how the Sanam Chi community assessed a woman’s readiness before admitting her. Its rules included a period of preparation and instructions for conduct in the community."
+    }
+   ],
+   "unfiled": "The museum cites the published accounts by their addresses and paraphrases their contents."
+  },
+  {
+   "id": "topic/hyehwa-college-and-the-war",
+   "kind": "history",
+   "label": "Hyehwa College and the war",
+   "tie": "Youngjin Kim examines wartime statements at a Buddhist college in colonial Korea.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/kim-war-korea",
+     "loc": "Introduction, page 2",
+     "url": "https://doi.org/10.3390/rel16020143"
+    },
+    {
+     "id": "source/kim-war-korea",
+     "loc": "Introduction, page 2",
+     "url": "https://doi.org/10.3390/rel16020143"
+    },
+    {
+     "id": "source/kim-war-korea",
+     "loc": "Sections 3 and 5",
+     "url": "https://doi.org/10.3390/rel16020143"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "In early 1941 Kim Donghwa, a professor at Hyehwa College in Korea, urged the twenty-five eligible monk students there to apply for military service. Youngjin Kim cites the appeal as evidence of support for Japan’s war among some Buddhist teachers in colonial Korea. The appeal alone leaves open what the students did."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "On the first anniversary of the outbreak of the Pacific War, Hyehwa professor Kwon Sangno likened Buddhist temples to battlefields. Yi Jonguk, general secretary of the Chogye Order, described everyone as a soldier."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "Youngjin Kim examines how some writers used Buddhist teachings to support the war effort. They treated a soldier’s willingness to die as a way of overcoming attachment to life and death. Kim argues that their reading of non-self and emptiness helped them justify violence in the service of the state."
+    }
+   ],
+   "unfiled": "The museum cites the published accounts by their addresses and paraphrases their contents."
   }
  ]
 }
