@@ -604,6 +604,52 @@
      "t": "The Mahavamsa also describes a third council under the protection of King Asoka. It says that one thousand monks completed it in nine months. These figures and intervals belong to the accounts of the councils."
     }
    ]
+  },
+  {
+   "id": "topic/two-shin-buddhist-branches-in-wartime-japan",
+   "kind": "history",
+   "label": "Two Shin Buddhist branches in wartime Japan",
+   "tie": "Two branches of Shin Buddhism later acknowledged their wartime actions.",
+   "x": {
+    "s": {
+     "tie": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/terasawa",
+     "loc": "Pages 2–5 and p. 7, note 18",
+     "url": "https://doi.org/10.3390/rel9060185"
+    },
+    {
+     "id": "source/hongwanji-memorial",
+     "loc": "Paragraphs 5–7",
+     "url": "https://www.hongwanji.or.jp/news/upload_img/002131_negai_en.pdf"
+    },
+    {
+     "id": "source/otani-resolutions",
+     "loc": "Resolutions of June 1995 and June 2025",
+     "url": "https://www.higashihonganji.or.jp/news/notice/38229305/"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Kunihiko Terasawa examines the diary of a soldier who initially welcomed army service and later criticised his officers."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "The Hongwanji memorial committee records the head priest’s expression of remorse in 1995."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "The Otani assemblies renewed their pledge against war in 2025."
+    }
+   ],
+   "unfiled": "The account cites a study by DOI and the two branches by their published statements. It uses paraphrases."
   }
  ]
 }

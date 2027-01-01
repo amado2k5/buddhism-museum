@@ -1716,6 +1716,33 @@
    "lic": "pd",
    "url": "https://archive.org/details/vinayatexts03davi",
    "publisher": "Oxford University Press"
+  },
+  {
+   "id": "source/terasawa",
+   "kind": "article",
+   "label": "The Case of Hirose Akira: The Ethical Predicament of a Japanese Buddhist Youth during World War II",
+   "desc": "Kunihiko Terasawa. Religions, 2018",
+   "publisher": "Religions",
+   "url": "https://doi.org/10.3390/rel9060185",
+   "lic": "link-only"
+  },
+  {
+   "id": "source/hongwanji-memorial",
+   "kind": "document",
+   "label": "Aspiration for the Memorial Service for All Who Perished in War",
+   "desc": "Chidorigafuchi Annual Memorial Service Committee",
+   "publisher": "Jodo Shinshu Hongwanji-ha",
+   "url": "https://www.hongwanji.or.jp/news/upload_img/002131_negai_en.pdf",
+   "lic": "link-only"
+  },
+  {
+   "id": "source/otani-resolutions",
+   "kind": "web-page",
+   "label": "Resolutions against war and nuclear weapons",
+   "desc": "Shinshu Otani-ha. Notice of 12 June 2025",
+   "publisher": "Higashi Honganji",
+   "url": "https://www.higashihonganji.or.jp/news/notice/38229305/",
+   "lic": "link-only"
   }
  ]
 }
