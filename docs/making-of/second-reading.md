@@ -124,3 +124,11 @@ Gemini read Terasawa’s eight pages, the Hongwanji memorial statement and the c
 Gemini read the introduction and the chronicle through chapter XVIII, verse 57, then read the remainder from chapter XVIII through chapter XXXVII, verse 50, and the appendices and indexes. It checked the accounts of enlightenment, teaching, the eighth year of Ajatasattu and the 218 years to Asoka’s consecration. I added the distinction between the beginning of Asoka’s rule and his consecration from chapter V, verse 22.
 
 Gemini read Cristian Violatti’s complete OpenLearn article. It could not open the Cambridge preview of Peter Harvey’s chapter. The account uses the dates in Violatti’s article and the intervals in the Mahavamsa. It gives the traditional and corrected long chronologies, the short chronology and Violatti’s estimate from the succession of teachers.
+
+## Dhammananda and the two ordinations · 1 January 2027
+
+Gemini read Dhammananda’s answers through question 16 and Seeger’s complete study, including the notes and references. I checked that the account attributes the difference between the earlier ordinations and Dhammananda’s to her. Seeger’s account of the Sanam Chi rules gives an example of community practice. The wider subject of ordination remains open.
+
+## Hyehwa College and the war · 1 January 2027
+
+Gemini read Youngjin Kim’s study through the references. It identified a redundant reference to section 2 for the 1942 statements. I restricted that citation to page 2 of the introduction. The article describes an appeal by a teacher and gives no claim about what the students did. The wider account of Buddhism and Japan’s wars remains open.
