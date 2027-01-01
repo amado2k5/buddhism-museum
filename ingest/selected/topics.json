@@ -650,6 +650,65 @@
     }
    ],
    "unfiled": "The account cites a study by DOI and the two branches by their published statements. It uses paraphrases."
+  },
+  {
+   "id": "topic/the-buddha-and-the-rival-chronologies",
+   "kind": "history",
+   "label": "The Buddha and the rival chronologies",
+   "tie": "The Mahavamsa dates the death of the Buddha by the reign of Ajatasattu and the consecration of Asoka.",
+   "x": {
+    "s": {
+     "tie": 1
+    }
+   },
+   "file": "books-public-domain/archive-org/mahavamsagreatch00geigrich/mahavamsagreatch00geigrich.pdf",
+   "src": [
+    {
+     "id": "source/mahavamsa-geiger-1912",
+     "loc": "Chapter I, verses 12–15"
+    },
+    {
+     "id": "source/mahavamsa-geiger-1912",
+     "loc": "Chapter II, verses 31–32, and chapter V, verses 21–22"
+    },
+    {
+     "id": "source/openlearn-buddha-dates",
+     "loc": "The Controversy on Dates of the Buddha",
+     "url": "https://www.open.edu/openlearn/history-the-arts/culture/religious-studies/the-dates-the-buddha"
+    },
+    {
+     "id": "source/openlearn-buddha-dates",
+     "loc": "The Controversy on Dates of the Buddha and Conclusion",
+     "url": "https://www.open.edu/openlearn/history-the-arts/culture/religious-studies/the-dates-the-buddha"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The Mahavamsa tells how Gotama attained enlightenment beneath the Bodhi tree at Uruvela on the full moon of Vesakha. After seven weeks there he went to Baranasi, where the chronicle says he began to teach."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "The chronicle places the Buddha’s death in the eighth year of King Ajatasattu. It counts 218 years from that death to the consecration of Asoka. The chronicle dates the consecration four years after Asoka gained sole rule."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "Cristian Violatti describes two ways of counting back from Asoka. The traditional long chronology places the Buddha’s death in 544 or 543 BCE. The corrected long chronology gives 487 or 486 BCE."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "The date assigned to Asoka matters. Counting back 218 years from a consecration around 268 BCE gives about 486 BCE. A shorter chronology, preserved in Indian sources and their Chinese and Tibetan translations, places the death about a century before Asoka. That gives a date near 368 BCE."
+    },
+    {
+     "k": "found",
+     "s": 3,
+     "t": "Violatti asks how much time could have passed during the succession of five teachers between the Buddha’s death and Asoka. He argues for an interval closer to a century and places the death between 410 and 370 BCE. His account gives the Buddha’s age at death as about eighty."
+    }
+   ]
   }
  ]
 }

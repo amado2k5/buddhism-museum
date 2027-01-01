@@ -1743,6 +1743,15 @@
    "publisher": "Higashi Honganji",
    "url": "https://www.higashihonganji.or.jp/news/notice/38229305/",
    "lic": "link-only"
+  },
+  {
+   "id": "source/openlearn-buddha-dates",
+   "kind": "web-page",
+   "label": "The Dates of the Buddha",
+   "desc": "Cristian Violatti. OpenLearn, updated 11 February 2020.",
+   "publisher": "The Open University",
+   "url": "https://www.open.edu/openlearn/history-the-arts/culture/religious-studies/the-dates-the-buddha",
+   "lic": "link-only"
   }
  ]
 }
