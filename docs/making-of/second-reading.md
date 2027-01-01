@@ -118,3 +118,9 @@ Gemini read the council chapters in both translations. It flagged a possible jum
 ## Two Shin Buddhist branches in wartime Japan · 1 January 2027
 
 Gemini read Terasawa’s eight pages, the Hongwanji memorial statement and the complete Otani notice with both resolutions. It flagged the omission of Hirose’s initial welcome of army life, the voluntary deletions, the board’s account of legal restrictions and the absence of the Otani response. I added those points, corrected the diary page reference and checked the dates and signatures. The wider subject still needs Korean and Chinese voices.
+
+## The Buddha and the rival chronologies · 1 January 2027
+
+Gemini read the introduction and the chronicle through chapter XVIII, verse 57, then read the remainder from chapter XVIII through chapter XXXVII, verse 50, and the appendices and indexes. It checked the accounts of enlightenment, teaching, the eighth year of Ajatasattu and the 218 years to Asoka’s consecration. I added the distinction between the beginning of Asoka’s rule and his consecration from chapter V, verse 22.
+
+Gemini read Cristian Violatti’s complete OpenLearn article. It could not open the Cambridge preview of Peter Harvey’s chapter. The account uses the dates in Violatti’s article and the intervals in the Mahavamsa. It gives the traditional and corrected long chronologies, the short chronology and Violatti’s estimate from the succession of teachers.

@@ -608,7 +608,10 @@
   {
    "id": "axis/time/the-buddha-the-traditions-account-and-what",
    "under": "Time",
-   "name": "the Buddha: the traditions' account and what scholars can date, with the rival dates"
+   "name": "the Buddha: the traditions' account and what scholars can date, with the rival dates",
+   "has": [
+    "topic/the-buddha-and-the-rival-chronologies"
+   ]
   },
   {
    "id": "axis/time/the-councils-as-the-traditions-tell-them",
