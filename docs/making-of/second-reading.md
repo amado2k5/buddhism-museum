@@ -114,3 +114,7 @@ Gemini read both articles and distinguished the groups’ reach from their membe
 ## The councils · 28 December 2026
 
 Gemini read the council chapters in both translations. It flagged a possible jump in chapter III. The printed page number 15 appears between verses 7 and 8 in the text extraction. The entry gives the accounts separately and attributes the intervals and numbers to each source.
+
+## Two Shin Buddhist branches in wartime Japan · 1 January 2027
+
+Gemini read Terasawa’s eight pages, the Hongwanji memorial statement and the complete Otani notice with both resolutions. It flagged the omission of Hirose’s initial welcome of army life, the voluntary deletions, the board’s account of legal restrictions and the absence of the Otani response. I added those points, corrected the diary page reference and checked the dates and signatures. The wider subject still needs Korean and Chinese voices.
